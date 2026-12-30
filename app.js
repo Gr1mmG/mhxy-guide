@@ -13,14 +13,12 @@ const fullImage = document.querySelector('#full-image');
 const imageError = document.querySelector('#image-error');
 const imageCaption = document.querySelector('#image-caption');
 const originalImage = document.querySelector('#original-image');
-const progressKey = 'mhxy-guide:progress:v1';
 
 let collections = [];
 let active = null;
 let statusTimer;
 let directoryOpen = false;
 const collapsedCollections = new Set();
-const savedProgress = loadProgress();
 
 function element(tag, className, ...children) {
   const result = document.createElement(tag);
@@ -53,23 +51,29 @@ function textList(items, className) {
   return element('ul', className, ...items.map(text => element('li', '', text)));
 }
 
-function loadProgress() {
-  try {
-    const entries = JSON.parse(localStorage.getItem(progressKey) ?? '[]');
-    return new Map(entries.map(([key, steps]) => [key, new Set(steps)]));
-  } catch {
-    return new Map();
+function preparationPriority(text) {
+  // Ordinary admission tickets and team composition are not special supplies.
+  if (/^随机需求|无需提前准备/.test(text)) {
+    return { label: '随机需求', kind: 'suggested' };
   }
+  if (/随机.*(?:购买|准备|携带)|(?:购买|准备).*随机要求/.test(text)) {
+    return { label: '随机需求', kind: 'suggested' };
+  }
+  if (/(?:建议|可)(?:提前)?(?:准备|备好|携带|带上)/.test(text)) {
+    return { label: '建议准备', kind: 'suggested' };
+  }
+  if (/(?:^|[，；。])\s*(?:请|务必|需要|需|必须)?(?:提前(?:准备|备好|备|购买|购置|携带|带上)|备(?:好|齐|一份|一个|一张|一瓶|一些)|准备|携带|带上)/.test(text)) {
+    return { label: '提前准备', kind: 'advance' };
+  }
+  return null;
 }
 
-function saveProgress() {
-  try {
-    localStorage.setItem(progressKey, JSON.stringify(
-      [...savedProgress].map(([key, steps]) => [key, [...steps]]),
-    ));
-  } catch {
-    showStatus('浏览器无法保存进度，本次勾选仍可使用。', true);
-  }
+function preparationItem(text) {
+  const priority = preparationPriority(text);
+  if (!priority) return element('li', '', text);
+  return element('li', `prep-priority prep-${priority.kind}`,
+    element('span', 'prep-highlight', element('strong', 'prep-tag', priority.label), text),
+  );
 }
 
 function showStatus(message, isError = false) {
@@ -157,49 +161,123 @@ function renderCatalog() {
 
 function openImage(picture) {
   const url = safeUrl(picture.url);
-  if (!url) return;
+  const src = picture.local_url ?? url;
+  if (!src) return;
   const caption = picture.caption || '攻略配图';
   imageCaption.textContent = caption;
   fullImage.alt = caption;
   imageError.hidden = true;
   fullImage.hidden = false;
-  fullImage.src = picture.local_url ?? url;
-  originalImage.href = url;
+  fullImage.src = src;
+  originalImage.href = url ?? src;
   dialog.showModal();
   dialog.querySelector('.image-dialog-body').scrollTop = 0;
 }
 
-function pictureButton(picture, large = false) {
-  const caption = picture.caption || '攻略配图';
-  const item = button(large ? 'gallery-picture' : 'step-picture');
-  if (large) {
-    const thumbnail = element('span', 'thumbnail', '查看配图');
-    const image = element('img', '');
-    image.loading = 'lazy';
-    image.alt = '';
-    image.referrerPolicy = 'no-referrer';
-    image.addEventListener('error', () => { image.hidden = true; });
-    image.src = picture.local_url ?? safeUrl(picture.url);
-    thumbnail.append(image);
-    item.append(thumbnail);
-  } else {
-    const mark = element('span', 'picture-icon');
-    mark.setAttribute('aria-hidden', 'true');
-    item.append(mark);
+function stepRange(numbers) {
+  const ranges = [];
+  for (const number of numbers) {
+    const last = ranges.at(-1);
+    if (last && number === last[1] + 1) last[1] = number;
+    else ranges.push([number, number]);
   }
-  item.append(element('span', 'picture-label', caption), element('span', 'picture-arrow', '↗'));
-  item.addEventListener('click', () => openImage(picture));
-  return item;
+  return ranges.map(([start, end]) => start === end ? `${start}` : `${start}–${end}`).join('、');
 }
 
-function groupStages(steps) {
-  const stages = [];
-  for (const step of steps) {
-    const name = step.stage?.trim() || '攻略步骤';
-    if (stages.at(-1)?.name !== name) stages.push({ name, steps: [] });
-    stages.at(-1).steps.push(step);
+function inlinePicture(picture, numbers = []) {
+  const caption = picture.caption || '攻略配图';
+  const image = element('img', 'inline-image');
+  image.loading = 'lazy';
+  image.decoding = 'async';
+  image.alt = caption;
+  image.referrerPolicy = 'no-referrer';
+  const url = safeUrl(picture.url);
+  const fallback = element('p', 'picture-fallback', '图片加载失败。');
+  if (url) fallback.append(externalLink('打开原图', url));
+  fallback.hidden = true;
+  let retried = false;
+  image.addEventListener('error', () => {
+    if (!retried && picture.local_url && url) {
+      retried = true;
+      image.src = url;
+      return;
+    }
+    image.hidden = true;
+    fallback.hidden = false;
+  });
+  const zoom = button('inline-image-button', image);
+  zoom.setAttribute('aria-label', `放大图片：${caption}`);
+  zoom.addEventListener('click', () => openImage(picture));
+  const src = picture.local_url ?? url;
+  if (src) image.src = src;
+  else {
+    image.hidden = true;
+    fallback.hidden = false;
+    zoom.disabled = true;
   }
-  return stages;
+  const label = element('figcaption', 'inline-caption');
+  if (numbers.length) label.append(element('span', 'picture-range', `步骤 ${stepRange(numbers)}`));
+  label.append(element('span', '', caption));
+  const figure = element('figure', 'inline-picture', zoom, fallback, label);
+  figure.dataset.pictureId = picture.id;
+  return figure;
+}
+
+// A group covers the complete range of every screenshot it contains, even
+// when screenshots overlap or the same screenshot crosses a stage boundary.
+function planPictures(guide) {
+  const unique = new Map();
+  const byId = new Map();
+  for (const picture of guide.images ?? []) {
+    const key = picture.local_file ?? safeUrl(picture.url) ?? picture.local_url ?? picture.id;
+    if (!unique.has(key)) unique.set(key, { picture, numbers: [], last: -1, group: null });
+    byId.set(picture.id, unique.get(key));
+  }
+  const refs = guide.steps.map((step, index) => {
+    const items = [...new Set((step.image_ids ?? []).map(id => byId.get(id)).filter(Boolean))];
+    for (const item of items) {
+      item.numbers.push(step.number);
+      item.last = index;
+    }
+    return items;
+  });
+  const groups = [];
+  for (let start = 0; start < guide.steps.length;) {
+    let end = start;
+    const items = new Set();
+    for (let index = start; index <= end; index++) {
+      for (const item of refs[index]) {
+        items.add(item);
+        end = Math.max(end, item.last);
+      }
+    }
+    // Keep consecutive text-only steps in a stage together.
+    if (!items.size) {
+      while (end + 1 < guide.steps.length && !refs[end + 1].length &&
+        guide.steps[end + 1].stage === guide.steps[start].stage) end++;
+    }
+    const group = { steps: guide.steps.slice(start, end + 1), pictures: [...items] };
+    for (const item of items) item.group = group;
+    groups.push(group);
+    start = end + 1;
+  }
+  const before = [], after = [];
+  const ordered = [...unique.values()];
+  const first = ordered.findIndex(item => item.group);
+  const last = ordered.findLastIndex(item => item.group);
+  for (const [index, item] of ordered.entries()) {
+    if (item.group) continue;
+    if (first === -1 || index < first) before.push(item);
+    else if (index > last) after.push(item);
+    else {
+      const next = ordered.slice(index + 1).find(candidate => candidate.group);
+      next.group.pictures.push(item);
+    }
+  }
+  // Preserve the source's order for multiple screenshots in the same group.
+  const order = new Map(ordered.map((item, index) => [item, index]));
+  for (const group of groups) group.pictures.sort((a, b) => order.get(a) - order.get(b));
+  return { groups, before, after };
 }
 
 function renderGuide() {
@@ -218,87 +296,66 @@ function renderGuide() {
   if (date) attribution.append(element('span', '', date));
   if (sourceUrl) attribution.append(externalLink('查看原文 ↗', sourceUrl));
   const titleBlock = element('div', 'title-block', element('p', 'breadcrumb', collection.collection), heading, attribution);
+  if (guide.review_status === 'ocr-draft') {
+    titleBlock.append(element('p', 'review-notice', '文字为截图识别整理稿，坐标、数字及专有名词请以配图原文为准。'));
+  }
 
-  const guideKey = JSON.stringify([collection.collection, guide.id]);
-  const completed = savedProgress.get(guideKey) ?? new Set();
-  const progressLabel = element('span', 'progress-value');
-  const progressBar = element('progress', 'progress-bar');
-  progressBar.max = guide.steps.length;
-  progressBar.setAttribute('aria-label', '攻略进度');
-  const reset = button('text-button', '重置');
-  const progressCard = element('div', 'progress-card',
-    element('div', 'progress-heading', element('span', '', '攻略进度'), reset),
-    progressLabel, progressBar,
-  );
-  const updateProgress = () => {
-    const done = guide.steps.filter(step => completed.has(step.number)).length;
-    progressLabel.textContent = `${done} / ${guide.steps.length} 步`;
-    progressBar.value = done;
-    reset.disabled = done === 0;
-  };
-  reset.addEventListener('click', () => {
-    completed.clear();
-    savedProgress.delete(guideKey);
-    saveProgress();
-    for (const checkbox of reader.querySelectorAll('.step-check')) checkbox.checked = false;
-    updateProgress();
-  });
-
-  const pictures = new Map((guide.images ?? []).map(picture => [picture.id, picture]));
-  const stages = groupStages(guide.steps);
+  const picturePlan = planPictures(guide);
   const stageLinks = element('nav', 'stage-links');
   stageLinks.setAttribute('aria-label', '阶段跳转');
-  const stageSections = [];
-  for (const [index, stage] of stages.entries()) {
-    const stageId = `stage-${index + 1}`;
-    const jump = button('stage-jump', stage.name);
-    stageLinks.append(jump);
-    const stageHeading = element('h3', 'stage-heading', stage.name);
-    stageHeading.tabIndex = -1;
-    const stageSection = element('section', 'stage', stageHeading);
-    stageSection.id = stageId;
-    jump.addEventListener('click', () => {
-      stageSection.scrollIntoView({ block: 'start' });
-      stageHeading.focus({ preventScroll: true });
-    });
-    const list = element('ol', 'steps');
-    for (const step of stage.steps) {
-      const checkbox = element('input', 'step-check');
-      checkbox.type = 'checkbox';
-      checkbox.checked = completed.has(step.number);
-      checkbox.addEventListener('change', () => {
-        if (checkbox.checked) completed.add(step.number);
-        else completed.delete(step.number);
-        if (completed.size) savedProgress.set(guideKey, completed);
-        else savedProgress.delete(guideKey);
-        saveProgress();
-        updateProgress();
-      });
+  const stepGroups = [];
+  let currentStage = null;
+  for (const group of picturePlan.groups) {
+    const text = element('div', 'group-text');
+    const block = element('div', `step-group${group.pictures.length ? ' with-pictures' : ''}`, text);
+    let list;
+    for (const step of group.steps) {
+      const name = step.stage?.trim() || '攻略步骤';
+      if (currentStage !== name) {
+        currentStage = name;
+        const stageHeading = element('h3', 'stage-heading', name);
+        stageHeading.tabIndex = -1;
+        stageHeading.id = `stage-${stageLinks.children.length + 1}`;
+        const jump = button('stage-jump', name);
+        jump.addEventListener('click', () => {
+          stageHeading.scrollIntoView({ block: 'start' });
+          stageHeading.focus({ preventScroll: true });
+        });
+        stageLinks.append(jump);
+        text.append(stageHeading);
+        list = null;
+      }
+      if (!list) {
+        list = element('ol', 'steps');
+        text.append(list);
+      }
       const number = element('span', 'step-number', String(step.number).padStart(2, '0'));
       const instruction = element('span', 'step-instruction', step.instruction);
-      const stepItem = element('li', 'step', element('label', 'step-label', checkbox, number, instruction));
+      const stepItem = element('li', 'step', element('div', 'step-label', number, instruction));
       const notes = step.notes?.length ? textList(step.notes, 'step-notes') : null;
-      const links = (step.image_ids ?? []).map(id => pictureButton(pictures.get(id)));
-      if (notes || links.length) {
-        const extra = element('div', 'step-extra');
-        if (notes) extra.append(notes);
-        if (links.length) extra.append(element('div', 'step-pictures', ...links));
-        stepItem.append(extra);
-      }
+      if (notes) stepItem.append(element('div', 'step-extra', notes));
       list.append(stepItem);
     }
-    stageSection.append(list);
-    stageSections.push(stageSection);
+    if (group.pictures.length) block.append(element('div', 'group-pictures',
+      ...group.pictures.map(item => inlinePicture(item.picture, item.numbers)),
+    ));
+    stepGroups.push(block);
   }
 
   const article = element('article', 'guide',
-    element('header', 'guide-header', titleBlock, progressCard),
+    element('header', 'guide-header', titleBlock),
   );
-  if (guide.preparation?.length) {
-    article.append(element('section', 'preparation',
-      element('h2', 'section-heading', '准备事项'),
-      element('ol', 'preparation-list', ...guide.preparation.map(text => element('li', '', text))),
+  if (guide.preparation?.length || picturePlan.before.length) {
+    const prep = element('section', 'preparation', element('h2', 'section-heading', '准备事项'));
+    const prepBody = element('div', `preparation-body${guide.preparation?.length && picturePlan.before.length ? ' with-pictures' : ''}`);
+    if (guide.preparation?.length) prepBody.append(element('ol', 'preparation-list',
+      ...guide.preparation.map(preparationItem),
     ));
+    if (picturePlan.before.length) prepBody.append(element('div', 'group-pictures',
+      ...picturePlan.before.map(item => inlinePicture(item.picture)),
+    ));
+    prep.append(prepBody);
+    article.append(prep);
   }
   if (guide.notes?.length) {
     const details = element('details', 'guide-notes',
@@ -308,16 +365,15 @@ function renderGuide() {
     article.append(details);
   }
   article.append(
-    element('section', 'guide-steps', element('h2', 'section-heading', '攻略步骤'), stageLinks, ...stageSections),
+    element('section', 'guide-steps', element('h2', 'section-heading', '攻略步骤'), stageLinks, ...stepGroups),
   );
-  if (pictures.size) {
-    article.append(element('section', 'guide-gallery',
-      element('h2', 'section-heading', '攻略配图'),
-      element('div', 'gallery', ...[...pictures.values()].map(picture => pictureButton(picture, true))),
+  if (picturePlan.after.length) {
+    article.append(element('section', 'guide-summary',
+      element('h2', 'section-heading', '任务小结与奖励'),
+      element('div', 'summary-pictures', ...picturePlan.after.map(item => inlinePicture(item.picture))),
     ));
   }
 
-  updateProgress();
   reader.replaceChildren(article);
   reader.scrollTop = 0;
   document.title = `${guide.title} · 梦幻西游攻略`;

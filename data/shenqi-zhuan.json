@@ -1,0 +1,4402 @@
+{
+  "schema_version": 1,
+  "collection": "神器任务·转",
+  "guides": [
+    {
+      "id": "shenqi-zhuan-01",
+      "chapter": "神器任务·转",
+      "number": "01",
+      "title": "重铸黄金甲",
+      "source_url": "https://ds.163.com/article/613edb7cc3e1e50001149c87/",
+      "source_author": "叫我小金金吧",
+      "preparation": [
+        "已飞升、5人组队，每人50点（储备）善恶；队长完成对应神器任务·起。",
+        "随机需求：5个指定类型及品质的三级药，品质要求见原图。",
+        "每日08:00–24:00领取：杨戬（凌霄宝殿55,26）或传令天兵（长安217,169，消耗20体力）。"
+      ],
+      "notes": [
+        "每环限时60分钟，凌晨01:00前完成。",
+        "战斗机制、物品品质与坐标请结合对应原图核对。"
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "stage": "步骤 1–6",
+          "instruction": "找【菩提祖师】（灵台宫4625）对话2次，均会触发选项，如2·1。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 2,
+          "stage": "步骤 1–6",
+          "instruction": "找【江祧妹】（方寸山167，135）对话。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 3,
+          "stage": "步骤 1–6",
+          "instruction": "找【菩提祖师】对话。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 4,
+          "stage": "步骤 1–6",
+          "instruction": "找【江祧妹】（方寸山12&123）对话。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 5,
+          "stage": "步骤 1–6",
+          "instruction": "找【耒紫校尉】（耒紫国139，99，即ZZFF)，进入战斗，如2·2。",
+          "notes": [
+            "怪物伤害略高，抗性、血量一般"
+          ],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 6,
+          "stage": "步骤 1–6",
+          "instruction": "找【江祧妹】（紫国77，70）对话。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 7,
+          "stage": "步骤 7–10",
+          "instruction": "找【女鬼】（紫国10&24），进入战斗，如图2·3。",
+          "notes": [
+            "怪物伤害较高，血量略宫，抗性一般。",
+            "．封1个“人恶鬼”，杀另1个“人恶鬼，过；"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 8,
+          "stage": "步骤 7–10",
+          "instruction": "找【朱紫校尉】（紫国139）对话。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 9,
+          "stage": "步骤 7–10",
+          "instruction": "找【本轻柔】（藎山157，47），进入战斗，如24。",
+          "notes": [
+            "怪物伤害略高，血量一般，抗性一船",
+            "．封“封系”，杀“物理，"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 10,
+          "stage": "步骤 7–10",
+          "instruction": "找【小龙、三妹、小霍】（趄山112，45、1飩56、74，48）对话。",
+          "notes": [
+            "（下一步不要跟看任务提示做，千万别手，决点错了）"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 11,
+          "stage": "步骤 11–17",
+          "instruction": "找【本轻柔】（朱紫国95，1佣），传送至“紫国民居，",
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 12,
+          "stage": "步骤 11–17",
+          "instruction": "找【褲病人】（朱紫国民居1&10），进入战斗，如图2巧。",
+          "notes": [
+            "女此场战斗届“喼藏战斗”，关系到3X第二次抽奖。",
+            "怪物伤害较高，血量略高，抗性一般孬",
+            "．杀主，封“封系，"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 13,
+          "stage": "步骤 11–17",
+          "instruction": "找【本轻柔】（耒紫国民居31劝传送回“紫国”。",
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 14,
+          "stage": "步骤 11–17",
+          "instruction": "找【江桃妹】（耒紫国192）对话，传送至“灵台宫”。",
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 15,
+          "stage": "步骤 11–17",
+          "instruction": "找【菩提祖师】对话2次，传送至“大唐国境，。",
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 16,
+          "stage": "步骤 11–17",
+          "instruction": "找【方寸山弟子】（大唐国境14凵37），进入战斗，如2·6。",
+          "notes": [
+            "怪物伤害、血量、抗胜一般",
+            "．杀物理，封法系"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 17,
+          "stage": "步骤 11–17",
+          "instruction": "找【谢远】（大唐国境80，267）对讠舌。",
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 18,
+          "stage": "步骤 18–32",
+          "instruction": "找【瘟疫妖】（大唐国境85，265），进入战斗，如图2·7。",
+          "notes": [
+            "怪物血量抗胜一般。主伤害较高，其余伤害略高"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 19,
+          "stage": "步骤 18–32",
+          "instruction": "找【谢远】对话。",
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 20,
+          "stage": "步骤 18–32",
+          "instruction": "找【牛魔王】（大唐国境47，233），进入战斗（防御即可，跑），传送至“灵台宫”",
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 21,
+          "stage": "步骤 18–32",
+          "instruction": "找【菩提祖师】对话。",
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 22,
+          "stage": "步骤 18–32",
+          "instruction": "找【牛魔王】（魔王居24，13）对话。",
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 23,
+          "stage": "步骤 18–32",
+          "instruction": "找【吴天兵】（魔王寨32，46）对话。",
+          "notes": [
+            "*成就“昔日情”：完成此步后，找【周大虎】（狮驼岭11L85）对话。"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 24,
+          "stage": "步骤 18–32",
+          "instruction": "找【牛魔王】（魔王居24，13）对话。",
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 25,
+          "stage": "步骤 18–32",
+          "instruction": "找【谢远】（魔王居17，7），进入战斗（防御即可，会跑）。",
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 26,
+          "stage": "步骤 18–32",
+          "instruction": "找【牛魔王】对话。",
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 27,
+          "stage": "步骤 18–32",
+          "instruction": "找【江祧妹】（魔王居12，7）对话。",
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 28,
+          "stage": "步骤 18–32",
+          "instruction": "找【牛魔王、江祧妹】对话，获得“黄金甲碎片”",
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 29,
+          "stage": "步骤 18–32",
+          "instruction": "找【轩辕】（魔王居19巧）对话。",
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 30,
+          "stage": "步骤 18–32",
+          "instruction": "找【本轻柔】（耒紫国26，86），进入战斗，如图2·8。",
+          "notes": [
+            "怪物伤害略高，抗性一般，血量一般",
+            "．逐一击杀“物理”，封2个“封系，"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 31,
+          "stage": "步骤 18–32",
+          "instruction": "将“黄金甲碎片”给予【幻化妖魔】（朱紫国26，86）。",
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 32,
+          "stage": "步骤 18–32",
+          "instruction": "找【本轻柔】对话给子“三药×5”",
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 33,
+          "stage": "步骤 33–36",
+          "instruction": "找【小囝囝】（紫国巧3，进入战斗，如2·9。",
+          "notes": [
+            "怪物伤害略高，抗性一般，血量一般",
+            "封封系”，逐一击杀王、氵去、其他"
+          ],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 34,
+          "stage": "步骤 33–36",
+          "instruction": "找【江桃妹】（耒紫国1蛹3）对话，传送至“谢远藏身处”",
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 35,
+          "stage": "步骤 33–36",
+          "instruction": "触发“做动作”刁戏。",
+          "notes": [
+            "*1人站在【谢远】（69，25）咐近，3人分别站在【牛魔王】（站位会变化，69，27、5&44、36，36"
+          ],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 36,
+          "stage": "步骤 33–36",
+          "instruction": "找【谢远】G射远藏身处69，25），进入战斗，如2·10。",
+          "notes": [
+            "．出宝宝，杀1个物理，封另1个物理"
+          ],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 37,
+          "stage": "步骤 37–40",
+          "instruction": "找【黄金甲亻鬼儡】（朱紫国13），进入战斗(BOSS)，如图2·11。",
+          "notes": [
+            "怪物伤害较高，血量较高，",
+            "封ST（若想多封，则需封主TJ)"
+          ],
+          "image_ids": [
+            "image-07"
+          ]
+        },
+        {
+          "number": 38,
+          "stage": "步骤 37–40",
+          "instruction": "找【紫玉】（朱紫国33，68）对话。",
+          "image_ids": [
+            "image-07"
+          ]
+        },
+        {
+          "number": 39,
+          "stage": "步骤 37–40",
+          "instruction": "找【江祧妹】（朱紫国19，63）对话。",
+          "image_ids": [
+            "image-07"
+          ]
+        },
+        {
+          "number": 40,
+          "stage": "步骤 37–40",
+          "instruction": "找【卫冫疑姿】（大唐国境277，46）对话神器结束。",
+          "image_ids": [
+            "image-07"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": "image-01",
+          "caption": "原图：玩法说明",
+          "local_file": "68f3f260df0c42d3c5b91cc750b74ebbb0fd2a3ca68205012481b8866cc93964.png"
+        },
+        {
+          "id": "image-02",
+          "caption": "原图：步骤 1–6",
+          "local_file": "7311a799fb188516875ed8c33aedfe244b07719a116427d222e9a9e49ddf0d78.png"
+        },
+        {
+          "id": "image-03",
+          "caption": "原图：步骤 7–10",
+          "local_file": "4befe18a81ffd5ae714f1a4b4135bb33b38d0d8b4c074372a177318a3938b104.png"
+        },
+        {
+          "id": "image-04",
+          "caption": "原图：步骤 11–17",
+          "local_file": "b0e313ccf23f42f1af93cf889c3d7a4411121efa8646ad9d72be6ce9e145f5cf.png"
+        },
+        {
+          "id": "image-05",
+          "caption": "原图：步骤 18–32",
+          "local_file": "6669af313f115479b615ed12f1d2c69cacbfca85c2b04f30e83d1368a9917e2e.png"
+        },
+        {
+          "id": "image-06",
+          "caption": "原图：步骤 33–36",
+          "local_file": "9004cba30874cce88510cfc92de9bc2dd6d3f5def881f6b85af5a3710e6c0151.png"
+        },
+        {
+          "id": "image-07",
+          "caption": "原图：步骤 37–40",
+          "local_file": "c5775c433fa2c122461fc99e98804664ae2ed9a36828a6b6741c72b08a653e0f.png"
+        },
+        {
+          "id": "image-08",
+          "caption": "原图：任务小结与奖励",
+          "local_file": "3d3ffe4a95a7af71482116e61ccfcbd3333aece1c935c883e50069f515fd37af.png"
+        }
+      ],
+      "review_status": "ocr-draft"
+    },
+    {
+      "id": "shenqi-zhuan-02",
+      "chapter": "神器任务·转",
+      "number": "02",
+      "title": "情葬泪痕碗",
+      "source_url": "https://ds.163.com/article/6038922566636f754ea192ae/",
+      "source_author": "叫我小金金吧",
+      "preparation": [
+        "已飞升、5人组队，每人50点（储备）善恶；队长完成对应神器任务·起。",
+        "提前准备5个≥90品三级药（金创药、佛光舍利子除外）。",
+        "每日08:00–24:00领取：杨戬（凌霄宝殿55,26）或传令天兵（长安217,169，消耗20体力）。"
+      ],
+      "notes": [
+        "每环限时60分钟，凌晨01:00前完成。",
+        "战斗机制、物品品质与坐标请结合对应原图核对。"
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "stage": "步骤 1–6",
+          "instruction": "找【道心】（五庄观1L13）对话，获得“追踪香”",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 2,
+          "stage": "步骤 1–6",
+          "instruction": "前往“五庄观门外（大唐境外63L76）”使用“追踪香”。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 3,
+          "stage": "步骤 1–6",
+          "instruction": "找【元辰】（大唐境外59L83）对话，触发选项（选哪个无影响，只是剧情对话不一样）。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 4,
+          "stage": "步骤 1–6",
+          "instruction": "再找【元辰】对话2次。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 5,
+          "stage": "步骤 1–6",
+          "instruction": "找【素衣仙女】（天宫1阻25）对话，触发“拓印”刁戏（写字即可），完成可得“仙叶”。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 6,
+          "stage": "步骤 1–6",
+          "instruction": "找【元辰】（．傲来国6凵25）对话，触发“布罟阵氵去”小渫戏，如2·1。",
+          "notes": [
+            "．每位珩家需记住自己卡片的所在位置",
+            "怪物血量一般，伤害一般，抗性一般。",
+            "：逐一击杀即可"
+          ],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 7,
+          "stage": "步骤 7–12",
+          "instruction": "找【元辰】（傲来国6凵25）对话。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 8,
+          "stage": "步骤 7–12",
+          "instruction": "找【燕晓】（．傲来国9，14D，进入战斗，如图2·3。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 9,
+          "stage": "步骤 7–12",
+          "instruction": "找【女儿村弟子】（傲来国22，137）对话。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 10,
+          "stage": "步骤 7–12",
+          "instruction": "找【元辰】（傲来国22，137）对话。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 11,
+          "stage": "步骤 7–12",
+          "instruction": "找【女儿村弟子】（女儿村116，13）对话。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 12,
+          "stage": "步骤 7–12",
+          "instruction": "找【燕晓】（北俱芦洲114，81L途中至少遇怪1次，如图2·4。",
+          "notes": [
+            "*可提前在“北俱芦洲1且81”咐近定制月光，直接月光飞去，在原地走动遇怪即可。",
+            "怪物伤害略高（杀BB为王），抗性一般，血量一般。"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 13,
+          "stage": "步骤 13–20",
+          "instruction": "点击【燕晓】（北俱芦洲114．(I)，进入战斗，如图2巧，战胜可得“通信烟火”。",
+          "notes": [
+            "开场只有2个主怪（陆丝、燕晓），陆丝会一次胜召唤5个怪。",
+            "怪物伤害略高，血量略高，抗性一般。",
+            "．第1回合，物理、封辅可踩塔，其他单位随机桫、《、"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 14,
+          "stage": "步骤 13–20",
+          "instruction": "前往“指定坐标”处，使用“通信烟火”。",
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 15,
+          "stage": "步骤 13–20",
+          "instruction": "找【陆丝】（北俱芦洲12L78）对话。",
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 16,
+          "stage": "步骤 13–20",
+          "instruction": "找【女儿村弟子】（北俱芦洲109，84）对讠舌。",
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 17,
+          "stage": "步骤 13–20",
+          "instruction": "找【女儿村弟子】（傲来国7凵06）传送至“燕晓家中”。",
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 18,
+          "stage": "步骤 13–20",
+          "instruction": "找【燕晚】（燕晓家中23，19）对话。",
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 19,
+          "stage": "步骤 13–20",
+          "instruction": "将“三药×5”给予【燕晚】。",
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 20,
+          "stage": "步骤 13–20",
+          "instruction": "找【女儿村弟子】（燕晓家中且12）传送回“，傲来国”。",
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 21,
+          "stage": "步骤 21–25",
+          "instruction": "找【燕晓】（傲来国11D，进入戬斗，如图2·6（第一波）、图2·7（第二）。",
+          "notes": [
+            "女杀完第一波怪时，若封主，会导第二潑出现10个怪物。",
+            "怪物伤害高，抗性一般，血量略高打主只扣1血。",
+            "．封1个物理，杀1个物理",
+            "怪物伤害较宫，抗性一般，血量略高。打主只扣1血。、，0"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 22,
+          "stage": "步骤 21–25",
+          "instruction": "找【女儿村弟子】传送至“燕晓家中”。",
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 23,
+          "stage": "步骤 21–25",
+          "instruction": "找【燕晚】对话。",
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 24,
+          "stage": "步骤 21–25",
+          "instruction": "找【女儿村弟子】传送回“傲来国”。",
+          "notes": [
+            "前往“女儿村6L65”咐近，触发动画"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 25,
+          "stage": "步骤 21–25",
+          "instruction": "按图中编号25执行。",
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 26,
+          "stage": "步骤 26–31",
+          "instruction": "找【黑衣人】（女儿村66，65L进入战斗，如图2·8。",
+          "notes": [
+            "～5回合才出现紧急"
+          ],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 27,
+          "stage": "步骤 26–31",
+          "instruction": "找【元辰】（女儿村43，70）对话。",
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 28,
+          "stage": "步骤 26–31",
+          "instruction": "找【孙婆婆】（女儿村4&69）对话。",
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 29,
+          "stage": "步骤 26–31",
+          "instruction": "找【镇元大仙】（五庄观艹乾坤殿，五庄观门派师傅）对话可得“铁锹”。",
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 30,
+          "stage": "步骤 26–31",
+          "instruction": "前往“五庄观后山89，3”使用“铁锹”。",
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 31,
+          "stage": "步骤 26–31",
+          "instruction": "点击【元辰之墓】（五庄现893），抽奖，神器结束。",
+          "image_ids": [
+            "image-06"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": "image-01",
+          "caption": "原图：玩法说明",
+          "local_file": "e50a02d04dd334d53ddc481fb7fdc38443482c6b54df17724d3ec3f80e5d7b64.png"
+        },
+        {
+          "id": "image-02",
+          "caption": "原图：步骤 1–6",
+          "local_file": "c8af5e7697b97f3e8db9f3bcba75d2a4dc3515b2f23219ee877ba7bdebbc733e.png"
+        },
+        {
+          "id": "image-03",
+          "caption": "原图：步骤 7–12",
+          "local_file": "32830bac2ddd60003b3c750e1fa24a82ef4635e9bec21b04857eb8407c1bc794.png"
+        },
+        {
+          "id": "image-04",
+          "caption": "原图：步骤 13–20",
+          "local_file": "f3325bd5dd68f2994d2b95174c4c108bd38c81b525022b74c83ae6f3584c674b.png"
+        },
+        {
+          "id": "image-05",
+          "caption": "原图：步骤 21–25",
+          "local_file": "f254e96a7e111bb4386cc917c042571253dc77ba2b5e69c5336dd246884e1a31.png"
+        },
+        {
+          "id": "image-06",
+          "caption": "原图：步骤 26–31",
+          "local_file": "0ab0cd15f26bd2714208fe081ca0ed473292278906281e034bea820a81bd4a8a.png"
+        },
+        {
+          "id": "image-07",
+          "caption": "原图：任务小结与奖励",
+          "local_file": "bb5b67f9ea053206aba9c6fbba6b00d9648e4976616c8d199eecf70222f21dcd.png"
+        }
+      ],
+      "review_status": "ocr-draft"
+    },
+    {
+      "id": "shenqi-zhuan-03",
+      "chapter": "神器任务·转",
+      "number": "03",
+      "title": "义绝墨魂笔",
+      "source_url": "https://ds.163.com/article/6164de15849ee200016a64e2/",
+      "source_author": "叫我小金金吧",
+      "preparation": [
+        "已飞升、5人组队，每人50点（储备）善恶；队长完成对应神器任务·起。",
+        "随机需求：5个同类三级药（金创药、佛光舍利子除外），指定品质。",
+        "每日08:00–24:00领取：杨戬（凌霄宝殿55,26）或传令天兵（长安217,169，消耗20体力）。"
+      ],
+      "notes": [
+        "每环限时60分钟，凌晨01:00前完成。",
+        "战斗机制、物品品质与坐标请结合对应原图核对。"
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "stage": "步骤 1–5",
+          "instruction": "找【陆云】（傲来国75，83）对话。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 2,
+          "stage": "步骤 1–5",
+          "instruction": "找【病人】（，傲来国66，102附近）对话触发选项，如图2·1。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 3,
+          "stage": "步骤 1–5",
+          "instruction": "找【江湖侠】（傲来国69，92）对话。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 4,
+          "stage": "步骤 1–5",
+          "instruction": "找【患病的富豪】（傲来国62，1），进入战斗，如2·2。",
+          "notes": [
+            "怪物伤害（>ST，NW>LG)，血量略高，整体抗性一船",
+            "．封，单体技能杀主"
+          ],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 5,
+          "stage": "步骤 1–5",
+          "instruction": "找【木轻柔】（傲来国民居30，17），给予其“=药×5”",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 6,
+          "stage": "步骤 6–9",
+          "instruction": "找【炼药炉】（傲来国民居1922），进入战斗，如2·3，戬胜获得“神农丹”",
+          "notes": [
+            "怪物伤害较宫，血量略高，抗胜一般：，",
+            "．封1个ST,集火前排SM至死》彳“"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 7,
+          "stage": "步骤 6–9",
+          "instruction": "找【江湖渫侠】（傲来国75，89），给予其“褲农丹”",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 8,
+          "stage": "步骤 6–9",
+          "instruction": "找【本轻柔】（傲来国民居31，17），进入战斗，如图24。",
+          "notes": [
+            "怪物伤害、血量略高，抗胜一般。",
+            "逐一击杀小怪（可适当封印）"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 9,
+          "stage": "步骤 6–9",
+          "instruction": "找【凌雨露】（傲来国62彐03）对话。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 10,
+          "stage": "步骤 10–11",
+          "instruction": "找【机关亻鬼儡】（大唐境外57&103），进入战斗，如2巧。",
+          "notes": [
+            "怪物伤害、血量略高，抗胜一般",
+            "．封1个，杀主"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 11,
+          "stage": "步骤 10–11",
+          "instruction": "找【陆丝】（大唐境外61凵0），进入战斗，如2·6。",
+          "notes": [
+            "怪物伤害一般，血量略高，抗胜一般。",
+            "：辅助速度不够的，建议直接回血）",
+            "．封，杀1个前排"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 12,
+          "stage": "步骤 12–14",
+          "instruction": "找【陆丝】（大唐境外180彐(1)，进入战斗，如图2·7。",
+          "notes": [
+            "怪物伤害（轩辕DT很高，其余略高）",
+            "．封杀“轩辕”()F可追加“锢术”）《一"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 13,
+          "stage": "步骤 12–14",
+          "instruction": "找【空慈方丈】（化生寺118，80）对话2次，进入战斗，如图2·8。",
+          "notes": [
+            "怪物伤害、血量较高，抗性一般（召唤，每．次召1个，不受封印影响）",
+            "封系速度比主快（全即可）",
+            "．封ST,杀主",
+            "．封ST、，逐一击杀前排",
+            "．疗主，杀主、"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 14,
+          "stage": "步骤 12–14",
+          "instruction": "找【木轻柔】（化生寺3425）对话神器结束。",
+          "image_ids": [
+            "image-05"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": "image-01",
+          "caption": "原图：玩法说明",
+          "local_file": "ae2f53a9e4220eb1e3fc36d68fe9f30c3b74492327e97a6573f4033942f519b1.png"
+        },
+        {
+          "id": "image-02",
+          "caption": "原图：步骤 1–5",
+          "local_file": "59aae073297484a251f8e799384d2bf5b549cb629d09f73033eb6b205d4e3530.png"
+        },
+        {
+          "id": "image-03",
+          "caption": "原图：步骤 6–9",
+          "local_file": "b473eb76ff52e6cd94b7ad47ef65462db4d8e7b0a88d845ea956852d9c5d91bd.png"
+        },
+        {
+          "id": "image-04",
+          "caption": "原图：步骤 10–11",
+          "local_file": "4dbdd8e6481d106d8c609f24f3e2400cbebacd4e6239ae7385522da39b172c35.png"
+        },
+        {
+          "id": "image-05",
+          "caption": "原图：步骤 12–14",
+          "local_file": "d96cf7f26ece8283519af195c3becb6eb065826e3b762bbdd55fb18a9e40b3d1.png"
+        },
+        {
+          "id": "image-06",
+          "caption": "原图：任务小结与奖励",
+          "local_file": "0dd19492c4ab88d95646e4ff172f8c2aa50665fe6b7505e71845c9c47528c71b.png"
+        }
+      ],
+      "review_status": "ocr-draft"
+    },
+    {
+      "id": "shenqi-zhuan-04",
+      "chapter": "神器任务·转",
+      "number": "04",
+      "title": "历劫月光草",
+      "source_url": "https://ds.163.com/article/613ff415849ee20001a3ba0e/",
+      "source_author": "叫我小金金吧",
+      "preparation": [
+        "已飞升、5人组队，每人50点（储备）善恶；队长完成对应神器任务·起。",
+        "提前准备5个烹饪（虎骨酒、女儿红、包子除外），指定品质。",
+        "每日08:00–24:00领取：杨戬（凌霄宝殿55,26）或传令天兵（长安217,169，消耗20体力）。"
+      ],
+      "notes": [
+        "每环限时60分钟，凌晨01:00前完成。",
+        "战斗机制、物品品质与坐标请结合对应原图核对。"
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "stage": "步骤 1–3",
+          "instruction": "找【法明长老】（化生寺艹光华殿27彐7）对话。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 2,
+          "stage": "步骤 1–3",
+          "instruction": "找【护送僧人】（神木林45彐4）对话开启“护送”小渫戏，流程如下：",
+          "notes": [
+            "．点击【陆云】周围的【枯枝】（造型，如图2山左图）",
+            "@当“枯枝”渭除得差不多后，与【陆云】对话，选择“陆师兄请来我这边。”（如图2山右图）",
+            "0循环．@步，直到【陆云】到达“褲朩林2凵56”咐近",
+            "*若【陆云】碰到“枯枝”次达到3，则需重新开始。"
+          ],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 3,
+          "stage": "步骤 1–3",
+          "instruction": "找【卫冫疑姿】（神木林23，162）对话触发选项，如图2·2。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 4,
+          "stage": "步骤 4–6",
+          "instruction": "（西边小賦）找【蒙面賦】G印本林7，77）对话，进入戬斗，如图2·3。",
+          "notes": [
+            "（东边小赃）找【蒙面】（神木林7凵27）对话进入战斗，如图24。",
+            "怪物伤害略高，抗性一般，血量主>物理>冫去系",
+            "．封主，分散输出杀3个“氵去系”",
+            "怪物伤害略宫，抗性一般，血量一般。",
+            "．集火主怪，封1个“物理”特技"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 5,
+          "stage": "步骤 4–6",
+          "instruction": "找【卫冫疑姿】G印朩林23，162）对话。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 6,
+          "stage": "步骤 4–6",
+          "instruction": "找【陆祁安】G印木林1&72）对话",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 7,
+          "stage": "步骤 7–13",
+          "instruction": "右键使用“传声傀儡”，如图2巧，前往图中区域，寻找【阿盘】。",
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 8,
+          "stage": "步骤 7–13",
+          "instruction": "找【阿盘】对话。",
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 9,
+          "stage": "步骤 7–13",
+          "instruction": "找【花昼】（大唐境外513，98）传送至“世外祧源，",
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 10,
+          "stage": "步骤 7–13",
+          "instruction": "找【．凌雨露】（世外祧源172，83）对话进入战斗，如图2·6。",
+          "notes": [
+            "怪物伤害高，抗性一般，血量一般。",
+            "怪物第一回合基本破血BB,第二回合才用技能杀珩家。",
+            "．封“物理”，杀没被封的“物理"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 11,
+          "stage": "步骤 7–13",
+          "instruction": "找【凌雨露】（大唐境外46，96）对话。",
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 12,
+          "stage": "步骤 7–13",
+          "instruction": "找【陆祁安】（大唐境外36，1佣）对话触发选项，如图2·7。",
+          "notes": [
+            "在下觉得苛怪的地方有两处，少侠想听哪一个呢？"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 13,
+          "stage": "步骤 7–13",
+          "instruction": "找【．凌雨露】（【花昼】艹世外祧源172，83）对话。",
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 14,
+          "stage": "步骤 14–22",
+          "instruction": "找【褲秘女子】（大唐境外676）对话，进入战斗，如图2·8。",
+          "notes": [
+            "怪物伤害较高，血量略高，抗胜一般",
+            "．封1个“法系”，杀1个“物"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 15,
+          "stage": "步骤 14–22",
+          "instruction": "找【阿盘】（大唐境外603，83）对话。",
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 16,
+          "stage": "步骤 14–22",
+          "instruction": "找【卫冫疑姿】（大唐境外27，29）对话。",
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 17,
+          "stage": "步骤 14–22",
+          "instruction": "找【东海龙王】（龙宫门派师傅）对话。",
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 18,
+          "stage": "步骤 14–22",
+          "instruction": "找【守卫龙龙、虾虾、蟹壁、龟龟、鱼鱼】（龙宫145，19咐近）对话。",
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 19,
+          "stage": "步骤 14–22",
+          "instruction": "将“烹饪×5”分别拾予【守卫龙龙、虾虾、蟹壁、龟龟、鱼鱼】。",
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 20,
+          "stage": "步骤 14–22",
+          "instruction": "找【白衣龙宫弟子】（龙宫80，61）对话。",
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 21,
+          "stage": "步骤 14–22",
+          "instruction": "找【守卫龙王】（龙宫150，11）对话，进入战斗，如图2",
+          "notes": [
+            "怪物伤害较高，血量较高，抗性一般",
+            "．封1个“物理”，杀主（抗性低的BB防）"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 22,
+          "stage": "步骤 14–22",
+          "instruction": "找【陆祁安】（神木林1&26）对话。",
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 23,
+          "stage": "步骤 23–24",
+          "instruction": "找【讠目咒梦腐】（神木林6L125）对话，进入战斗，如图2·10。",
+          "notes": [
+            "怪物血量一般，抗性一般，伤害略高。",
+            "封辅”，分配输出击杀（致残血）即可"
+          ],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 24,
+          "stage": "步骤 23–24",
+          "instruction": "找【被操纨的卫凝姿】（神木林66，127）对话进入战斗，如图2·11。",
+          "notes": [
+            "怪物伤害高，血量略高（主血少），抗性一般。",
+            "．封1个“氵去系”，杀1个“物理”（抗性低的BB"
+          ],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 25,
+          "stage": "步骤 25–30",
+          "instruction": "找【讠目咒梦魔】G印木林6L125）对话，进入战斗(BOSS),如图2·12。",
+          "notes": [
+            "怪物伤害较高，血量高，抗性一般，均带地．",
+            "．封DT特技，杀DT"
+          ],
+          "image_ids": [
+            "image-07"
+          ]
+        },
+        {
+          "number": 26,
+          "stage": "步骤 25–30",
+          "instruction": "找【卫凝姿】（褲朩林2537）对话，神器结束。",
+          "notes": [
+            "（隐藏任务：第3步“西边小賦”后续任务）"
+          ],
+          "image_ids": [
+            "image-07"
+          ]
+        },
+        {
+          "number": 27,
+          "stage": "步骤 25–30",
+          "instruction": "找【墓】（神本林72，71）对话。",
+          "image_ids": [
+            "image-07"
+          ]
+        },
+        {
+          "number": 28,
+          "stage": "步骤 25–30",
+          "instruction": "找【孟婆】（阴曹地府100，24）对话。",
+          "image_ids": [
+            "image-07"
+          ]
+        },
+        {
+          "number": 29,
+          "stage": "步骤 25–30",
+          "instruction": "找【秦欣电】（阴曹地府11&1）对话，进入战斗，如图2·13。",
+          "notes": [
+            "怪物伤害鱝高，抗性一般，血量一般",
+            "封杀主，再逐一击杀即可。"
+          ],
+          "image_ids": [
+            "image-07"
+          ]
+        },
+        {
+          "number": 30,
+          "stage": "步骤 25–30",
+          "instruction": "找【陆祁安】（神木林且25）对话神器结束。",
+          "image_ids": [
+            "image-07"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": "image-01",
+          "caption": "原图：玩法说明",
+          "local_file": "7b3570c02076909880471cc03bbbf7bee80cfc800d3700a48d16957545f66168.png"
+        },
+        {
+          "id": "image-02",
+          "caption": "原图：步骤 1–3",
+          "local_file": "69cc4b24fc4e4fc4517dda0afd3eb8149ff988edf51752036a702d98f49d0fb8.png"
+        },
+        {
+          "id": "image-03",
+          "caption": "原图：步骤 4–6",
+          "local_file": "f933fbd8acb79d9c60d7839c84de68b7490054864169e491c98d0a01552ea1ea.png"
+        },
+        {
+          "id": "image-04",
+          "caption": "原图：步骤 7–13",
+          "local_file": "98002cd4a2050135bed46cf135d1fb72d6965b09a7523fd30c18f2a5d1d24162.png"
+        },
+        {
+          "id": "image-05",
+          "caption": "原图：步骤 14–22",
+          "local_file": "cd6279e78c2fb179898e4d9445e78bc7c7dc73455436cb79838b975f8f7aba8a.png"
+        },
+        {
+          "id": "image-06",
+          "caption": "原图：步骤 23–24",
+          "local_file": "7d3089f500dfd211ed739b04fc0c6f62331940c8d44a26d60a05f2b22eb10f80.png"
+        },
+        {
+          "id": "image-07",
+          "caption": "原图：步骤 25–30",
+          "local_file": "51988ba695778e5a0e944115f8b33376931e0cfc3e7264e90525f5b4e47c1bcb.png"
+        },
+        {
+          "id": "image-08",
+          "caption": "原图：任务小结与奖励",
+          "local_file": "8a9db022f845d9a16effd34a2229089e50f38696e1c4929c2f5878d749005aad.png"
+        }
+      ],
+      "review_status": "ocr-draft"
+    },
+    {
+      "id": "shenqi-zhuan-05",
+      "chapter": "神器任务·转",
+      "number": "05",
+      "title": "命殒轩辕剑",
+      "source_url": "https://ds.163.com/article/6034539673b051031490ca8e/",
+      "source_author": "叫我小金金吧",
+      "preparation": [
+        "已飞升、5人组队，每人50点（储备）善恶；队长完成对应神器任务·起。",
+        "提前准备5个三级药（金创药除外，175级三星≥114品）。",
+        "每日08:00–24:00领取：杨戬（凌霄宝殿55,26）或传令天兵（长安217,169，消耗20体力）。"
+      ],
+      "notes": [
+        "每环限时60分钟，凌晨01:00前完成。",
+        "战斗机制、物品品质与坐标请结合对应原图核对。"
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "stage": "步骤 1–7",
+          "instruction": "将“生辰寿礼”给予【寿宴掌事弟子】（盘丝岭175彐03）。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 2,
+          "stage": "步骤 1–7",
+          "instruction": "找【守卫弟子】（女儿村11&14）对话。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 3,
+          "stage": "步骤 1–7",
+          "instruction": "根据“提示线索”找【对应№c】对话。",
+          "notes": [
+            "．村口艹红毛猿（傲来国46，98）",
+            "@姐妹艹蝴蝶妹妹（傲来国60巧4）",
+            "0药品艹沈妙衣（傲来国55，38艹傲来国药店内）",
+            "@融舞艹琵琶胡（傲来国13凵09）"
+          ],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 4,
+          "stage": "步骤 1–7",
+          "instruction": "找【捕鱼人】（傲来国186，64）对话获得“女儿村牌，",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 5,
+          "stage": "步骤 1–7",
+          "instruction": "将“女儿村腰牌”给子【守卫弟子】（女儿村11&14），触发小渫戏，如图2·1。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 6,
+          "stage": "步骤 1–7",
+          "instruction": "找【白小飞】（女儿村86，49）、【羽】（女儿村52，63）、【方翎翎】（女儿村25，98）、【七七】（女儿",
+          "notes": [
+            "村65，123）对话。"
+          ],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 7,
+          "stage": "步骤 1–7",
+          "instruction": "右键使用“放大镜”，点击【遇袭弟子】（共4个),触发“答题”，如图2·2。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 8,
+          "stage": "步骤 8–13",
+          "instruction": "点击【季翩然】（女儿村10&10D，进入战斗，如图2·3。",
+          "notes": [
+            "怪物伤害一般，抗性一般，血量一般。",
+            "．第1回合，集火“高阶嫡传弟子”，封1个物理。",
+            "注意，若有低咀血BB,注意不要攻击到有异常状态的单位，否则主怪会“追魂蝶雨”，容易灭"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 9,
+          "stage": "步骤 8–13",
+          "instruction": "找【木甲汪汪】（神木林5328L进入战斗，如图2·4。",
+          "notes": [
+            "王怪血量较高，小怪血量一般。整体伤害一般，抗性一般。",
+            "．第1回合可防御，或适当输出"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 10,
+          "stage": "步骤 8–13",
+          "instruction": "找【卫凝风】（褲朩林45，12）对话。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 11,
+          "stage": "步骤 8–13",
+          "instruction": "将“三药×5”给予【卫凝风】。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 12,
+          "stage": "步骤 8–13",
+          "instruction": "找【小信鸽】（褲朩林且15）对话。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 13,
+          "stage": "步骤 8–13",
+          "instruction": "找【季翩然】（女儿村10卫5）对话。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 14,
+          "stage": "步骤 14–16",
+          "instruction": "找【凌雨露】（女儿村24彐2）对话。",
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 15,
+          "stage": "步骤 14–16",
+          "instruction": "找【方翎翎】（女儿村2&23），进入战斗，如2巧。",
+          "notes": [
+            "怪物伤害高，抗性略高，血量略高",
+            "．封1个封系，集火王怪"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 16,
+          "stage": "步骤 14–16",
+          "instruction": "找【守卫弟子】（女儿村11&14），进入战斗，如图2·6。",
+          "notes": [
+            "怪物伤害略高，抗性一般，王血量较高、"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 17,
+          "stage": "步骤 17–18",
+          "instruction": "找【季翩然】（女儿村1飩26L进入战斗，如图2·7。",
+          "notes": [
+            "怪物伤害略高，抗性一般，血量略高",
+            "．第1回合：集火1个“高阶传弟子”，辅助踩塔，封1个法系"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 18,
+          "stage": "步骤 17–18",
+          "instruction": "找【轩转】（神木林56．(1)，进入战斗，如2·8。",
+          "notes": [
+            "怪物伤害略高，抗性略高，血量较高。不会晶清、玉清。冲！",
+            "当主怪击飞后，小怪抗性、血量大幅降低。",
+            "怪物会封印、集火防御最低的人物单位。",
+            "：．断势，被封后可能会破血》丿0"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 19,
+          "stage": "步骤 19–21",
+          "instruction": "找【陈然（四褲鼎月G印本林19彐55L进入战斗(BOSS),如图2·9。",
+          "notes": [
+            "怪物会破碎，建议准备",
+            "．（适当LH,主死后，小怪会跑。）",
+            "．前3回合，控制主怪血量杀主，起好各种状态，这样最多“2红”，封“红或黄”特技。",
+            "主怪：．第1回合：必定召唤“2蓝+1红”（如图所示）"
+          ],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 20,
+          "stage": "步骤 19–21",
+          "instruction": "找【轩辕】（褲朩林2凵52）对话。",
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 21,
+          "stage": "步骤 19–21",
+          "instruction": "将“情丝匣”给予【陈然】G印朩林19，155），抽奖，神器结束。",
+          "image_ids": [
+            "image-06"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": "image-01",
+          "caption": "原图：玩法说明",
+          "local_file": "c423780bbdcd769f718caf63157bb73738cba07589ccad0d2dc481582845c1cd.png"
+        },
+        {
+          "id": "image-02",
+          "caption": "原图：步骤 1–7",
+          "local_file": "925097d1cd905e8f1c8e37c5727112cb0698c5e41a1d7c39938c9839d8809dec.png"
+        },
+        {
+          "id": "image-03",
+          "caption": "原图：步骤 8–13",
+          "local_file": "d962335410cdb5f33db8d37b7bb083160917eda0c0e3610bada2cf46d72cba5d.png"
+        },
+        {
+          "id": "image-04",
+          "caption": "原图：步骤 14–16",
+          "local_file": "19726153651995e200b22b49508fab318efb73f871089fedcde9d9ad3672388a.png"
+        },
+        {
+          "id": "image-05",
+          "caption": "原图：步骤 17–18",
+          "local_file": "d4630fc4d3e0fa237426cef7dda352b0687076a16eb8bdfb5a4857174aa38380.png"
+        },
+        {
+          "id": "image-06",
+          "caption": "原图：步骤 19–21",
+          "local_file": "59153869ff52e5611d59f27974f1932d84385b73f70b364cc044acd8d475fe6b.png"
+        },
+        {
+          "id": "image-07",
+          "caption": "原图：任务小结与奖励",
+          "local_file": "475ee21503ffe9d6630b2d1214139728f7393a0142402f2700ebff87c3aecd1e.png"
+        }
+      ],
+      "review_status": "ocr-draft"
+    },
+    {
+      "id": "shenqi-zhuan-06",
+      "chapter": "神器任务·转",
+      "number": "06",
+      "title": "迷踪清泽谱",
+      "source_url": "https://ds.163.com/article/614145953408360001d482b7/",
+      "source_author": "叫我小金金吧",
+      "preparation": [
+        "已飞升、5人组队，每人50点（储备）善恶；队长完成对应神器任务·起。",
+        "提前准备5个三级药（金创药、佛光舍利子除外，指定品质不限种类）。",
+        "每日08:00–24:00领取：杨戬（凌霄宝殿55,26）或传令天兵（长安217,169，消耗20体力）。"
+      ],
+      "notes": [
+        "每环限时60分钟，凌晨01:00前完成。",
+        "战斗机制、物品品质与坐标请结合对应原图核对。"
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "stage": "步骤 1–3",
+          "instruction": "找【龟千岁】（龙宫95巧8）对话，传送至“海底寿宴，",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 2,
+          "stage": "步骤 1–3",
+          "instruction": "找【龙宫弟子】（海底寿宴17，66咐近，共5个）对话，点击晶后1个，触发战斗，如图2·1。",
+          "notes": [
+            "怪物伤害略低，抗胜一般，血量很高"
+          ],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 3,
+          "stage": "步骤 1–3",
+          "instruction": "找【龙昭】（海底寿宴164，10）对话触发选项，如图2·2。",
+          "notes": [
+            "罪人的弟弟，一，，就一定也有罪吗？我知道你罡有名的侠士，你说，我真的就要一",
+            "当然不是啦，你有自己的路要走工"
+          ],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 4,
+          "stage": "步骤 4–11",
+          "instruction": "找【龙宫弟子】（底寿宴97巧2咐近，任意一个）对话，途中遇怪1场，如图2·3。",
+          "notes": [
+            "怪物伤害较高，血量一般，抗性一般。",
+            "．封1个物理(TJ)，杀1个物理"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 5,
+          "stage": "步骤 4–11",
+          "instruction": "找【东龙王】（海底寿宴10L65）对话，获得“地令牌”",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 6,
+          "stage": "步骤 4–11",
+          "instruction": "右键使用“禁地令牌”，传送至“龙宫禁地”",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 7,
+          "stage": "步骤 4–11",
+          "instruction": "找【地守卫】（龙宫地32，34近，任意一个）对话。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 8,
+          "stage": "步骤 4–11",
+          "instruction": "找【地出口】（龙宫禁地5235）传送至“水晶宫，。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 9,
+          "stage": "步骤 4–11",
+          "instruction": "找【东海龙王】（龙宫门派师傅）对话。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 10,
+          "stage": "步骤 4–11",
+          "instruction": "找【可疑女子】（龙宫11L37）对话，获得“阿盘的地图”",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 11,
+          "stage": "步骤 4–11",
+          "instruction": "找【白月牙】（丝绸之路28L74）对话2次，触发不同任务（对应第3步选1页）：",
+          "notes": [
+            "【选项1】（答题），答案如下：",
+            "．此处会有降雨"
+          ],
+          "image_ids": [
+            "image-03",
+            "image-04"
+          ]
+        },
+        {
+          "number": 12,
+          "stage": "步骤 12–16",
+          "instruction": "找【江湖人士】（丝绸之路289，62、301，60、318，41、329．(1)对话，其中一个触发战斗，如图2·7。",
+          "notes": [
+            "怪物伤害略宫，血量、抗性一般",
+            "．封1个物理，杀主"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 13,
+          "stage": "步骤 12–16",
+          "instruction": "找【龙昭】（丝绸之踣249巧6）对话。",
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 14,
+          "stage": "步骤 12–16",
+          "instruction": "找【褲秘人口】（丝绸之踣279巧0）传送至“褲阵氵去”",
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 15,
+          "stage": "步骤 12–16",
+          "instruction": "找【龙昭】（褲阵氵去且44），开启“硕解机关”刁戏，成功后传送至“阵眼空间”。",
+          "notes": [
+            "*珩氵去说明：当【龙昭】喊话“快点击xx之象”时，立即前往对应“雕像”处，击雕像即可。"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 16,
+          "stage": "步骤 12–16",
+          "instruction": "找【褲秘人影】（阵眼空间107，13）对话传送至“3佣．3",
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 17,
+          "stage": "步骤 17–23",
+          "instruction": "前彳主（丝绸之路35&59咐近），途中触发战斗，如图2·8。",
+          "notes": [
+            "怪物伤害高（对(B)，血量、抗性一般",
+            "．封1个物理（特技），杀王卜”'"
+          ],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 18,
+          "stage": "步骤 17–23",
+          "instruction": "找【杨歧】或【龙昭】（丝绸之路35&59咐近），进入战斗，如2战胜传送至“干河村民居，",
+          "notes": [
+            "怪物伤害略高，血量、抗性一船",
+            "．封1个法系，杀1个物理"
+          ],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 19,
+          "stage": "步骤 17–23",
+          "instruction": "找【村民】（干河村民居10劝对话，传送至“干河村”",
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 20,
+          "stage": "步骤 17–23",
+          "instruction": "找【阿盘】（干河村545，36）对话，给子“三药×5”",
+          "notes": [
+            "*找【村民】（干河村562，29、564，16、54626、530，25）对话，可得成就“兄与弟，"
+          ],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 21,
+          "stage": "步骤 17–23",
+          "instruction": "找【民居守卫】（干河村573，24）传送至“干河村民居，",
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 22,
+          "stage": "步骤 17–23",
+          "instruction": "找【龙昭】（干河村民居22，8）对话。",
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 23,
+          "stage": "步骤 17–23",
+          "instruction": "找【热心居民】（干河村民居9，8）传送至“干河村”",
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 24,
+          "stage": "步骤 24–26",
+          "instruction": "找【蒙面人】（干河村477巧1），进入战斗，如图2·10。",
+          "notes": [
+            "怪物伤害较高。",
+            "封2个物理，回血，其他防御即可"
+          ],
+          "image_ids": [
+            "image-07"
+          ]
+        },
+        {
+          "number": 25,
+          "stage": "步骤 24–26",
+          "instruction": "找【轩辕】（干河村477，60）传送至“无名洞窟，",
+          "image_ids": [
+            "image-07"
+          ]
+        },
+        {
+          "number": 26,
+          "stage": "步骤 24–26",
+          "instruction": "找【杨歧】（无名洞窟96，6），进入战斗，如图2·11。",
+          "notes": [
+            "怪物伤害较宫，血量略高，抗性一般。",
+            "．封1个封系理，杀主"
+          ],
+          "image_ids": [
+            "image-07"
+          ]
+        },
+        {
+          "number": 27,
+          "stage": "步骤 27–28",
+          "instruction": "找【四褲鼎】（无名洞窟105彐6），进入战斗，如2·12，战胜传送至“水日日吕",
+          "notes": [
+            "怪物伤害高，抗性一般，血量高（连体状态方可造成伤害）",
+            "．第一回合，@、0与前方怪《№、）连亻的"
+          ],
+          "image_ids": [
+            "image-08"
+          ]
+        },
+        {
+          "number": 28,
+          "stage": "步骤 27–28",
+          "instruction": "找【东龙王】（龙宫门派师傅）对话神器结束。",
+          "image_ids": [
+            "image-08"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": "image-01",
+          "caption": "原图：玩法说明",
+          "local_file": "5032600b6c9a4dcb06236f8644649114165a1d78b8ab1459bc301cc9940bc995.png"
+        },
+        {
+          "id": "image-02",
+          "caption": "原图：步骤 1–3",
+          "local_file": "6609129918ab7694a639dd786307702df05ada42281cb7c1ce83947bb6f8fa04.png"
+        },
+        {
+          "id": "image-03",
+          "caption": "原图：步骤 4–11",
+          "local_file": "b99ebbdc1e0f0dc7c08ddd92cfc4500263ebd73f768f5b1984019c70bb5f2bfa.png"
+        },
+        {
+          "id": "image-04",
+          "caption": "原图：神器流程",
+          "local_file": "886bea87192a201b53e75188f3e4ca47fa8d4bcbb8adf144eb65aefc58bb97cc.png"
+        },
+        {
+          "id": "image-05",
+          "caption": "原图：步骤 12–16",
+          "local_file": "0f681e75c9e5cc37291558a1a73f3fde83ceb3af75acead4565a384b195f01c6.png"
+        },
+        {
+          "id": "image-06",
+          "caption": "原图：步骤 17–23",
+          "local_file": "88deb2461f4408b0d0083ca3ff626c22119da203ab6b56677669739b42de0c22.png"
+        },
+        {
+          "id": "image-07",
+          "caption": "原图：步骤 24–26",
+          "local_file": "2bb63fe10f67a14fa3a0e878274ca5e8dffbf4df9ee4c602c3e42543b4854d0c.png"
+        },
+        {
+          "id": "image-08",
+          "caption": "原图：步骤 27–28",
+          "local_file": "9e4105d042b8ef4df0a031a17489dcf6f25d3ce7cf60578cb5fd655a5cfc433c.png"
+        },
+        {
+          "id": "image-09",
+          "caption": "原图：任务小结与奖励",
+          "local_file": "15a4e648163d8bdbd1413c7a75a5e4ac6b03a2d94ff0605848073cd2ce5b13f1.png"
+        }
+      ],
+      "review_status": "ocr-draft"
+    },
+    {
+      "id": "shenqi-zhuan-07",
+      "chapter": "神器任务·转",
+      "number": "07",
+      "title": "悲瑟独弦琴",
+      "source_url": "https://ds.163.com/article/5fcf8734f7feba4891573805/",
+      "source_author": "叫我小金金吧",
+      "preparation": [
+        "已飞升、5人组队，每人50点（储备）善恶；队长完成对应神器任务·起。",
+        "提前准备5～6个有品质要求的三级药（金创药除外）。",
+        "每日08:00–24:00领取：杨戬（凌霄宝殿55,26）或传令天兵（长安217,169，消耗20体力）。"
+      ],
+      "notes": [
+        "每环限时60分钟，凌晨01:00前完成。",
+        "战斗机制、物品品质与坐标请结合对应原图核对。",
+        "多结局分支：蓝底主线，黄底支线；√或字母为必做，×为不可做，无标记为可选。收集对应人物好感度必须最高且不能并列。请按照目标结局列逐项查看。"
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "stage": "多结局分支流程表",
+          "instruction": "阅读并按所选结局执行第1页表格中的主线、支线及好感度要求。",
+          "notes": [
+            "蓝色底纹为主线任务，黄色底纹为支线任务。",
+            "结局收集：使对应人物的好感度最高（不能并列）",
+            "第回合，直接逃跑。战斗结束也没有任何奖励。"
+          ],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 2,
+          "stage": "多结局分支流程表",
+          "instruction": "阅读并按所选结局执行第2页表格中的主线、支线及好感度要求。",
+          "notes": [
+            "．进入战斗只有主怪，第一回合主会召唤7个“疾影”"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 3,
+          "stage": "多结局分支流程表",
+          "instruction": "阅读并按所选结局执行第3页表格中的主线、支线及好感度要求。",
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 4,
+          "stage": "多结局分支流程表",
+          "instruction": "阅读并按所选结局执行第4页表格中的主线、支线及好感度要求。",
+          "notes": [
+            "第四回合：主会跑，紧急任务也会失败。"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 5,
+          "stage": "多结局分支流程表",
+          "instruction": "阅读并按所选结局执行第5页表格中的主线、支线及好感度要求。",
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 6,
+          "stage": "多结局分支流程表",
+          "instruction": "阅读并按所选结局执行第6页表格中的主线、支线及好感度要求。",
+          "image_ids": [
+            "image-07"
+          ]
+        },
+        {
+          "number": 7,
+          "stage": "多结局分支流程表",
+          "instruction": "阅读并按所选结局执行第7页表格中的主线、支线及好感度要求。",
+          "image_ids": [
+            "image-08"
+          ]
+        },
+        {
+          "number": 8,
+          "stage": "多结局分支流程表",
+          "instruction": "阅读并按所选结局执行第8页表格中的主线、支线及好感度要求。",
+          "image_ids": [
+            "image-09"
+          ]
+        },
+        {
+          "number": 9,
+          "stage": "多结局分支流程表",
+          "instruction": "阅读并按所选结局执行第9页表格中的主线、支线及好感度要求。",
+          "image_ids": [
+            "image-10"
+          ]
+        },
+        {
+          "number": 10,
+          "stage": "多结局分支流程表",
+          "instruction": "阅读并按所选结局执行第10页表格中的主线、支线及好感度要求。",
+          "notes": [
+            "（月舍2&65）对话（第一次）",
+            "（月舍2&65）对话（第二次）"
+          ],
+          "image_ids": [
+            "image-11"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": "image-01",
+          "caption": "原图：玩法说明",
+          "local_file": "183ea0c6363b2949516e87c1aba9b1f58e38e7006e00d93d9f013d10269c13c7.png"
+        },
+        {
+          "id": "image-02",
+          "caption": "原图：分支流程表第1页",
+          "local_file": "1c9f3f8bc1d0a30381ef52f2f0017e26a9cb13cc9f2f1bc6b0377f0c8a7e9c79.png"
+        },
+        {
+          "id": "image-03",
+          "caption": "原图：分支流程表第2页",
+          "local_file": "038fe06452972259014996e20406ebe4d766a397bde9ecdecd9e935de7cafc1f.png"
+        },
+        {
+          "id": "image-04",
+          "caption": "原图：分支流程表第3页",
+          "local_file": "c3cbbeaeb10cadcae711b832f328671fc9fe1ad58fac870e83678cb096fd4367.png"
+        },
+        {
+          "id": "image-05",
+          "caption": "原图：分支流程表第4页",
+          "local_file": "3da1393b860b02b7e54ec179486add3d3ce603d22c52a266c9d7275c1bf24098.png"
+        },
+        {
+          "id": "image-06",
+          "caption": "原图：分支流程表第5页",
+          "local_file": "ea122cffe506d50600c710a1db2d26fc1c5527dc4a726a34b6fe255be25b220c.png"
+        },
+        {
+          "id": "image-07",
+          "caption": "原图：分支流程表第6页",
+          "local_file": "105c753b82a939adfaaab1e8e198e0ced390b75abb4a5dfa5060441005d39342.png"
+        },
+        {
+          "id": "image-08",
+          "caption": "原图：分支流程表第7页",
+          "local_file": "a00dc1adb1b63aee5de239c2d93927865945eae86f021ded5fdb7ebe92dbe359.png"
+        },
+        {
+          "id": "image-09",
+          "caption": "原图：分支流程表第8页",
+          "local_file": "3c278269ae5e35b74b3f9a32b1954e67fc1c4a1b87bb9d3f4f41c5257ab0dfa2.png"
+        },
+        {
+          "id": "image-10",
+          "caption": "原图：分支流程表第9页",
+          "local_file": "6c23b3901ea27742bbb457879b890801a3432d5c6963fd25c19893b06d306e79.png"
+        },
+        {
+          "id": "image-11",
+          "caption": "原图：分支流程表第10页",
+          "local_file": "f34ef8ccdea60ea56e27a2ac3c78a5f743e37caf4725c22b1ce2356a0bdb3f67.png"
+        },
+        {
+          "id": "image-12",
+          "caption": "原图：任务小结与奖励",
+          "local_file": "59bc2e43143040f517edededf362b5ffaef56aab554112709abb22c9924194c9.png"
+        }
+      ],
+      "review_status": "ocr-draft"
+    },
+    {
+      "id": "shenqi-zhuan-08",
+      "chapter": "神器任务·转",
+      "number": "08",
+      "title": "魂印星斗盘",
+      "source_url": "https://ds.163.com/article/61662f953408360001919e83/",
+      "source_author": "叫我小金金吧",
+      "preparation": [
+        "已飞升、5人组队，每人50点（储备）善恶；队长完成对应神器任务·起。",
+        "提前准备5个三级药（金创药、佛光舍利子除外，指定品质）。",
+        "每日08:00–24:00领取：杨戬（凌霄宝殿55,26）或传令天兵（长安217,169，消耗20体力）。"
+      ],
+      "notes": [
+        "每环限时60分钟，凌晨01:00前完成。",
+        "战斗机制、物品品质与坐标请结合对应原图核对。"
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "stage": "步骤 1–5",
+          "instruction": "找【容先生】（傲来国客栈且20）对话，获得“平常的衣物”",
+          "notes": [
+            "女3位玩家使用道具即可进入下一步。"
+          ],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 2,
+          "stage": "步骤 1–5",
+          "instruction": "点击【床】（傲来国7凵07艹傲来国民居34，17）。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 3,
+          "stage": "步骤 1–5",
+          "instruction": "找【黑衣人】（，傲来国民居26，10）对话进入战斗，如图2·1。",
+          "notes": [
+            "怪物伤害略高，血量、抗性一般。",
+            "．单体技能杀主（输出足够，可群秒杀主）"
+          ],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 4,
+          "stage": "步骤 1–5",
+          "instruction": "找【元或】（傲来国174，105）对话（“第5步”的“紧急任务”需要玩家分工合作）。",
+          "notes": [
+            "女确保每位珩家都在。",
+            "*每位珩家都使用“攝妖香，",
+            "*使用“飞行”技能。"
+          ],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 5,
+          "stage": "步骤 1–5",
+          "instruction": "在“果山”解散队五，找【黑衣人】（坐标随机）对话（任一玩家点到即可完成“紧急”）。",
+          "notes": [
+            "*可参考图2·2的分区，每人员责一块区域。",
+            "女不可使用“天眼通符”！《"
+          ],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 6,
+          "stage": "步骤 6–20",
+          "instruction": "组好队伍，找【黑衣人】触发战斗（防御即可，都会跑）。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 7,
+          "stage": "步骤 6–20",
+          "instruction": "点击【床】（傲来国民居34，17）。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 8,
+          "stage": "步骤 6–20",
+          "instruction": "找【药店老】（长寿村8L26艹长寿村药店且10）对话。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 9,
+          "stage": "步骤 6–20",
+          "instruction": "将“三药×5”给予【药店老】",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 10,
+          "stage": "步骤 6–20",
+          "instruction": "找【褲秘的黑衣人】（长寿村129，22）对话。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 11,
+          "stage": "步骤 6–20",
+          "instruction": "找【】（长寿村药店23，10）对话进入战斗，如图2·3。",
+          "notes": [
+            "怪物伤害略高，血量、抗性一般",
+            "．封1个物理，集火主至死"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 12,
+          "stage": "步骤 6–20",
+          "instruction": "找【药店老】传送至“乾坤殿，",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 13,
+          "stage": "步骤 6–20",
+          "instruction": "找【元或】（五庄观4L37）对话。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 14,
+          "stage": "步骤 6–20",
+          "instruction": "每位玩家右键使用“招魂符纸”，报出坐标（每次任务不同）。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 15,
+          "stage": "步骤 6–20",
+          "instruction": "前往最近的3个坐标，使用“招魂符纸”",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 16,
+          "stage": "步骤 6–20",
+          "instruction": "找【元或】对话。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 17,
+          "stage": "步骤 6–20",
+          "instruction": "找【孤】或【野电】（五庄观，坐标随机）对话，进入战斗（共5场），如图2·4。",
+          "notes": [
+            "怪物伤害略高，血量、抗性一般（杀BB为主）",
+            "逐一击杀物理，再杀氵去系（可适当封印）"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 18,
+          "stage": "步骤 6–20",
+          "instruction": "找【元或】对话。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 19,
+          "stage": "步骤 6–20",
+          "instruction": "找【镇元大仙】（五庄观门派师傅）对话。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 20,
+          "stage": "步骤 6–20",
+          "instruction": "找【元或】对话传送至“五庄现83巧4”",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 21,
+          "stage": "步骤 21–22",
+          "instruction": "点击【机关】（五庄现85巧7），触发战斗，如2巧，战胜后获得“火符”",
+          "notes": [
+            "怪物伤害较高，血量略高，抗性一般。",
+            ":@再封1个后排物理，杀1个后排物："
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 22,
+          "stage": "步骤 21–22",
+          "instruction": "前往5个指定坐标，使用“火符”，有几粼触发战斗（至少1场），如图2·6。",
+          "notes": [
+            "女前4个坐标，由“队左”使用，这样就不会触发战斗。",
+            "怪物伤害高，血量略高，抗性一般",
+            "逐一击杀物理，再杀法系（可适当封印）"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 23,
+          "stage": "步骤 23–23",
+          "instruction": "找【元】（大唐境外184，90）对话，进入戬斗(BOSS)，如图2·7。",
+          "notes": [
+            "女在一定回合内，杀死主，可触发隐藏任务。",
+            "怪物伤害较高，血量高，抗性一般。"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 24,
+          "stage": "步骤 24–28",
+          "instruction": "战胜传送至“蟠祧园”，找【女孩】（蟠祧园27，39）对话，进入战斗（一个怪，集火即可）。",
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 25,
+          "stage": "步骤 24–28",
+          "instruction": "找【阴】（祧园2&60）对话，进入战斗，如图2·8。",
+          "notes": [
+            "怪物伤害宫，血量高，抗性一般",
+            "．封1个ST,杀主"
+          ],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 26,
+          "stage": "步骤 24–28",
+          "instruction": "找【阳】（祧园97，22）对话，进入战斗，如2·9。",
+          "notes": [
+            "怪物伤害较高，血量较高，抗胜一般",
+            "．封ST,杀王"
+          ],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 27,
+          "stage": "步骤 24–28",
+          "instruction": "找【星宿阵阵眼】（蟠祧园13L48）对话。",
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 28,
+          "stage": "步骤 24–28",
+          "instruction": "找【周幽】（祧园27，39）对话神器结束。",
+          "image_ids": [
+            "image-06"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": "image-01",
+          "caption": "原图：玩法说明",
+          "local_file": "bd916c78d2390c1e3b0fa1f4724040c221d6fb1269000e4de98d04a0dff7e41c.png"
+        },
+        {
+          "id": "image-02",
+          "caption": "原图：步骤 1–5",
+          "local_file": "23f37efe8b48e330679dc384717b39ee72ece95b322a2985aef63dd83a557f92.png"
+        },
+        {
+          "id": "image-03",
+          "caption": "原图：步骤 6–20",
+          "local_file": "a426e82df8412272950a982e7e70fc42516b4f01f4c331c56c4d86c654eccbc5.png"
+        },
+        {
+          "id": "image-04",
+          "caption": "原图：步骤 21–22",
+          "local_file": "fe9c592e69f15e65873a2cec283ac941f5182fded7b0c2f12504ee3853cb5084.png"
+        },
+        {
+          "id": "image-05",
+          "caption": "原图：步骤 23–23",
+          "local_file": "d5e33b99a4d83ba9cd4c37fef256531f78ca9070185751025e8813fad00068ca.png"
+        },
+        {
+          "id": "image-06",
+          "caption": "原图：步骤 24–28",
+          "local_file": "34bc616e844f9e3f3e699bb31a8f9503900be808e11c70de6dbae5a08a061683.png"
+        },
+        {
+          "id": "image-07",
+          "caption": "原图：任务小结与奖励",
+          "local_file": "b748845cd952f3edbaca887d6053fac76df336a85e1d2c0f10e8087c008dd74e.png"
+        }
+      ],
+      "review_status": "ocr-draft"
+    },
+    {
+      "id": "shenqi-zhuan-09",
+      "chapter": "神器任务·转",
+      "number": "09",
+      "title": "忧思华光玉",
+      "source_url": "https://ds.163.com/article/6036249812b80d6ddfa5b35d/",
+      "source_author": "叫我小金金吧",
+      "preparation": [
+        "已飞升、5人组队，每人50点（储备）善恶；队长完成对应神器任务·起。",
+        "提前准备5个≥102品三级药（金创药除外）。",
+        "每日08:00–24:00领取：杨戬（凌霄宝殿55,26）或传令天兵（长安217,169，消耗20体力）。"
+      ],
+      "notes": [
+        "每环限时60分钟，凌晨01:00前完成。",
+        "战斗机制、物品品质与坐标请结合对应原图核对。"
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "stage": "步骤 1–7",
+          "instruction": "找【普陀山弟子】（普陀山83，46）对话。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 2,
+          "stage": "步骤 1–7",
+          "instruction": "点击【枯萎的仙草】（普陀山77巧0），进入小渫戏，如图2山完成后可得“颓败的亻山草，",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 3,
+          "stage": "步骤 1–7",
+          "instruction": "前往“指定坐标（随机）”，使用“颓败的仙草”，进入小渫戏，如图2·2。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 4,
+          "stage": "步骤 1–7",
+          "instruction": "找【凌雨露】（普陀山20巧0）对话。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 5,
+          "stage": "步骤 1–7",
+          "instruction": "找【周幽】（氵朝音洞52，23）对话。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 6,
+          "stage": "步骤 1–7",
+          "instruction": "找【普陀山弟子】（普陀山83，46），进入“单人任务”，找【指定№c】对话即可。",
+          "notes": [
+            "*不能组队，每人最多可完成2个任务。",
+            "*指定NPC：普陀山及氵朝音洞的NPC0",
+            "女完成任务后，队员可在【观音姐姐】处等待。"
+          ],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 7,
+          "stage": "步骤 1–7",
+          "instruction": "组好队伍，找【现音姐姐】（氵朝音洞036）对话。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 8,
+          "stage": "步骤 8–10",
+          "instruction": "找【程咬金】（程咬金府20彐7），进入战斗，如图2·3。",
+          "notes": [
+            "怪物血量一般，抗性一般，伤害一般。",
+            "．单体技能分配输出逐一击杀即可（如3～4个单位杀1个怪）"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 9,
+          "stage": "步骤 8–10",
+          "instruction": "找【袁天罡】（长安城天台357，245）对话，触发选项，如图24。",
+          "notes": [
+            "少侠来了啊，我已经知晓事情来龙去胁一，，刚刚我也占了一卦，情况不妙啊"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 10,
+          "stage": "步骤 8–10",
+          "instruction": "（回普陀山找周幽吧！）",
+          "notes": [
+            "．找【现音姐姐】（氵朝音洞12，36）对话，进入战斗，如图2巧。",
+            "怪物血量一般，抗性一般，伤害一般。",
+            "：分配输出击杀即可"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 11,
+          "stage": "步骤 11–12",
+          "instruction": "（还是去神木林找卫姿吧！）",
+          "notes": [
+            "找【卫冫疑姿】（神木林27，112），进入战斗，如图2·6。"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 12,
+          "stage": "步骤 11–12",
+          "instruction": "找【受伤村民】（大唐国境24230），进入战斗，如图2·7。",
+          "notes": [
+            "怪物血量一般，抗性一般，伤害一般。",
+            "．逐一击杀即可"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 13,
+          "stage": "步骤 13–14",
+          "instruction": "找【受伤巫祝】（大唐国境30彐99），进入战斗，如图2·8。",
+          "notes": [
+            "怪物血量一般，抗性一般，伤害一般。",
+            "：逐一击杀即可"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 14,
+          "stage": "步骤 13–14",
+          "instruction": "找【重伤村民】（大唐国境17，19进入战斗，如图2",
+          "notes": [
+            "怪物血量略高，抗性一般，伤害一般（打蓝为主，建议备点．"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 15,
+          "stage": "步骤 15–18",
+          "instruction": "找【奇怪的石头】（大唐国境12，183），进入战斗，如图2·10。",
+          "notes": [
+            "怪物血量略高，抗胜一般，伤害略高。",
+            "．封1个，杀“死门”"
+          ],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 16,
+          "stage": "步骤 15–18",
+          "instruction": "找【陈潇然】（大唐国境&183）对话。",
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 17,
+          "stage": "步骤 15–18",
+          "instruction": "找【卫姿】（神木林27，127），进入战斗，如图2·11。",
+          "notes": [
+            "怪物血量略高，伤害略高，抗性一般。我方人物残血时，会单秒。",
+            "血量减少并且行动后，会变成“月光草（蔓妖花残血时，会变成“月光草之力（进阶藤",
+            "：（适当LH)",
+            "．封DT,集火"
+          ],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 18,
+          "stage": "步骤 15–18",
+          "instruction": "找【陈潇然】（大唐国境329，138）对话，并跟看他走，当他喊话“需要三药”时，给“三药×1”，",
+          "notes": [
+            "5个三药需要分开给，不是一次性给。"
+          ],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 19,
+          "stage": "步骤 19–22",
+          "instruction": "找【．凌雨露】（普陀山20巧0),进入战斗，如图2·12。",
+          "notes": [
+            "怪物血量略高，伤害略高，抗性一般。可多封。",
+            "封ST,其余单位："
+          ],
+          "image_ids": [
+            "image-07"
+          ]
+        },
+        {
+          "number": 20,
+          "stage": "步骤 19–22",
+          "instruction": "找【周幽】（普陀山18，4瞓进入战斗，如图2·13。",
+          "notes": [
+            "怪物伤害略高，抗性一般，血量高。前排和王速度很高（基本一速）"
+          ],
+          "image_ids": [
+            "image-07"
+          ]
+        },
+        {
+          "number": 21,
+          "stage": "步骤 19–22",
+          "instruction": "找【周幽】对话抽奖，神器结束。",
+          "image_ids": [
+            "image-07"
+          ]
+        },
+        {
+          "number": 22,
+          "stage": "步骤 19–22",
+          "instruction": "（隐藏）前往“普陀山70，45”附近，点击NPC对话即可，只能完成1次，",
+          "image_ids": [
+            "image-07"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": "image-01",
+          "caption": "原图：玩法说明",
+          "local_file": "dd4eb3360bd2268db665af27681d76c4b6d73643bf4d6ba146540dbe43102b9d.png"
+        },
+        {
+          "id": "image-02",
+          "caption": "原图：步骤 1–7",
+          "local_file": "e2e4c59edffddd4d5e7bc402a0abf5a72cc4aa75caaddcbbf1294f189f64bb0b.png"
+        },
+        {
+          "id": "image-03",
+          "caption": "原图：步骤 8–10",
+          "local_file": "3e3a1d87ce286d4f2bac9efc610ef434ddfcbf0473428d7e97417cb0b34fe3e1.png"
+        },
+        {
+          "id": "image-04",
+          "caption": "原图：步骤 11–12",
+          "local_file": "ada18f3b06fbd1a9d621fbbd3efd6f0f9d747fb7f8104f3ea257552ffe2d5e09.png"
+        },
+        {
+          "id": "image-05",
+          "caption": "原图：步骤 13–14",
+          "local_file": "87c797743382bab15fa8ed0bc5a8c9c1cab48edb8ee582cc80addeca11dcf56f.png"
+        },
+        {
+          "id": "image-06",
+          "caption": "原图：步骤 15–18",
+          "local_file": "49a46be2e15cbdcdd4c770cdb0a1592e529aa44edd6a3ec7d83ebc92801bd09c.png"
+        },
+        {
+          "id": "image-07",
+          "caption": "原图：步骤 19–22",
+          "local_file": "1b01687696855c3c2a611e39bb960ecfd7a2ec5d9ab5de605b62ab7369bf9b37.png"
+        },
+        {
+          "id": "image-08",
+          "caption": "原图：任务小结与奖励",
+          "local_file": "4e46474473d276f75c75a0d3494e3146dc9215f901815e5d6bc8c63b2a402163.png"
+        }
+      ],
+      "review_status": "ocr-draft"
+    },
+    {
+      "id": "shenqi-zhuan-10",
+      "chapter": "神器任务·转",
+      "number": "10",
+      "title": "诡夺天罡印",
+      "source_url": "https://ds.163.com/article/614297153408360001d52218/",
+      "source_author": "叫我小金金吧",
+      "preparation": [
+        "已飞升、5人组队，每人50点（储备）善恶；队长完成对应神器任务·起。",
+        "无特殊物资。",
+        "每日08:00–24:00领取：杨戬（凌霄宝殿55,26）或传令天兵（长安217,169，消耗20体力）。"
+      ],
+      "notes": [
+        "每环限时60分钟，凌晨01:00前完成。",
+        "战斗机制、物品品质与坐标请结合对应原图核对。"
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "stage": "步骤 1–14",
+          "instruction": "找【袁天罡】（长安城天台357，245）对话2次。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 2,
+          "stage": "步骤 1–14",
+          "instruction": "找【程咬金】（大唐官府门派师傅）对话。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 3,
+          "stage": "步骤 1–14",
+          "instruction": "找【陈潇然】（大唐官巧1.31)对话。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 4,
+          "stage": "步骤 1–14",
+          "instruction": "找【袁天罡】对话传送至“武西村”",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 5,
+          "stage": "步骤 1–14",
+          "instruction": "找【赵姨妈、李伯】（武西村26，82、13&134）对话。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 6,
+          "stage": "步骤 1–14",
+          "instruction": "前往（武西村10&200），进入“传送入口（蓝圈）”，传送至“武西村外”",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 7,
+          "stage": "步骤 1–14",
+          "instruction": "找【陈潇然】（武西村外62，7）对话获得“铲子”",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 8,
+          "stage": "步骤 1–14",
+          "instruction": "在咐近使用“铲子”，直至出现【土地老人】，与其对话传送至“地下密室·武西村外”",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 9,
+          "stage": "步骤 1–14",
+          "instruction": "找【褲人】（地下密室·武西村外24，7）对话进入战斗，如图2山战胜传送至“武西村外”",
+          "notes": [
+            "怪物伤害略高，血量高，抗性一般。",
+            "怪物有几粼召唤“毒”·幽灵（物理）、野鬼（法系）、蜘蛛精（封系）",
+            "．封主，集火wz"
+          ],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 10,
+          "stage": "步骤 1–14",
+          "instruction": "找【褲人】（武西村外60，8）对话进入战斗，如图2·2。",
+          "notes": [
+            "怪物伤害略高，神秘人血量较高、其余血量略高，抗性一船、畢",
+            "．封“法系”，集火wz"
+          ],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 11,
+          "stage": "步骤 1–14",
+          "instruction": "找【雷厉】（武西村外503）对话，传送至“杨家村，异”。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 12,
+          "stage": "步骤 1–14",
+          "instruction": "找【杨小乙、杨大皇、杨老三】（杨家村，异95，11咐近）对话。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 13,
+          "stage": "步骤 1–14",
+          "instruction": "找【雷厉】（杨家村，异129，15）对话。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 14,
+          "stage": "步骤 1–14",
+          "instruction": "找【袁天罡】（长安城天台）对话传送至“杨家村，异”。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 15,
+          "stage": "步骤 15–18",
+          "instruction": "找【雷厉】（杨家村，异1L12）对话。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 16,
+          "stage": "步骤 15–18",
+          "instruction": "找【魔化村民】（杨家村，异105，13）对话，进入战斗，如图2·3。",
+          "notes": [
+            "怪物伤害高，血量略高，抗性一般。：。",
+            "速度比较：黑山>一船封系>地狱>一般BB>风伯",
+            "封BY地狱，点看风伯，一顿秒",
+            "：速度不够，输出不足，需等满怪才能杀（适当JQ、LH）",
+            "．第1回合（会召唤3种BY），封系起状态或封“蜘蛛精”，其余防御或上状态"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 17,
+          "stage": "步骤 15–18",
+          "instruction": "找【雷厉】（杨家村，异114．巧）对话。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 18,
+          "stage": "步骤 15–18",
+          "instruction": "找【陈潇然】（杨家村，异23，40），途中可能遇怪【魔化村民】，对话时必定战斗1场，如图2·4。",
+          "notes": [
+            "怪物伤害略高，血量抗性一般"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 19,
+          "stage": "步骤 19–24",
+          "instruction": "找【雷厉】（杨家村，异1&14）对话，进入战斗，如图2·4，戬胜传送至“无名地，",
+          "notes": [
+            "怪物伤害较高，血量略高，抗胜一般。",
+            "．封1个杀另1个ST"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 20,
+          "stage": "步骤 19–24",
+          "instruction": "找【陈潇然】（无名地85，22）对话，传送至“文肠0亟@镇，",
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 21,
+          "stage": "步骤 19–24",
+          "instruction": "找【陈潇然】（文肠镇34，13）对话。",
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 22,
+          "stage": "步骤 19–24",
+          "instruction": "跟看【陈潇然】走到（文肠镇173，67咐近）。",
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 23,
+          "stage": "步骤 19–24",
+          "instruction": "找【褲人】（文肠149，32）对话进入战斗，如图2巧，战胜传送至“杨家村，异”。",
+          "notes": [
+            "怪物伤害较高，血量略高，抗胜一般。"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 24,
+          "stage": "步骤 19–24",
+          "instruction": "找【雷厉】（杨家村，异27，77）对讠舌。",
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 25,
+          "stage": "步骤 25–28",
+          "instruction": "找【雷厉】（杨家村，异12巧8）对话，进入战斗(BOSS)，如图2·6。",
+          "notes": [
+            "怪物伤害鱝宫，血量鱝高，抗性一般（^"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 26,
+          "stage": "步骤 25–28",
+          "instruction": "找【程咬金】（大唐官门派师傅）对话，传送至“杨家村，异”。",
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 27,
+          "stage": "步骤 25–28",
+          "instruction": "找【雷厉】（杨家村，异2035）对话传送至“凌波城，",
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 28,
+          "stage": "步骤 25–28",
+          "instruction": "找【二郎褲】（凌城门派师傅）对话神器结束。",
+          "image_ids": [
+            "image-05"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": "image-01",
+          "caption": "原图：玩法说明",
+          "local_file": "13f8cc4af09bf191c7f53be43d1164b428053eab8c5a7cd049bfe70eafa59de2.png"
+        },
+        {
+          "id": "image-02",
+          "caption": "原图：步骤 1–14",
+          "local_file": "3eb29c30b2b487dd4749f1f1d6e5accd8b6c79b81edeaf461ca96ff059db528f.png"
+        },
+        {
+          "id": "image-03",
+          "caption": "原图：步骤 15–18",
+          "local_file": "89f7139152c20ee1c392ce4296f53d450b8678e070a855ecbc2df1b377e4319a.png"
+        },
+        {
+          "id": "image-04",
+          "caption": "原图：步骤 19–24",
+          "local_file": "e8463017d7a7fd2df72d3039fc64f8193a0b3317eb03e248f955ae5d1423b9f9.png"
+        },
+        {
+          "id": "image-05",
+          "caption": "原图：步骤 25–28",
+          "local_file": "9a4d72ba6ee9dd0e92acdd0049ada99c7da2d32c87d354d5ff7d02e5bd662d27.png"
+        },
+        {
+          "id": "image-06",
+          "caption": "原图：任务小结与奖励",
+          "local_file": "1e3905a18b281d197d03b5fb1d7c008e74442e676f97697cdef559ee990976a9.png"
+        }
+      ],
+      "review_status": "ocr-draft"
+    },
+    {
+      "id": "shenqi-zhuan-11",
+      "chapter": "神器任务·转",
+      "number": "11",
+      "title": "魔灭噬魂齿",
+      "source_url": "https://ds.163.com/article/6143e895c5a32500011b9798/",
+      "source_author": "叫我小金金吧",
+      "preparation": [
+        "已飞升、5人组队，每人50点（储备）善恶；队长完成对应神器任务·起。",
+        "提前准备5个≥90品三级药（金创药、佛光舍利子除外）。",
+        "每日08:00–24:00领取：杨戬（凌霄宝殿55,26）或传令天兵（长安217,169，消耗20体力）。"
+      ],
+      "notes": [
+        "每环限时60分钟，凌晨01:00前完成。",
+        "战斗机制、物品品质与坐标请结合对应原图核对。"
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "stage": "步骤 1–10",
+          "instruction": "找【三大王】（天宫80，38）对话。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 2,
+          "stage": "步骤 1–10",
+          "instruction": "找【虎煌】（月宫2L63）对话。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 3,
+          "stage": "步骤 1–10",
+          "instruction": "找【吴天兵】（月宫24劝对话。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 4,
+          "stage": "步骤 1–10",
+          "instruction": "找【天宫弟子雷霆、万钧、天雷】（Tab艹勾选“任务”）对话。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 5,
+          "stage": "步骤 1–10",
+          "instruction": "找【虎煌】（月宫44巧4）对话。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 6,
+          "stage": "步骤 1–10",
+          "instruction": "找【煌】（长寿郊外52，20）对话。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 7,
+          "stage": "步骤 1–10",
+          "instruction": "将“三药×5”分别给予【云裳、天宫弟子×4】（长寿郊外46，18咐近）。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 8,
+          "stage": "步骤 1–10",
+          "instruction": "找【虎煌】（长寿郊外52，20）对话。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 9,
+          "stage": "步骤 1–10",
+          "instruction": "找【云裳】（长寿郊外4凵6）对话，传送至“深山隐湖，",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 10,
+          "stage": "步骤 1–10",
+          "instruction": "找【云裳】（深山湖81劝对话，进入战斗，如图2·1。",
+          "notes": [
+            "怪物伤害略宫，血量抗性一船",
+            "：（若紧急失败，则跑了重杀）",
+            "．分散输出杀2个“天宫弟子”，封“物理"
+          ],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 11,
+          "stage": "步骤 11–15",
+          "instruction": "找【云裳】（深山隐湖04）对话，进入战斗，如图2·2。",
+          "notes": [
+            "怪物伤害略高，血量抗胜一般"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 12,
+          "stage": "步骤 11–15",
+          "instruction": "找【虎煌】（深山隐湖76，12）对话，传送至“深山隐湖中，",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 13,
+          "stage": "步骤 11–15",
+          "instruction": "找【虎煌】（深山隐湖中1凵7）对话进入战斗，如图2·3。",
+          "notes": [
+            "怪物抗性、血量略低"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 14,
+          "stage": "步骤 11–15",
+          "instruction": "贴看【虎煌】走，注意不要被“水流（靛沧海法术动画）”到，否则触发战斗，如图2·3。",
+          "notes": [
+            "*时不时点下【虎煌】"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 15,
+          "stage": "步骤 11–15",
+          "instruction": "与【虎煌】（深山湖中69，32）对话传送至“仙人墓",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 16,
+          "stage": "步骤 16–17",
+          "instruction": "找【虎煌】（仙人墓蚯106）对话，开启“辨认氵去术痕迹”刁戏，如图2·4。",
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 17,
+          "stage": "步骤 16–17",
+          "instruction": "找【虎煌】（仙人墓蚯106）对话进入战斗，如2巧。",
+          "notes": [
+            "怪物伤害高，血量一般，抗性一般",
+            "：（适当JQ、LH)",
+            "．封1个物理，杀另1个物理"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 18,
+          "stage": "步骤 18–19",
+          "instruction": "找【虎煌】（仙人墓122巧6）对话，进入战斗，如图2·6，战胜传送至“仙人墓室",
+          "notes": [
+            "怪物伤害高，血量略高，抗性一般",
+            "：（适当JQ、LH)",
+            "．封1个物理，杀主"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 19,
+          "stage": "步骤 18–19",
+          "instruction": "找【虎煌】（仙人墓室42，37）对话，进入战斗，如图2·7。",
+          "notes": [
+            "怪物伤害较高，血量略高，抗胜一般。",
+            "．封1个物理，杀主"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 20,
+          "stage": "步骤 20–23",
+          "instruction": "找【虎煌】（仙人墓室42，37）对话，传送至“深山隐湖，",
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 21,
+          "stage": "步骤 20–23",
+          "instruction": "找【凶兽之】（深山隐湖2&71）对话进入战斗(BOSS)，如图2·8。",
+          "notes": [
+            "怪物伤害鱝高，血量较高（氵去系一般），抗胜一船。",
+            "、6，“回合：噬谀",
+            "．第1回合：封1个封系，杀1个“凶兽利齿”（回复直接加血，高速踩塔或喝酒）"
+          ],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 22,
+          "stage": "步骤 20–23",
+          "instruction": "找【轩】（深山隐湖19，74）对话。",
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 23,
+          "stage": "步骤 20–23",
+          "instruction": "找【云雷】（深山湖27，71）对话神器结束。",
+          "image_ids": [
+            "image-06"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": "image-01",
+          "caption": "原图：玩法说明",
+          "local_file": "d0de5d63cead568165a5a78a289af0d1595add90d8d843baff45573175e740b9.png"
+        },
+        {
+          "id": "image-02",
+          "caption": "原图：步骤 1–10",
+          "local_file": "80d819748bbd9a48c87f11e43e78e85b9f3d3c2d93241e3f2cb78c88bf1d705f.png"
+        },
+        {
+          "id": "image-03",
+          "caption": "原图：步骤 11–15",
+          "local_file": "5297b669e067455edfeb6f2eb08ba1c92dd4e4af9201a7e0fa7875c81f36701f.png"
+        },
+        {
+          "id": "image-04",
+          "caption": "原图：步骤 16–17",
+          "local_file": "b6c50db9d6471b14c6f38bab0812dc57da99e0d7715a10d9aae312793d658dcd.png"
+        },
+        {
+          "id": "image-05",
+          "caption": "原图：步骤 18–19",
+          "local_file": "aa4981e6c2f014bd9a43f4fac5ab173460170a6468a57f05bf907e59ffb36f79.png"
+        },
+        {
+          "id": "image-06",
+          "caption": "原图：步骤 20–23",
+          "local_file": "dafacdc7acdf6735d88448f26ed26b852168c63c624b503eadfc6ac7886c61d9.png"
+        },
+        {
+          "id": "image-07",
+          "caption": "原图：任务小结与奖励",
+          "local_file": "900a8b18d29407c32d5328524b8ee2ffbaee5abdf295351e0f5f6ee6cfaada94.png"
+        }
+      ],
+      "review_status": "ocr-draft"
+    },
+    {
+      "id": "shenqi-zhuan-12",
+      "chapter": "神器任务·转",
+      "number": "12",
+      "title": "神归昆仑镜",
+      "source_url": "https://ds.163.com/article/61453a15849ee20001a62509/",
+      "source_author": "叫我小金金吧",
+      "preparation": [
+        "已飞升、5人组队，每人50点（储备）善恶；队长完成对应神器任务·起。",
+        "提前准备5个三级药（金创药、佛光舍利子除外）。",
+        "每日08:00–24:00领取：杨戬（凌霄宝殿55,26）或传令天兵（长安217,169，消耗20体力）。"
+      ],
+      "notes": [
+        "每环限时60分钟，凌晨01:00前完成。",
+        "战斗机制、物品品质与坐标请结合对应原图核对。"
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "stage": "步骤 1–3",
+          "instruction": "找【山大王】（大唐境外74，69）对话，进入战斗，如图2·1。",
+          "notes": [
+            "怪物伤害略高，血量抗性一般。",
+            "速度，后排>阿盘>小跟班",
+            "逐一击杀即可（群秒要注意阿盘血量），",
+            "封封系”（可煞气诀“阿盘，"
+          ],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 2,
+          "stage": "步骤 1–3",
+          "instruction": "找【阿盘】（大唐境外6&68）对话2次，获得“阿盘的扌旨示图”。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 3,
+          "stage": "步骤 1–3",
+          "instruction": "右键使用“阿盘的扌旨示图”，如图2·2，前彳主图中位置（随机）。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 4,
+          "stage": "步骤 4–5",
+          "instruction": "到达目的地后，点击“挖掘”，进入战斗，如图2·3，戬胜获得“锈迹斑斑的同心锁”。",
+          "notes": [
+            "怪物伤害略高，血量一般，抗性一般",
+            "．单体技能杀主",
+            "．封2个HS，杀2个HS,再杀王"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 5,
+          "stage": "步骤 4–5",
+          "instruction": "前往（盘丝岭170，108咐近），聆听【盘丝弟子】对话，若太近，会被发现，触发战斗，如图2·4。",
+          "notes": [
+            "女小技巧：可站在（盘丝岭182，112），这样就可以完成任务且不触发战斗。",
+            "怪物伤害、血量、抗性一般。"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 6,
+          "stage": "步骤 6–13",
+          "instruction": "找【蛛丝×3、蛛丝阵眼】（Tab打开小地图艹勾选“任务”）对话，进入战斗，如2巧、图2·6。",
+          "notes": [
+            "怪物伤害、血量、抗胜一般。",
+            "逐一击杀即可（可适当封印）",
+            "怪物伤害略高，血量、抗胜一般。"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 7,
+          "stage": "步骤 6–13",
+          "instruction": "找【阿盘】（大唐境外6&68），其“锈迹斑斑的同心锁”。",
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 8,
+          "stage": "步骤 6–13",
+          "instruction": "找【凌雨露】（大唐境外67）对话。",
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 9,
+          "stage": "步骤 6–13",
+          "instruction": "找【花昼】（大唐境外513，98），传送至“世外祧源，",
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 10,
+          "stage": "步骤 6–13",
+          "instruction": "找【凌雨露】（世外祧源65，126）对话开启“收集气泽”刁戏。",
+          "notes": [
+            "*说明：．在场景（世外祧源）内，点击5个【气泽】（如图2·7）。"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 11,
+          "stage": "步骤 6–13",
+          "instruction": "集齐后，找【凌雨露】（世外祧源65，126）对话。",
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 12,
+          "stage": "步骤 6–13",
+          "instruction": "找【阿盘】（世外祧源62，129）对话。",
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 13,
+          "stage": "步骤 6–13",
+          "instruction": "找【叶扬】（世外祧源125）对话。",
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 14,
+          "stage": "步骤 14–18",
+          "instruction": "找【叶扬】（世外祧源76．(1)对话，进入战斗，如图2·8。",
+          "notes": [
+            "怪物伤害略高，血量抗性一般。",
+            "：抗性不足（适当LH、JQ)",
+            "．封1个“封系”，杀1个“法系，",
+            "．封“封系”，杀谀、魄|"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 15,
+          "stage": "步骤 14–18",
+          "instruction": "找【．凌雨露】（世外祧源65，126）对话给其“三药×5”",
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 16,
+          "stage": "步骤 14–18",
+          "instruction": "找【凌雨露】对话。",
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 17,
+          "stage": "步骤 14–18",
+          "instruction": "找【盘丝弟子】（大唐境外533，110）对话。",
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 18,
+          "stage": "步骤 14–18",
+          "instruction": "找【褲鞔女子】（大唐境外6飩76）对话，进入战斗，如2。",
+          "notes": [
+            "怪物伤害较高，血量略高，抗性一般",
+            "．封1个“法系”，杀1个“法系，"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 19,
+          "stage": "步骤 19–21",
+          "instruction": "找【燕晓】或【陆丝】（大唐境外615，75咐近），进入战斗(BOSS)，如图2·10。",
+          "notes": [
+            "怪物伤害很高，抗性一般，陆丝、燕晓血量较高，小怪血量一般。",
+            "．单体技能杀“陆丝”，封1个“物理",
+            "小怪会全消失，"
+          ],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 20,
+          "stage": "步骤 19–21",
+          "instruction": "找【阿盘】（大唐境外603，83）对话。",
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 21,
+          "stage": "步骤 19–21",
+          "instruction": "找【冰冰姑娘】（大境外613，75）对话神器结束。",
+          "image_ids": [
+            "image-06"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": "image-01",
+          "caption": "原图：玩法说明",
+          "local_file": "39f1cbb76e34cd795bee3014397596494638b20cdff54cc97722a23abd4953d8.png"
+        },
+        {
+          "id": "image-02",
+          "caption": "原图：步骤 1–3",
+          "local_file": "2baee80a4fb7c0c8109a5cec5c17a2f88fc4b56bc78f6de8c53d150df787babd.png"
+        },
+        {
+          "id": "image-03",
+          "caption": "原图：步骤 4–5",
+          "local_file": "ec7d220bf5c72973da9f4c5e1f7f8c15c8c906f6c39d8201d72cca0414ba7e88.png"
+        },
+        {
+          "id": "image-04",
+          "caption": "原图：步骤 6–13",
+          "local_file": "0f3e367d2de4e5013ebdac9522d7c0e47d063c90625340884e6861a763f658df.png"
+        },
+        {
+          "id": "image-05",
+          "caption": "原图：步骤 14–18",
+          "local_file": "cc5ec0857fa138a0ff3c39b6969d49180f09c82356f770edf05cec7cc8cfa42d.png"
+        },
+        {
+          "id": "image-06",
+          "caption": "原图：步骤 19–21",
+          "local_file": "4ae283896c3636cd3588a9db01cede51b1d7412ddbf9a1e7a3ba45945b5f5932.png"
+        },
+        {
+          "id": "image-07",
+          "caption": "原图：任务小结与奖励",
+          "local_file": "0405f49cb134b4b4f5c986bb71c5ba9c49da2720073237adafaaab9b17c64fcb.png"
+        }
+      ],
+      "review_status": "ocr-draft"
+    },
+    {
+      "id": "shenqi-zhuan-13",
+      "chapter": "神器任务·转",
+      "number": "13",
+      "title": "离焰明火珠",
+      "source_url": "https://ds.163.com/article/61a09a45c3e1e5000180f249/",
+      "source_author": "叫我小金金吧",
+      "preparation": [
+        "已飞升、5人组队，每人50点（储备）善恶；队长完成对应神器任务·起。",
+        "随机需求：5件不同的60级武器。",
+        "每日08:00–24:00领取：杨戬（凌霄宝殿55,26）或传令天兵（长安217,169，消耗20体力）。"
+      ],
+      "notes": [
+        "每环限时60分钟，凌晨01:00前完成。",
+        "战斗机制、物品品质与坐标请结合对应原图核对。"
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "stage": "步骤 1–7",
+          "instruction": "找【魔王寨弟子牛大、狼大、虎大】（王皋28巧8咐近）对话。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 2,
+          "stage": "步骤 1–7",
+          "instruction": "找【张犭昔户】（大唐境外20&102）对话，",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 3,
+          "stage": "步骤 1–7",
+          "instruction": "前往（魔王寨），走几步路，跳过电影。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 4,
+          "stage": "步骤 1–7",
+          "instruction": "找【褲鞔黑影】（腐王皋114）对话进入战斗，如图2·1。",
+          "notes": [
+            "．单体技能杀主"
+          ],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 5,
+          "stage": "步骤 1–7",
+          "instruction": "找【牛焰】（魔王寨10&22）对话。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 6,
+          "stage": "步骤 1–7",
+          "instruction": "将“60武器×5（不能相同）”给子【江桃妹】（魔王寨11凵8）。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 7,
+          "stage": "步骤 1–7",
+          "instruction": "找【牛魔王】（腐王皋门派师傅）对话2次，触发选项，如2·2。",
+          "notes": [
+            "俺觉得查那两个古古怪怪的女子更好，俺们的明火珠定和地们相关，找到明火珠"
+          ],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 8,
+          "stage": "步骤 8–10",
+          "instruction": "找【牛焰】（魔王寨25对话。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 9,
+          "stage": "步骤 8–10",
+          "instruction": "找【火焰山村民】（大唐境外226）对话。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 10,
+          "stage": "步骤 8–10",
+          "instruction": "前往（大唐境外25凵11附近）走动，触发战斗，如图2·3。",
+          "notes": [
+            "怪物固伤略高，血量、抗胜一般。",
+            "逐一击杀即可（适当封印）"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 11,
+          "stage": "步骤 11–12",
+          "instruction": "找【火焰山山洞入口】（大唐境外22&111）传送至“火焰山山洞，",
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 12,
+          "stage": "步骤 11–12",
+          "instruction": "找【牛焰】（火焰山山洞1&26）对话，开始“破解封印”，如图2·4（每次不一样）。",
+          "notes": [
+            "*前往图中“符文”处，原地站几秒，即可踩亮，有几粼触发战斗，如图2巧。",
+            "怪物伤害略高，血量、抗胜一般",
+            "．封法系，杀物理",
+            "（完成后转“第19步”）"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 13,
+          "stage": "步骤 13–18",
+          "instruction": "找【牛焰】（魔王寨25功对话。",
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 14,
+          "stage": "步骤 13–18",
+          "instruction": "前往（普陀山90，61），遇怪1场（防御即可）。",
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 15,
+          "stage": "步骤 13–18",
+          "instruction": "找【凌雨露】（陀山90，61）对话。",
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 16,
+          "stage": "步骤 13–18",
+          "instruction": "找【凌雨露】（大唐境外229，96）对话进入战斗，如图2·6。",
+          "notes": [
+            "怪物固伤、血量、抗性一船",
+            "逐一击杀即可（可适当封印）》"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 17,
+          "stage": "步骤 13–18",
+          "instruction": "找【火焰山山洞入口】（大唐境外22&11D传送至“火焰山山洞”",
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 18,
+          "stage": "步骤 13–18",
+          "instruction": "找【凌雨露】（火焰山山洞1凵2）对话，开始“解封印”，如图2·4（每次不一样）。",
+          "notes": [
+            "女前往图中“符文”处，原地站几秒，即可踩亮，有几粼触发战斗，如图2·7。",
+            "怪物伤害略高，血量、抗性一般",
+            "．封法系，杀物理"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 19,
+          "stage": "步骤 19–21",
+          "instruction": "找【．凌雨露】（大唐境外186，97）对话，进入战斗，如图2·8。",
+          "notes": [
+            "怪物伤害、血量略高，抗性一般",
+            "．封1个，杀王"
+          ],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 20,
+          "stage": "步骤 19–21",
+          "instruction": "找【牛王】（大唐境外184）对话进入战斗(BOSS)，如2",
+          "notes": [
+            "怪物（普通）：伤害血量略高，抗性一般",
+            "怪物（进阶）：伤害、血量高，抗性一般",
+            "小怪：．行动规律见右下表格"
+          ],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 21,
+          "stage": "步骤 19–21",
+          "instruction": "找【牛王】（腐王皋门派师傅）对话神器结束。",
+          "image_ids": [
+            "image-06"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": "image-01",
+          "caption": "原图：玩法说明",
+          "local_file": "83c3fc990a42952e7542091e01d8e69cdee327152ad98fd920fbd7657725fce0.png"
+        },
+        {
+          "id": "image-02",
+          "caption": "原图：步骤 1–7",
+          "local_file": "58040a220196905c070ffff2122b6f5014bbc1a45823699fed4ae8d5d3ab937a.png"
+        },
+        {
+          "id": "image-03",
+          "caption": "原图：步骤 8–10",
+          "local_file": "a34cd05925fb1912495f1ac655eebc8a8f4d4f398a95170bebf9280d9eaa2bf1.png"
+        },
+        {
+          "id": "image-04",
+          "caption": "原图：步骤 11–12",
+          "local_file": "95779f80dfc61c03178d5505b43fabd43a7b7ca9beb37859a59702afd9e33761.png"
+        },
+        {
+          "id": "image-05",
+          "caption": "原图：步骤 13–18",
+          "local_file": "04d77c0ead5bd03dc1d82f3731a691ada84f349dc80cc1b23d7f225f8f0a285b.png"
+        },
+        {
+          "id": "image-06",
+          "caption": "原图：步骤 19–21",
+          "local_file": "73989c99791e1fb920201d9b879a80e3ded9e822c031631fb707a0c521c46ce1.png"
+        },
+        {
+          "id": "image-07",
+          "caption": "原图：任务小结与奖励",
+          "local_file": "5361baa94623d62684dce3201f5850c287b7625cf0aed8b5092b1c39de269407.png"
+        }
+      ],
+      "review_status": "ocr-draft"
+    },
+    {
+      "id": "shenqi-zhuan-14",
+      "chapter": "神器任务·转",
+      "number": "14",
+      "title": "计斗四神鼎",
+      "source_url": "https://ds.163.com/article/6194ebe43408360001030791/",
+      "source_author": "叫我小金金吧",
+      "preparation": [
+        "已飞升、5人组队，每人50点（储备）善恶；队长完成对应神器任务·起。",
+        "随机需求：5个相同酒类烹饪（虎骨酒、女儿红除外），指定品质。",
+        "每日08:00–24:00领取：杨戬（凌霄宝殿55,26）或传令天兵（长安217,169，消耗20体力）。"
+      ],
+      "notes": [
+        "每环限时60分钟，凌晨01:00前完成。",
+        "战斗机制、物品品质与坐标请结合对应原图核对。"
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "stage": "步骤 1–8",
+          "instruction": "找【马面】（阴曹地府12，33）对话。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 2,
+          "stage": "步骤 1–8",
+          "instruction": "找【钟馗】（阴曹地府47巧8）对话。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 3,
+          "stage": "步骤 1–8",
+          "instruction": "找【护卫总管】（长安城176，165）对话。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 4,
+          "stage": "步骤 1–8",
+          "instruction": "找【破损的宫】（长安城2251)，触发战斗，如2·1。",
+          "notes": [
+            "怪物伤害略高，血量抗性一般。",
+            "．封1个，杀1个DT"
+          ],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 5,
+          "stage": "步骤 1–8",
+          "instruction": "找【陈潇然】（长安城209，221)对话。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 6,
+          "stage": "步骤 1–8",
+          "instruction": "找【周幽】（大唐官府25巧4）对话进入战斗，如2·2。",
+          "notes": [
+            "怪物伤害、血量、抗胜略低"
+          ],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 7,
+          "stage": "步骤 1–8",
+          "instruction": "找【菩提祖师】（方寸山门派师傅）对话。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 8,
+          "stage": "步骤 1–8",
+          "instruction": "找【縹缈】（方寸山36，137）对话给其“相同的酒×5”。",
+          "notes": [
+            "女紧急任务：3分钟内找到5分相同的酒类给缈（指定品质，如图2·3）孓"
+          ],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 9,
+          "stage": "步骤 9–17",
+          "instruction": "找【周幽】（大唐官府25巧4）对话。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 10,
+          "stage": "步骤 9–17",
+          "instruction": "逃出大唐官府，行走路线可考图2·4。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 11,
+          "stage": "步骤 9–17",
+          "instruction": "找【皇宫侍卫】（长安城195，255）对话。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 12,
+          "stage": "步骤 9–17",
+          "instruction": "找【蒙面老者】（长安城2阻253）对话。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 13,
+          "stage": "步骤 9–17",
+          "instruction": "找【举荐大臣】（皇宫厢房17对话自动传送至“看守所”",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 14,
+          "stage": "步骤 9–17",
+          "instruction": "找【大牢守卫】（看守所2627）对话触发战斗，如图2巧。",
+          "notes": [
+            "怪物伤害、血量略高，抗性一般",
+            "．封1个氵去系，杀主"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 15,
+          "stage": "步骤 9–17",
+          "instruction": "从（看守所30，13）蓝圈处，传送至“大唐国境”。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 16,
+          "stage": "步骤 9–17",
+          "instruction": "找【程咬金】（长安城195，255）对话。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 17,
+          "stage": "步骤 9–17",
+          "instruction": "找【蒙面老者】（皇宫厢房17对话进入战斗（只有1个怪，集冫巛卩可）。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 18,
+          "stage": "步骤 18–19",
+          "instruction": "找【杨歧】（皇宫厢房17劝对话，触发选项，如图2·6。",
+          "notes": [
+            "*与【杨歧】（图2·7）战斗胜利后，找【怨魂×4，大唐官府弟子×4，周幽，陈潇然，卫凝风，",
+            "怪物伤害高，血量略宫，抗性一般",
+            "：（适当踩塔、喝酒LH5《坚．",
+            "完成此步后，转20二，"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 19,
+          "stage": "步骤 18–19",
+          "instruction": "找【怨魂】（金銮殿92，23，共2只）对话，进入战斗，如图2·8。",
+          "notes": [
+            "*完成此步后，转“第20步”。",
+            "怪物伤害略宫，血量略高，抗性一般",
+            "．封1个封系，杀1个"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 20,
+          "stage": "步骤 20–20",
+          "instruction": "找【四褲鼎】（金銮殿57．(1)对话，进入战斗，如2·9。",
+          "notes": [
+            "-：同时将李建成、李元吉的气血肖刂减至5俨下",
+            "怪物伤害、血量较高，抗性一般。",
+            "封SM,合理分配输出击杀SM、",
+            "紧急任务完成后，王会召唤一波怪，当前回合会跑",
+            "．封1个物理，杀"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 21,
+          "stage": "步骤 21–23",
+          "instruction": "找【轩辕】（金銮殿57．(1)对话。",
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 22,
+          "stage": "步骤 21–23",
+          "instruction": "找【四褲】（金銮殿65，35）对话，进入战斗(BOSS)，如图2·10。",
+          "notes": [
+            "怪物伤害略高，血量略高，抗性一般。（主怪：1、2X时，血量略高3》3X时，血量很宫）",
+            "．第1回合，集火主，封№",
+            "：》3X（适当LH)",
+            "．封LG,杀NE",
+            "进入第二阶段）",
+            "怪物伤害很高，血量较高，抗性一般，每回合有一个怪与王怪形成生命涟接（第1次固定为ST)'"
+          ],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 23,
+          "stage": "步骤 21–23",
+          "instruction": "找【陈然】（金銮殿56，36）对话神器结束。",
+          "notes": [
+            "*若想完成“隐藏任务一”，则需先找【卫风】（金銮殿40）对话，完成隐藏任务后，再回"
+          ],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 24,
+          "stage": "步骤 24–27",
+          "instruction": "找【卫凝风】（金銮殿64，40）对话。",
+          "image_ids": [
+            "image-07"
+          ]
+        },
+        {
+          "number": 25,
+          "stage": "步骤 24–27",
+          "instruction": "找【孟】（地府100，24）对话，进入战斗，如图2·11。",
+          "notes": [
+            "怪物伤害略高，血量略高，抗性一般",
+            "．封1个物理，杀主"
+          ],
+          "image_ids": [
+            "image-07"
+          ]
+        },
+        {
+          "number": 26,
+          "stage": "步骤 24–27",
+          "instruction": "找【钟馗】（地府47巧8）对话，传送至“江南野外”",
+          "image_ids": [
+            "image-07"
+          ]
+        },
+        {
+          "number": 27,
+          "stage": "步骤 24–27",
+          "instruction": "找【倒下的人】（氵工南野外63，13）对话，进入战斗，如图2·12。",
+          "notes": [
+            "怪物伤害高，血量略宫，抗性一般",
+            "．封2个物理，杀另2个物理．、、\\，"
+          ],
+          "image_ids": [
+            "image-07"
+          ]
+        },
+        {
+          "number": 28,
+          "stage": "步骤 28–30",
+          "instruction": "找【十娘】（盘丝洞27．(1)对话。",
+          "image_ids": [
+            "image-08"
+          ]
+        },
+        {
+          "number": 29,
+          "stage": "步骤 28–30",
+          "instruction": "找【村民】（大唐境外397，46）对话，进入战斗（只有3个怪，很谷易，逐一击杀即可）。",
+          "image_ids": [
+            "image-08"
+          ]
+        },
+        {
+          "number": 30,
+          "stage": "步骤 28–30",
+          "instruction": "找【村民】（大唐境外397，46）对话，进入战斗，如2·13。",
+          "notes": [
+            "怪物伤害略高，血量高，抗性一船",
+            "：（适当(H)要破阵，就找",
+            "．第1回合：封VD,杀DT巴"
+          ],
+          "image_ids": [
+            "image-08"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": "image-01",
+          "caption": "原图：玩法说明",
+          "local_file": "364cb650a523d75fc0948fdddc11fb20d83bdf9e21c9e1ee4c9b0f0319d44864.png"
+        },
+        {
+          "id": "image-02",
+          "caption": "原图：步骤 1–8",
+          "local_file": "2da35535d58b9ee40f067aaf19a888b10d6c2da7ffab8760de0611d24a9be097.png"
+        },
+        {
+          "id": "image-03",
+          "caption": "原图：步骤 9–17",
+          "local_file": "cec3e5bd8b66141bc50a31d932e2db9ad2739c1cc8bd2a27c8ea746b8bdebb7a.png"
+        },
+        {
+          "id": "image-04",
+          "caption": "原图：步骤 18–19",
+          "local_file": "9eebbd05f34f02a9db10a49de05602f3a413c3e44915eadd939a4622fad872c4.png"
+        },
+        {
+          "id": "image-05",
+          "caption": "原图：步骤 20–20",
+          "local_file": "58542fac63e3bce451e466b3173f730bdd029f506e50a051fcb1e89731527443.png"
+        },
+        {
+          "id": "image-06",
+          "caption": "原图：步骤 21–23",
+          "local_file": "f0a7b734089e66376ae35ed4b59128ad4cb57b133ef58bb80ae72bb4320c6d57.png"
+        },
+        {
+          "id": "image-07",
+          "caption": "原图：步骤 24–27",
+          "local_file": "bc6c0f6c95458272967e92aa5c733b519d944defdc2442fecf466316cbcbf57b.png"
+        },
+        {
+          "id": "image-08",
+          "caption": "原图：步骤 28–30",
+          "local_file": "62fc4e0600234047c55757bbef26f4bcc8b3957f23d4bb5aad71efd4e901f9f4.png"
+        },
+        {
+          "id": "image-09",
+          "caption": "原图：任务小结与奖励",
+          "local_file": "479db5038d57b58f61ac34ec6c6fbb6da6082fae73cd9897af60305a5d0c5fe1.png"
+        }
+      ],
+      "review_status": "ocr-draft"
+    },
+    {
+      "id": "shenqi-zhuan-15",
+      "chapter": "神器任务·转",
+      "number": "15",
+      "title": "觅影玲珑结",
+      "source_url": "https://ds.163.com/article/6166bcf1340836000191e86b/",
+      "source_author": "叫我小金金吧",
+      "preparation": [
+        "已飞升、5人组队，每人50点（储备）善恶；队长完成对应神器任务·起。",
+        "提前准备5个三级药（金创药除外，指定品质）。",
+        "每日08:00–24:00领取：杨戬（凌霄宝殿55,26）或传令天兵（长安217,169，消耗20体力）。"
+      ],
+      "notes": [
+        "每环限时60分钟，凌晨01:00前完成。",
+        "战斗机制、物品品质与坐标请结合对应原图核对。"
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "stage": "步骤 1–4",
+          "instruction": "找【电影】（长安城19，130）对话进入战斗，如图2·1。",
+          "notes": [
+            "怪物伤害、血量略高，抗性一般。",
+            "．杀1个物理，封1个物理"
+          ],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 2,
+          "stage": "步骤 1–4",
+          "instruction": "找【长孙无忌】（金銮殿106，32）对话。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 3,
+          "stage": "步骤 1–4",
+          "instruction": "找【小狗月月等5个№c】（Tab艹勾选“任务”）对话其中一个会触发战斗，如图2·2。",
+          "notes": [
+            "怪物伤害、血量略高，抗胜一般",
+            "当主怪喊话“xx的肉好吃”，下一回合所有怪会集火之孬、一",
+            "：（怪物点杀时，适当防御）",
+            "逐一击杀即可（可适当封印）"
+          ],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 4,
+          "stage": "步骤 1–4",
+          "instruction": "找【白月牙】（长安城213）对话，触发“追捕”刁戏。",
+          "notes": [
+            "*过关条件：在180秒内，找到【鬼影】（约10秒会变动1次坐标）。",
+            "女第一个坐标基本都在（长安城1257），可提前在此处定个“导标旗"
+          ],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 5,
+          "stage": "步骤 5–7",
+          "instruction": "点击【鬼影】，进入战斗，如图2·3。",
+          "notes": [
+            "怪物伤害、血量略高，抗性一般。",
+            "．封PS,集火主（完成紧急叩可）",
+            "封印单位不要>2）"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 6,
+          "stage": "步骤 5–7",
+          "instruction": "找【御林军统领】（长安城19&253）对话进入战斗，如图2·4。",
+          "notes": [
+            "．封杀1个天兵"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 7,
+          "stage": "步骤 5–7",
+          "instruction": "找【冯昭仪】（长安城19&253艹皇宫厢房11）对话。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 8,
+          "stage": "步骤 8–12",
+          "instruction": "找【範子】（皇宫厢房12彐7）对话，触发“整理箱子”小渫戏，如2巧。",
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 9,
+          "stage": "步骤 8–12",
+          "instruction": "找【地夫人】（无底洞门派师傅）对话2次，进入战斗，如2·6。",
+          "notes": [
+            "怪物伤害、血量抗性一般，主怪血量略高"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 10,
+          "stage": "步骤 8–12",
+          "instruction": "找【轩辕】或【凌雨露】（长安城220，227近）对话。",
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 11,
+          "stage": "步骤 8–12",
+          "instruction": "找【冯昭仪】（皇宫厢房19，11）对话。",
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 12,
+          "stage": "步骤 8–12",
+          "instruction": "将“三药×5”给予【．凌雨露】（皇宫厢房且12）。",
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 13,
+          "stage": "步骤 13–15",
+          "instruction": "找【轩】（皇宫厢房13对话，进入战斗，如图2·7。",
+          "notes": [
+            "怪物输出、抗胜一般，血量较高",
+            "封杀主即可，主死则防"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 14,
+          "stage": "步骤 13–15",
+          "instruction": "找【凌雨露】（皇宫厢房且12）对话。",
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 15,
+          "stage": "步骤 13–15",
+          "instruction": "找【御林军】（皇宫厢房11付近）对话进入战斗，如图2·8。",
+          "notes": [
+            "怪物伤害高，血量略高，抗性一般",
+            "．封1个法系，杀1～2个物理"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 16,
+          "stage": "步骤 16–17",
+          "instruction": "找【玲珑结】（皇宫厢房22功对话，进入战斗(BOSS)，如图2·9。",
+          "notes": [
+            "怪物伤害很高，后排血量较高、前排血量略高，抗性一般。",
+            "．单体技能杀主，封后排"
+          ],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 17,
+          "stage": "步骤 16–17",
+          "instruction": "找【白月牙】（皇宫厢房12，12）对话神器结束。",
+          "image_ids": [
+            "image-06"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": "image-01",
+          "caption": "原图：玩法说明",
+          "local_file": "0b5fd93805ab2b2f1c39c50271ad0d47990cd2c94a1fce24314ede835fbf2ee8.png"
+        },
+        {
+          "id": "image-02",
+          "caption": "原图：步骤 1–4",
+          "local_file": "19c84848ea3fa0ecebf18d6cc418bcb55aadd652235ef14a7b3c4532f559f90e.png"
+        },
+        {
+          "id": "image-03",
+          "caption": "原图：步骤 5–7",
+          "local_file": "ef2750c1cae6ed6d22b6d948a7c68667f698b79730136ce202f7beb89d88e7b1.png"
+        },
+        {
+          "id": "image-04",
+          "caption": "原图：步骤 8–12",
+          "local_file": "347d3627843142455857fbc6ac32a0709ae3fc41c2784df9ea415f8207a4e809.png"
+        },
+        {
+          "id": "image-05",
+          "caption": "原图：步骤 13–15",
+          "local_file": "f719ba80dc2baa99bcf7eb23adea362b8eaa9b08b0a857ceae19f3f48b5d179f.png"
+        },
+        {
+          "id": "image-06",
+          "caption": "原图：步骤 16–17",
+          "local_file": "a951c98394a06237057cdfeea10f4a3ffbee79f2e703a282205ee29174019a4e.png"
+        },
+        {
+          "id": "image-07",
+          "caption": "原图：任务小结与奖励",
+          "local_file": "0fb595f22c1f38ee74887df1a6185ac17e76d83f3602a2272e099ffee82ef624.png"
+        }
+      ],
+      "review_status": "ocr-draft"
+    }
+  ]
+}

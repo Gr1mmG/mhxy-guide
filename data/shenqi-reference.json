@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "collection": "神器任务·公共资料",
+  "guides": [
+    {
+      "id": "shenqi-reference-01",
+      "chapter": "神器任务·公共资料",
+      "number": "01",
+      "title": "基础知识",
+      "source_url": "https://ds.163.com/article/5fe771be7c87220f80bb404e/",
+      "source_author": "叫我小金金吧",
+      "preparation": [],
+      "notes": [],
+      "steps": [
+        {
+          "number": 1,
+          "stage": "神器背景",
+          "instruction": "神器源于上古诸神祭物，后散落三界，由各门派保管。",
+          "image_ids": [
+            "image-01"
+          ]
+        },
+        {
+          "number": 2,
+          "stage": "领取条件与任务类型",
+          "instruction": "领取时间每日08:00–24:00，每环60分钟，凌晨01:00前完成。起：飞升或完成序章，5人组队、每人50善恶点；转：已飞升，队长完成对应起，5人组队、每人50善恶点；合：已飞升且完成序章。起、转找杨戬（凌霄宝殿55,26）或传令天兵（长安217,169，消耗20体力）；合找轩辕（大唐境外170,113）。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 3,
+          "stage": "次数限制及积分兑换",
+          "instruction": "起、转每日类型随机，同类型任务每人每天一次；合每周按轮换开放。杨戬处可兑换神器积分，每日12点刷新。功勋模式积分较多、经验较少；经验模式相反。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 4,
+          "stage": "称谓奖励",
+          "instruction": "五星难度称谓及累计完成任务称号，按原图所列获得条件和有效期查看。",
+          "image_ids": [
+            "image-04"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": "image-01",
+          "caption": "神器背景",
+          "local_file": "8c1293f2f61b9e57a910a8b8e9647ff73248d77adf2707101f2fcd25e1b768a4.png"
+        },
+        {
+          "id": "image-02",
+          "caption": "领取条件与任务类型",
+          "local_file": "c9c521fa598504ff3651b4e1d8df8bbf8c3d56f23817d3620a45eec1b2a825b0.png"
+        },
+        {
+          "id": "image-03",
+          "caption": "次数限制及积分兑换",
+          "local_file": "893b2f39cfb83aca52a71c89102a3739b9cb1d629206cc901b0b132a3700bdc6.png"
+        },
+        {
+          "id": "image-04",
+          "caption": "称谓奖励",
+          "local_file": "98fbf4d7a9786a746edaefe7446e8f9743261d38787bf766572f6db555f447e1.png"
+        }
+      ]
+    },
+    {
+      "id": "shenqi-reference-02",
+      "chapter": "神器任务·公共资料",
+      "number": "02",
+      "title": "神器任务·序章",
+      "source_url": "https://ds.163.com/article/5fe80dbc517f0f149bb86dbd/",
+      "source_author": "叫我小金金吧",
+      "preparation": [
+        "109级及以上，单人触发暗雷或大雁塔明雷战斗后，有概率获得袁天罡的书信（不可交易）。",
+        "未飞升：提前准备5个三级药（金创药除外，品质不限）。",
+        "已飞升：提前准备1个酒（虎骨酒、女儿红除外，品质不限）。"
+      ],
+      "notes": [],
+      "steps": [
+        {
+          "number": 1,
+          "stage": "109级至飞升前",
+          "instruction": "找袁天罡（长安357,245），选择神器任务序章或恢复序章。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 2,
+          "stage": "109级至飞升前",
+          "instruction": "找妖魔（大唐国境9,184）战斗。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 3,
+          "stage": "109级至飞升前",
+          "instruction": "找袁天罡对话。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 4,
+          "stage": "109级至飞升前",
+          "instruction": "找程府守卫（大唐官府120,20）战斗，封两只狮驼，按原图顺序击杀。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 5,
+          "stage": "109级至飞升前",
+          "instruction": "程府守卫选择神器任务序章，传送剑冢。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 6,
+          "stage": "109级至飞升前",
+          "instruction": "找水涟漪（剑冢112,117），给予5个三级药。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 7,
+          "stage": "109级至飞升前",
+          "instruction": "水涟漪传送大唐境外。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 8,
+          "stage": "109级至飞升前",
+          "instruction": "找轩辕（大唐境外170,111），接受本门派神器。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 9,
+          "stage": "109级至飞升前",
+          "instruction": "可领取神器任务·起的1～2星任务。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 10,
+          "stage": "109级至飞升前",
+          "instruction": "找轩辕进行神器进化，选择我想改变神器的力量，确认技能。",
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 11,
+          "stage": "飞升后",
+          "instruction": "找袁天罡（长安357,245），选择神器任务序章或恢复序章。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 12,
+          "stage": "飞升后",
+          "instruction": "再次对话选择神器任务序章。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 13,
+          "stage": "飞升后",
+          "instruction": "找程府守卫（大唐官府120,20），选择序章。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 14,
+          "stage": "飞升后",
+          "instruction": "给予卫凝风之墓（大唐官府131,10）一个酒。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 15,
+          "stage": "飞升后",
+          "instruction": "找守门牛妖（魔王寨38,20）战斗。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 16,
+          "stage": "飞升后",
+          "instruction": "找守门天将（天宫242,20）战斗。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 17,
+          "stage": "飞升后",
+          "instruction": "找袁天罡传送剑冢。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 18,
+          "stage": "飞升后",
+          "instruction": "找轩辕（剑冢125,114）战斗，封两只剑气纵横，按原图顺序击杀；胜利后传送境外。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 19,
+          "stage": "飞升后",
+          "instruction": "找巫礼（大唐境外167,104），必败战斗防御即可，结束后再次对话。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 20,
+          "stage": "飞升后",
+          "instruction": "找轩辕（大唐境外170,111），接受神器。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 21,
+          "stage": "飞升后",
+          "instruction": "可领取神器任务·合。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 22,
+          "stage": "飞升后",
+          "instruction": "找轩辕进行首次神器进化。",
+          "image_ids": [
+            "image-03"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": "image-01",
+          "caption": "序章开启条件",
+          "local_file": "70213a85624ecaeae76a2e1b7e786f82b54f5cc27c460c4ab1489b5969a56c89.png"
+        },
+        {
+          "id": "image-02",
+          "caption": "109级至飞升前路线",
+          "local_file": "64daeda048c839737a81501d72b83943671fcdf858fe5df692f46193f487d528.png"
+        },
+        {
+          "id": "image-03",
+          "caption": "飞升后路线",
+          "local_file": "e464de3e88b38d1c29af7d488f79e4cb47f075d0c20d4f4564ebe6f55ae0c856.png"
+        }
+      ]
+    }
+  ]
+}

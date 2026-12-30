@@ -23,6 +23,8 @@ function requireField(condition, message) {
 const isObject = value => value !== null && typeof value === 'object' && !Array.isArray(value);
 const isText = value => typeof value === 'string' && value.trim().length > 0;
 const isTextList = value => Array.isArray(value) && value.every(item => typeof item === 'string');
+const isLocalImage = value => typeof value === 'string' && /^[a-f0-9]{64}\.png$/.test(value);
+const isRemoteImage = value => isText(value) && URL.canParse(value) && ['https:', 'http:'].includes(new URL(value).protocol);
 
 function validateDocument(document) {
   requireField(isObject(document), 'JSON 根节点必须是对象。');
@@ -44,10 +46,12 @@ function validateDocument(document) {
     const imageIds = new Set();
     requireField(guide.images === undefined || Array.isArray(guide.images), `《${guide.title}》的 images 必须是列表。`);
     for (const picture of guide.images ?? []) {
-      requireField(isObject(picture) && isText(picture.id) && !imageIds.has(picture.id) && isText(picture.url),
-        `《${guide.title}》有配图缺少链接、ID 或使用了重复 ID。`);
-      requireField(URL.canParse(picture.url) && ['https:', 'http:'].includes(new URL(picture.url).protocol),
-        `《${guide.title}》的配图需要 HTTP 或 HTTPS 链接。`);
+      requireField(isObject(picture) && isText(picture.id) && !imageIds.has(picture.id),
+        `《${guide.title}》有配图缺少 ID 或使用了重复 ID。`);
+      requireField(isRemoteImage(picture.url) || isLocalImage(picture.local_file),
+        `《${guide.title}》的配图需要有效的 HTTP/HTTPS 链接或本地 PNG 文件名。`);
+      requireField(picture.url === undefined || isRemoteImage(picture.url), `《${guide.title}》的配图链接无效。`);
+      requireField(picture.local_file === undefined || isLocalImage(picture.local_file), `《${guide.title}》的本地配图文件名无效。`);
       imageIds.add(picture.id);
     }
 
@@ -139,7 +143,7 @@ function catalogView(catalog) {
     guides: document.guides.map(guide => ({
       ...guide,
       images: guide.images?.map(picture => {
-        const filename = createHash('sha256').update(picture.url).digest('hex') + '.png';
+        const filename = picture.local_file ?? (picture.url ? createHash('sha256').update(picture.url).digest('hex') + '.png' : null);
         return { ...picture, local_url: localImages.has(filename) ? '/images/' + filename : undefined };
       }),
     })),
