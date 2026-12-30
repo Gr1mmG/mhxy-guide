@@ -1,0 +1,5249 @@
+{
+  "schema_version": 1,
+  "collection": "如梦奇谭",
+  "index_url": "https://ds.163.com/article/6011926f517f0f163405d0b2/",
+  "guides": [
+    {
+      "id": "rumeng-qianchen-01",
+      "chapter": "如梦前尘",
+      "number": "01",
+      "title": "一斛珠",
+      "original_title": "如梦奇谭之第一折【一斛珠】",
+      "source_url": "https://ds.163.com/article/5fb556b7517f0f203a76fd59/",
+      "source_author": "叫我小金金吧",
+      "published_date": "2020-11-18",
+      "preparation": [
+        "角色等级至少 50 级，五人组队，全员各带一张一斛珠戏票。",
+        "在建邺城（49，131）找梨园小贩，用 150 点副本积分买一斛珠戏票。",
+        "提前备一份烤鸭或烤肉，品质不限。",
+        "到建邺城（18，126）找癫散班主，选择开启如梦奇谭，再选一斛珠。"
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "stage": "崔府喜宴",
+          "instruction": "在四方城和图中标黄的 NPC 交谈，直到随机的任务 NPC 出现。",
+          "notes": [
+            "地图标出了 20 个候选 NPC。"
+          ],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 2,
+          "stage": "崔府喜宴",
+          "instruction": "和四方城（34，47）的看热闹的小姑娘对话。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 3,
+          "stage": "崔府喜宴",
+          "instruction": "在四方城（35，76）找鸾儿，进入战斗。",
+          "notes": [
+            "先集火主怪，酌情封印前排；主怪倒下后清前排，后排最后处理。后排齐全时，主怪使用狮搏；后排减员后要防鹰击。"
+          ],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 4,
+          "stage": "崔府喜宴",
+          "instruction": "在四方城（19，71）找叶夫人，进入战斗。",
+          "notes": [
+            "先逐个清理后排小怪，保留主怪；再清前排，最后收掉主怪。后排减员后，主怪会从寒冰咒转用龙卷雨击和水攻。"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 5,
+          "stage": "巧取证物",
+          "instruction": "到崔府正厅（32，20）和沈唐对话，传送回四方城。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 6,
+          "stage": "巧取证物",
+          "instruction": "在四方城（43，45）把烤鸭或烤肉交给守门狗儿。",
+          "notes": [
+            "食物品质不限。"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 7,
+          "stage": "巧取证物",
+          "instruction": "再次找守门狗儿，传送到顶级豪宅（鸾儿闺房）。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 8,
+          "stage": "巧取证物",
+          "instruction": "在鸾儿闺房（67，34）点击翠珠梳妆台，拿到一斛珠香粉。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 9,
+          "stage": "巧取证物",
+          "instruction": "在鸾儿闺房（56，34）点击官差，进入战斗。",
+          "notes": [
+            "优先封主怪法术并集火，封中后首回合不会召唤小怪。只封法术时主怪仍会普攻，双封后会防御。已有小怪时，优先清狮驼岭小怪。"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 10,
+          "stage": "女儿心意",
+          "instruction": "把一斛珠香粉交给崔府正厅（30，21）的崔明珠。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 11,
+          "stage": "女儿心意",
+          "instruction": "继续和崔明珠对话，传送到海氏药铺。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 12,
+          "stage": "女儿心意",
+          "instruction": "找海氏药铺（19，5）的海老人取得胭脂草，传送回四方城。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 13,
+          "stage": "女儿心意",
+          "instruction": "在四方城（12，68）点击沈唐，进入战斗。",
+          "notes": [
+            "先清前排并适当封印，再清后排，最后杀主怪。主怪残血时会吞掉后排小怪并回满血。"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 14,
+          "stage": "追缉真凶",
+          "instruction": "在四方城（35，20）找垫脚的箱子，上四方城二层。沿血迹往（211，103）走，途中打完三场战斗。",
+          "notes": [
+            "沿路怪物法伤略高，逐个击杀并视情况封印。"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 15,
+          "stage": "追缉真凶",
+          "instruction": "三场打完后，在四方城（211，103）点击幽光轮，传送到沧浪墟。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 16,
+          "stage": "前尘往事",
+          "instruction": "最终战前可到沧浪墟（51，14）找超级巫医，补满召唤兽状态。",
+          "notes": [],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 17,
+          "stage": "前尘往事",
+          "instruction": "在沧浪墟（69，33）点击沈唐，开启最终战。",
+          "notes": [
+            "主怪有神迹。场上封印达到 3 个单位时，主怪会在当回合使用晶清诀。",
+            "稳妥打法是先封一只狮驼岭怪，集火另一只；接着封主怪，清混沌兽和夜叉，再处理主怪及其余小怪。",
+            "原图另给了一种打法：开局封一只狮驼岭怪并集火主怪，再控制另一只狮驼岭怪，清混沌兽、夜叉及剩余敌人。",
+            "主怪依「悲歌」与「欢喜」的数量切换技能：相等时用天崩地裂，「悲歌」较多时用翻江搅海，较少时用断岳势；两种怪都没了时用秘制失心符。"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 18,
+          "stage": "前尘往事",
+          "instruction": "最终战结束后等动画播完，任务完成。",
+          "notes": [],
+          "image_ids": [
+            "image-05"
+          ]
+        }
+      ],
+      "notes": [
+        "任务限时 180 分钟。同一剧目每周每人只能领取一次，失败也算占用当周次数。",
+        "必须五人组队领取；除单人环节外，推进时至少要有三名领取该任务的玩家参加。",
+        "每周一零点随机刷新剧目，可从日历（Alt+K）的任务页查看。周二维护会清空进行中的任务，避免在维护前领取。",
+        "普通战斗阵亡有正常死亡损失。双倍、精修时间和回梦丹不加成该任务奖励。",
+        "离开场景后，可再找癫散班主，选择继续观看如梦奇谭，返回当前任务对应的场景。"
+      ],
+      "images": [
+        {
+          "id": "image-01",
+          "url": "https://img.166.net/reunionpub/1_kol_20250116_c4e5e1b05f3ca192cea605aa00f4a990.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "玩法说明，包括戏票、组队门槛、限时与退出后返回方式。",
+          "source_labels": []
+        },
+        {
+          "id": "image-02",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201119/011312-ydthijuwm5.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "开场准备、四方城候选 NPC 分布及鸾儿战。",
+          "source_labels": [
+            {
+              "number": "图 2-1",
+              "label": "四方城相关 NPC"
+            },
+            {
+              "number": "图 2-2",
+              "label": "鸾儿"
+            }
+          ]
+        },
+        {
+          "id": "image-03",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201121/235615-u6t85zfsv4.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "叶夫人战，以及找守门狗儿、取香粉和打官差的流程。",
+          "source_labels": [
+            {
+              "number": "图 2-3",
+              "label": "叶夫人"
+            },
+            {
+              "number": "图 2-4",
+              "label": "官差"
+            }
+          ]
+        },
+        {
+          "id": "image-04",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210823/122143-k64b5z7i31.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "交香粉、找海老人、打沈唐，并沿二层血迹追击。",
+          "source_labels": [
+            {
+              "number": "图 2-5",
+              "label": "沈唐"
+            },
+            {
+              "number": "图 2-6",
+              "label": "夜影迷踪"
+            }
+          ]
+        },
+        {
+          "id": "image-05",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210126/124145-k5hjgi746e.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "沧浪墟补给、沈唐最终战的机制与打法。",
+          "source_labels": [
+            {
+              "number": "图 2-7",
+              "label": "沈唐"
+            }
+          ]
+        },
+        {
+          "id": "image-06",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201121/235526-pta2ksig3f.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "奇谭小结与 175 级队长的经验、金钱奖励表。",
+          "source_labels": [
+            {
+              "number": "表 3-1",
+              "label": "基础奖励（175 级队长）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rumeng-qianchen-02",
+      "chapter": "如梦前尘",
+      "number": "02",
+      "title": "双城记",
+      "original_title": "如梦奇谭之第二折【双城记】",
+      "source_url": "https://ds.163.com/article/5fb3feeef7feba02b9218518/",
+      "source_author": "叫我小金金吧",
+      "published_date": "2020-11-17",
+      "preparation": [
+        "角色至少 50 级，五人组队，所有成员各带一张对应的戏票。",
+        "找建邺城（49，131）的梨园小贩，用 150 点副本积分购买双城记戏票。",
+        "找建邺城（18，126）的癫散班主开启如梦奇谭，选择双城记。",
+        "队伍可配一名封系和一名回复，其余三位自由搭配。"
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "stage": "此去一别",
+          "instruction": "开启剧目后，队伍变成五位剧情人物，先看完开场动画。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 2,
+          "stage": "此去一别",
+          "instruction": "到葵园（76，54）点击黑衣人开战。",
+          "notes": [
+            "可先控制龙宫，清前排再处理主怪，注意保护召唤兽。"
+          ],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 3,
+          "stage": "此去一别",
+          "instruction": "点击葵园（84，56）的宁夫子，由队长按 Alt+3 行礼，等动画结束。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 4,
+          "stage": "各奔东西",
+          "instruction": "解散队伍，找征北军大营（36，89）的校尉官，进入动画。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 5,
+          "stage": "各奔东西",
+          "instruction": "按各自称谓做单人分支，并看完各自的动画。",
+          "notes": [
+            "医工孟秋：找冯医官；让伤兵甲喝白水，帮伤兵乙复位肩膀，为伤兵丙处理刀伤，再回去答题。",
+            "书记谢远：找从事官，完成紫檀藏经阁的三次拓印，每次达到 70%，再答题。",
+            "步兵小虎：找武教头，依次击败甲、乙、丙三个木头人，再与武教头交战。",
+            "厨娘苏苏：找牛大厨，给三个罐子依次选油、醋、酱，再找胡萝卜做蓄力小游戏，20 秒内点满。",
+            "马卒唐木儿：找老马夫，按小地图任务标记找淘淘、乖乖和飞飞，再找老马夫并打玄火神骏。"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 6,
+          "stage": "请君入瓮",
+          "instruction": "在营外树林按任务找随机位置的凌云瀚，触发必败战。",
+          "notes": [
+            "清完小怪后全队防御，等主怪召神秘斥候收尾。"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 7,
+          "stage": "请君入瓮",
+          "instruction": "在营房（50，38）打开箱子，取得半张宝图。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 8,
+          "stage": "请君入瓮",
+          "instruction": "将半张宝图给凌云瀚并再次对话，进沙盘。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 9,
+          "stage": "请君入瓮",
+          "instruction": "按任务目标凑出指定和，找对应数字的算筹子开战。",
+          "notes": [
+            "目标为 30 时，可以打九、八、七、六；各算筹子坐标见配图。"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 10,
+          "stage": "请君入瓮",
+          "instruction": "在沙盘按任务追踪找随机位置的玄机之并战斗。",
+          "notes": [
+            "可封神木林，清前排、主怪，再清剩余敌人。"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 11,
+          "stage": "请君入瓮",
+          "instruction": "找沙盘（63，2）的凌云瀚做演算，将星星放进对应颜色的栏位。",
+          "notes": [],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 12,
+          "stage": "请君入瓮",
+          "instruction": "继续找凌云瀚，传送到宁州城废墟。",
+          "notes": [],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 13,
+          "stage": "请君入瓮",
+          "instruction": "右键用已经解密的宝图获得随机坐标，到指定位置再次使用，进宁州地下城。",
+          "notes": [],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 14,
+          "stage": "双城传说",
+          "instruction": "和身边的凌云瀚交谈后向北，沿路点破旧的灯笼。",
+          "notes": [
+            "原图给了候选坐标，途中会遇到邪影尸、嗜血恶兽两种战斗，各两场。"
+          ],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 15,
+          "stage": "双城传说",
+          "instruction": "点宁州地下城（29，107）的宝库之门，打首领。",
+          "notes": [
+            "可封狮驼岭，先清前排再打狮驼岭和主怪。封印超过两个单位会触发晶清诀；后排残血会起苍白纸人，化生寺和普陀山会复活后排。"
+          ],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 16,
+          "stage": "双城传说",
+          "instruction": "打完再点宝库之门，看完动画结束。",
+          "notes": [],
+          "image_ids": [
+            "image-06"
+          ]
+        }
+      ],
+      "notes": [
+        "剧目限时 180 分钟，每人每周只能领取一次，失败也计入当周次数。",
+        "领取时需要五人组队。除单人任务外，推进时至少要有三名已领任务的队员参与。",
+        "剧目周一零点刷新，可在日历（Alt+K）的任务页查看。周二维护会清除正在进行的任务。",
+        "离开任务场景后，找癫散班主选择继续观看如梦奇谭，可以回到当前任务场景。",
+        "凌云瀚的必败战要等他召出神秘斥候，提前阵亡仍可能有正常死亡损失。"
+      ],
+      "images": [
+        {
+          "id": "image-01",
+          "url": "https://img.166.net/reunionpub/1_kol_20250116_d4d336debdc72036ccb049821b8b6a1d.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "原文的参与条件、领取方式与玩法说明。",
+          "source_labels": []
+        },
+        {
+          "id": "image-02",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201118/004158-0bivgp5tw6.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "开场黑衣人战及宁夫子行礼地点。",
+          "source_labels": [
+            {
+              "number": "图2-1",
+              "label": "黑衣人"
+            }
+          ]
+        },
+        {
+          "id": "image-03",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201124/232400-bq56cps20m.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "五个单人分支，含拓印界面与木头人、武教头战。",
+          "source_labels": [
+            {
+              "number": "图2-2",
+              "label": "拓印"
+            },
+            {
+              "number": "图2-3",
+              "label": "木头人"
+            },
+            {
+              "number": "图2-4",
+              "label": "武教头"
+            }
+          ]
+        },
+        {
+          "id": "image-04",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201118/004605-qiyskzt32l.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "凌云瀚必败战、箱子与算筹子分布。",
+          "source_labels": [
+            {
+              "number": "图2-5",
+              "label": "凌云瀚"
+            },
+            {
+              "number": "图2-6",
+              "label": "算筹子（坐标）"
+            },
+            {
+              "number": "图2-7",
+              "label": "算筹子（战斗）"
+            }
+          ]
+        },
+        {
+          "id": "image-05",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201118/004635-9ugyf3cd8j.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "玄机之战、星星演算及宝图用法。",
+          "source_labels": [
+            {
+              "number": "图2-8",
+              "label": "玄机之"
+            },
+            {
+              "number": "图2-9",
+              "label": "演算"
+            }
+          ]
+        },
+        {
+          "id": "image-06",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210126/124416-v93gyhst50.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "灯笼位置、两类沿途战斗与宝库首领。",
+          "source_labels": [
+            {
+              "number": "图2-10",
+              "label": "破旧的灯笼（坐标）"
+            },
+            {
+              "number": "图2-11",
+              "label": "邪影尸"
+            },
+            {
+              "number": "图2-12",
+              "label": "嗜血恶兽"
+            },
+            {
+              "number": "图2-13",
+              "label": "宝库之门"
+            }
+          ]
+        },
+        {
+          "id": "image-07",
+          "url": "https://img.166.net/reunionpub/ds/kol/20211013/160408-90gnwqy8fo.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "原文的难度小结和基础奖励参考表。",
+          "source_labels": [
+            {
+              "number": "表3-1",
+              "label": "基础奖励（175 级队长）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rumeng-qianchen-03",
+      "chapter": "如梦前尘",
+      "number": "03",
+      "title": "三生石",
+      "original_title": "如梦奇谭之第三折【三生石】",
+      "source_url": "https://ds.163.com/article/5fb696c4517f0f203a782cfb/",
+      "source_author": "叫我小金金吧",
+      "published_date": "2020-11-19",
+      "preparation": [
+        "角色至少 50 级，五人组队，所有成员各带一张对应的戏票。",
+        "找建邺城（49，131）的梨园小贩，用 150 点副本积分购买三生石戏票。",
+        "找建邺城（18，126）的癫散班主开启如梦奇谭，选择三生石。",
+        "备一份梅花酒、百味酒、蛇胆酒或醉生梦死，品质不限。"
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "stage": "鬼使神差",
+          "instruction": "到广陵城（43，73）找路爷爷，传送到广陵县衙。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 2,
+          "stage": "鬼使神差",
+          "instruction": "找广陵县衙（28，19）的刺史大人，传送到幽都。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 3,
+          "stage": "鬼使神差",
+          "instruction": "找幽都（118，53）的老头子，交一种准备好的烹饪，进入鬼枫林。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 4,
+          "stage": "枫林探幽",
+          "instruction": "按艮、坎、乾、中、震、巽、离、兑、坤的顺序开启木头机关，边走边打遭遇怪。",
+          "notes": [
+            "机关坐标依次为（12，21）、（44，19）、（72，17）、（49，36）、（12，74）、（28，108）、（54，98）、（74，42）、（86，92）。每次按对话框给出的落点走。"
+          ],
+          "image_ids": [
+            "image-02",
+            "image-03"
+          ]
+        },
+        {
+          "number": 5,
+          "stage": "枫林探幽",
+          "instruction": "等任务提示出现卫临后，到鬼枫林（60，177）找他。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 6,
+          "stage": "枫林探幽",
+          "instruction": "到鬼枫林（82，140）点破罐子拿清风膏，前往广陵县衙。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 7,
+          "stage": "枫林探幽",
+          "instruction": "将清风膏交给刺史大人，进入广陵民居。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 8,
+          "stage": "按图索骥",
+          "instruction": "找广陵民居（13，10）的佟捕快，取得放大镜。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 9,
+          "stage": "按图索骥",
+          "instruction": "按任务给出的五个随机坐标，逐处使用放大镜，完成后进花满楼胭脂铺。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 10,
+          "stage": "按图索骥",
+          "instruction": "点击花满楼胭脂铺（28，21）的胭脂铺老板娘开战，结束后进逍遥医馆。",
+          "notes": [
+            "敌人残血会起苍白纸人；被方寸山封中的目标下一回合容易被集火，按图及时解封。"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 11,
+          "stage": "按图索骥",
+          "instruction": "找逍遥医馆（29，19）的卫临对话。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 12,
+          "stage": "按图索骥",
+          "instruction": "找逍遥医馆（25，18）的老头子开首领战。",
+          "notes": [
+            "优先逐个处理前排。法伤高，原图建议第二回合用罗汉金钟；被锢魂术命中的目标会被点杀，可及时水清。"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 13,
+          "stage": "按图索骥",
+          "instruction": "在逍遥医馆找随机刷新的木盒，取出解药，完成剧目。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 14,
+          "stage": "按图索骥",
+          "instruction": "右键使用解药，有小概率拿到额外物品奖励。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        }
+      ],
+      "notes": [
+        "剧目限时 180 分钟，每人每周只能领取一次，失败也计入当周次数。",
+        "领取时需要五人组队。除单人任务外，推进时至少要有三名已领任务的队员参与。",
+        "剧目周一零点刷新，可在日历（Alt+K）的任务页查看。周二维护会清除正在进行的任务。",
+        "离开任务场景后，找癫散班主选择继续观看如梦奇谭，可以回到当前任务场景。",
+        "原图对鬼枫林总战斗数的两处表述不一致。按九个机关、系统坐标和「卫临」任务提示推进。",
+        "后段怪物会集中点杀，队伍可备水清，尤其留意被方寸山封中的单位。"
+      ],
+      "images": [
+        {
+          "id": "image-01",
+          "url": "https://img.166.net/reunionpub/1_kol_20250116_4efb94ee74d963570082d05e5d0e9df1.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "原文的参与条件、领取方式与玩法说明。",
+          "source_labels": []
+        },
+        {
+          "id": "image-02",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201119/013229-odkb8i3zwh.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "进入鬼枫林、九个木头机关和两场机关战。",
+          "source_labels": [
+            {
+              "number": "图2-1",
+              "label": "鬼枫林（行走顺序）"
+            },
+            {
+              "number": "图2-2-1",
+              "label": "阴阳之幻"
+            },
+            {
+              "number": "图2-2-2",
+              "label": "吉凶之力"
+            }
+          ]
+        },
+        {
+          "id": "image-03",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201119/013412-7jiw123d6c.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "鬼枫林沿途三类敌人，找到卫临和清风膏。",
+          "source_labels": [
+            {
+              "number": "图2-3-1",
+              "label": "火舞狂花"
+            },
+            {
+              "number": "图2-3-2",
+              "label": "胭脂傀儡"
+            },
+            {
+              "number": "图2-3-3",
+              "label": "魅语妖灵"
+            }
+          ]
+        },
+        {
+          "id": "image-04",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210126/124955-l3bad841jp.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "用放大镜查找线索、胭脂铺和逍遥医馆首领战。",
+          "source_labels": [
+            {
+              "number": "图2-4",
+              "label": "胭脂铺老板娘"
+            },
+            {
+              "number": "图2-5",
+              "label": "老头子"
+            }
+          ]
+        },
+        {
+          "id": "image-05",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210128/201602-5b9z4caytk.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "原文的难度小结和基础奖励参考表。",
+          "source_labels": [
+            {
+              "number": "表3-1",
+              "label": "基础奖励（175 级队长）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rumeng-qianchen-04",
+      "chapter": "如梦前尘",
+      "number": "04",
+      "title": "四灵印",
+      "original_title": "如梦奇谭之第四折【四灵印】",
+      "source_url": "https://ds.163.com/article/5fb7e84473b05153927417da/",
+      "source_author": "叫我小金金吧",
+      "published_date": "2020-11-20",
+      "preparation": [
+        "角色至少 50 级，五人组队，所有成员各带一张对应的戏票。",
+        "找建邺城（49，131）的梨园小贩，用 150 点副本积分购买四灵印戏票。",
+        "找建邺城（18，126）的癫散班主开启如梦奇谭，选择四灵印。"
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "stage": "珍玩市集",
+          "instruction": "找珍玩市集（24，24）的贾老板，从道具格选玉器，完成第一次鉴定。",
+          "notes": [
+            "选错不影响推进，队伍中最先完成的人有额外经验、金钱。"
+          ],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 2,
+          "stage": "珍玩市集",
+          "instruction": "找珍玩市集（29，24）的房先生，点击鉴定意见完成第二次鉴定。",
+          "notes": [
+            "选错也不阻碍推进。"
+          ],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 3,
+          "stage": "珍玩市集",
+          "instruction": "回去找贾老板开战。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 4,
+          "stage": "珍玩市集",
+          "instruction": "找珍玩市集（107，75）的茶博士对话。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 5,
+          "stage": "珍玩市集",
+          "instruction": "找珍玩市集（88，84）的白发翁开战，胜利得到山水卷轴。",
+          "notes": [
+            "只打名字是褒义成语的小怪，杀完主怪会跑；击杀贬义怪会召出需要额外击败的拂尘仙子。"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 6,
+          "stage": "明月书斋",
+          "instruction": "找珍玩市集（65，100）的胖轿夫，传送到明月书斋。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 7,
+          "stage": "明月书斋",
+          "instruction": "点击玉瓷画瓶，把山水卷轴放进去。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 8,
+          "stage": "明月书斋",
+          "instruction": "和白云鹤、夜芙蓉、魏小宝逐一对话。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 9,
+          "stage": "明月书斋",
+          "instruction": "点击山水画卷开战，逐个击败迷雾邪将一方。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 10,
+          "stage": "山河迷障",
+          "instruction": "找芦草亭（99，3）的沈无骄，拿到四灵印。右键使用，进入山河迷障，取得山河迷卷。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 11,
+          "stage": "山河迷障",
+          "instruction": "用山河迷卷点击星标取提示，去对应位置找夜芙蓉、江飞影、白云鹤、魏小宝，每找到一位便打一场。",
+          "notes": [
+            "江飞影战优先击杀高伤主怪；白云鹤战注意法伤。打魏小宝时可控大青牛，并照顾被集中攻击的召唤兽。"
+          ],
+          "image_ids": [
+            "image-04",
+            "image-05"
+          ]
+        },
+        {
+          "number": 12,
+          "stage": "山河迷障",
+          "instruction": "找山河迷障（85，115）的白衣书生对话。",
+          "notes": [],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 13,
+          "stage": "山河迷障",
+          "instruction": "点击原地刷出的玉螭之灵，进入首领战。",
+          "notes": [
+            "主怪开场破碎，次回合会起干将莫邪；注意后排高伤害，合理安排减伤。"
+          ],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 14,
+          "stage": "山河迷障",
+          "instruction": "打完等动画结束，任务完成。",
+          "notes": [],
+          "image_ids": [
+            "image-06"
+          ]
+        }
+      ],
+      "notes": [
+        "剧目限时 180 分钟，每人每周只能领取一次，失败也计入当周次数。",
+        "领取时需要五人组队。除单人任务外，推进时至少要有三名已领任务的队员参与。",
+        "剧目周一零点刷新，可在日历（Alt+K）的任务页查看。周二维护会清除正在进行的任务。",
+        "离开任务场景后，找癫散班主选择继续观看如梦奇谭，可以回到当前任务场景。"
+      ],
+      "images": [
+        {
+          "id": "image-01",
+          "url": "https://img.166.net/reunionpub/1_kol_20250116_4cf102b07311cdf845b25f84c71124ae.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "原文的参与条件、领取方式与玩法说明。",
+          "source_labels": []
+        },
+        {
+          "id": "image-02",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201219/134722-3tzduw4p85.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "珍玩市集的两次玉石鉴定。",
+          "source_labels": [
+            {
+              "number": "图2-1",
+              "label": "玉石鉴定①"
+            },
+            {
+              "number": "图2-2",
+              "label": "玉石鉴定②"
+            }
+          ]
+        },
+        {
+          "id": "image-03",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201219/135749-0ygoics8qn.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "贾老板和白发翁战，含褒贬成语机制。",
+          "source_labels": [
+            {
+              "number": "图2-3",
+              "label": "贾老板"
+            },
+            {
+              "number": "图2-4",
+              "label": "白发翁"
+            }
+          ]
+        },
+        {
+          "id": "image-04",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201120/233829-simwr9c3ug.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "从明月书斋进入画卷、四灵印和星标找人。",
+          "source_labels": [
+            {
+              "number": "图2-5",
+              "label": "迷雾邪将"
+            },
+            {
+              "number": "图2-6",
+              "label": "画中景致"
+            }
+          ]
+        },
+        {
+          "id": "image-05",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201120/234009-afl68czmkd.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "四位画中人的战斗阵容。",
+          "source_labels": [
+            {
+              "number": "图2-7",
+              "label": "夜芙蓉"
+            },
+            {
+              "number": "图2-8",
+              "label": "江飞影"
+            },
+            {
+              "number": "图2-9",
+              "label": "白云鹤"
+            },
+            {
+              "number": "图2-10",
+              "label": "魏小宝"
+            }
+          ]
+        },
+        {
+          "id": "image-06",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210126/125746-6g9s2jpcyk.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "白衣书生、玉螭之灵及收尾过程。",
+          "source_labels": [
+            {
+              "number": "图2-11",
+              "label": "玉螭之灵"
+            }
+          ]
+        },
+        {
+          "id": "image-07",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210307/193753-9ssa4e1kot.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "原文的难度小结和基础奖励参考表。",
+          "source_labels": [
+            {
+              "number": "表3-1",
+              "label": "基础奖励（175 级队长）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rumeng-qianchen-05",
+      "chapter": "如梦前尘",
+      "number": "05",
+      "title": "五更寒",
+      "original_title": "如梦奇谭之第五折【五更寒】",
+      "source_url": "https://ds.163.com/article/5fb9b8164ebd8e465de54647/",
+      "source_author": "叫我小金金吧",
+      "published_date": "2020-11-21",
+      "preparation": [
+        "角色至少 50 级，五人组队，所有成员各带一张对应的戏票。",
+        "找建邺城（49，131）的梨园小贩，用 150 点副本积分购买五更寒戏票。",
+        "找建邺城（18，126）的癫散班主开启如梦奇谭，选择五更寒。",
+        "如队伍法抗偏低，建议提前准备罗汉金钟与恢复手段。"
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "stage": "求签祈福",
+          "instruction": "在大雄宝殿（23，16）找惠明长老求签。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 2,
+          "stage": "求签祈福",
+          "instruction": "再次找惠明长老求签并开战，胜利拿签文。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 3,
+          "stage": "求签祈福",
+          "instruction": "找大雄宝殿（34，12）的小沙弥，去竹林精舍。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 4,
+          "stage": "采办货物",
+          "instruction": "把签文交给竹林精舍（34，14）的竹罗汉，拿货物清单，进入长风航路。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 5,
+          "stage": "采办货物",
+          "instruction": "右键打开货物清单，到对应港口买随机要求的未完成布匹。",
+          "notes": [
+            "用 Tab 小地图自动寻路，配图列出九种货物及相应港口。"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 6,
+          "stage": "采办货物",
+          "instruction": "和港口商人交互时处理触发的三场战斗。",
+          "notes": [
+            "逐个击杀，及时回复。"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 7,
+          "stage": "采办货物",
+          "instruction": "买齐后打开货物清单确认采购完成，去忘忧海。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 8,
+          "stage": "采办货物",
+          "instruction": "对忘忧海（138，62）的老村长按 Alt+3 行礼。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 9,
+          "stage": "采办货物",
+          "instruction": "在忘忧海和三位随机渔民对话；Tab 小地图勾选任务可定位。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 10,
+          "stage": "采办货物",
+          "instruction": "找忘忧海（109，91）的小宝，去客房。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 11,
+          "stage": "采办货物",
+          "instruction": "点客房（16，16）的黑麻垂帘，进入夜幕下的忘忧海。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 12,
+          "stage": "击败魔化村民",
+          "instruction": "按任务自动寻路找对应渔夫，打邪影妖灵。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 13,
+          "stage": "击败魔化村民",
+          "instruction": "点（86，90）赌徒造型的魔化村民开战。",
+          "notes": [
+            "可先控杀魔王寨，再清其他敌人。"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 14,
+          "stage": "击败魔化村民",
+          "instruction": "点（45，10）山贼造型的魔化村民开战。",
+          "notes": [
+            "可封两个龙宫，集火主怪，再清其余。"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 15,
+          "stage": "击败魔化村民",
+          "instruction": "点（74，21）碧水夜叉造型的魔化村民开战。",
+          "notes": [
+            "优先处理地府与化生，再打普陀。"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 16,
+          "stage": "击败魔化村民",
+          "instruction": "点（47，72）的魔化村长开战。",
+          "notes": [
+            "战斗伤害高，可先控两个神木林，逐个处理前排；注意方寸封印。"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 17,
+          "stage": "击败八足海妖",
+          "instruction": "点（123，43）的八足海妖开战。",
+          "notes": [
+            "可封一个龙宫，逐个清理前排；留意地府锢魂术后的点杀，酌情使用罗汉金钟。"
+          ],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 18,
+          "stage": "击败八足海妖",
+          "instruction": "点夜幕下的忘忧海（28，97）的纸灯笼进入动画。",
+          "notes": [],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 19,
+          "stage": "击败八足海妖",
+          "instruction": "等动画播完，任务结束。",
+          "notes": [],
+          "image_ids": [
+            "image-06"
+          ]
+        }
+      ],
+      "notes": [
+        "剧目限时 180 分钟，每人每周只能领取一次，失败也计入当周次数。",
+        "领取时需要五人组队。除单人任务外，推进时至少要有三名已领任务的队员参与。",
+        "剧目周一零点刷新，可在日历（Alt+K）的任务页查看。周二维护会清除正在进行的任务。",
+        "离开任务场景后，找癫散班主选择继续观看如梦奇谭，可以回到当前任务场景。",
+        "魔化村长和八足海妖两场伤害明显高于前段，开战前补状态。"
+      ],
+      "images": [
+        {
+          "id": "image-01",
+          "url": "https://img.166.net/reunionpub/1_kol_20250116_a8d27fed6210547cb061bc0e4e149256.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "原文的参与条件、领取方式与玩法说明。",
+          "source_labels": []
+        },
+        {
+          "id": "image-02",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201122/000804-ikl3u5mzq6.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "惠明长老的签文、求签战和传送。",
+          "source_labels": [
+            {
+              "number": "图2-1",
+              "label": "幸运签文"
+            },
+            {
+              "number": "图2-2",
+              "label": "惠明长老"
+            }
+          ]
+        },
+        {
+          "id": "image-03",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201122/000834-stpsld3065.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "随机布匹采购单和港口商人地图，及忘忧海客房入口。",
+          "source_labels": [
+            {
+              "number": "图2-3",
+              "label": "采办货物"
+            },
+            {
+              "number": "图2-4",
+              "label": "港口商人"
+            }
+          ]
+        },
+        {
+          "id": "image-04",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201122/000904-p2evsldjf6.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "邪影妖灵战、赌徒和山贼造型的魔化村民战。",
+          "source_labels": [
+            {
+              "number": "图2-5",
+              "label": "邪影妖灵"
+            },
+            {
+              "number": "图2-6",
+              "label": "魔化村民（赌徒）"
+            },
+            {
+              "number": "图2-7",
+              "label": "魔化村民（山贼）"
+            }
+          ]
+        },
+        {
+          "id": "image-05",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201122/000932-c3uspte7wq.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "碧水夜叉造型的魔化村民与魔化村长。",
+          "source_labels": [
+            {
+              "number": "图2-8",
+              "label": "魔化村民（碧水夜叉）"
+            },
+            {
+              "number": "图2-9",
+              "label": "魔化村民"
+            }
+          ]
+        },
+        {
+          "id": "image-06",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210126/125916-e9hdijsyot.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "八足海妖战和纸灯笼收尾。",
+          "source_labels": [
+            {
+              "number": "图2-10",
+              "label": "八足海妖"
+            }
+          ]
+        },
+        {
+          "id": "image-07",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210205/000325-jfl3sir145.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "原文的难度小结和基础奖励参考表。",
+          "source_labels": [
+            {
+              "number": "表3-1",
+              "label": "基础奖励（175 级队长）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rumeng-qianchen-06",
+      "chapter": "如梦前尘",
+      "number": "06",
+      "title": "六棱雪",
+      "original_title": "如梦奇谭之第六折【六棱雪】",
+      "source_url": "https://ds.163.com/article/5fbe294312b80d5332ae3cc6/",
+      "source_author": "叫我小金金吧",
+      "published_date": "2020-11-25",
+      "preparation": [
+        "角色至少 50 级，五人组队，所有成员各带一张对应的戏票。",
+        "找建邺城（49，131）的梨园小贩，用 150 点副本积分购买六棱雪戏票。",
+        "找建邺城（18，126）的癫散班主开启如梦奇谭，选择六棱雪。",
+        "队伍建议有一名封系和一名回复。"
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "stage": "进入雪隐窟",
+          "instruction": "点城郊青山（50，223）的碧血蛮妖开战。",
+          "notes": [
+            "可控一只狮驼岭怪，先集火一只黑山老妖，再交换控制目标并逐个清理。"
+          ],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 2,
+          "stage": "进入雪隐窟",
+          "instruction": "找城郊青山（54，221）的无名小妖对话。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 3,
+          "stage": "进入雪隐窟",
+          "instruction": "找城郊青山（312，155）的茶摊老板，去芦草庵。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 4,
+          "stage": "进入雪隐窟",
+          "instruction": "把药方交给芦草庵（81，54）的陶弘景。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 5,
+          "stage": "进入雪隐窟",
+          "instruction": "找芦草庵（71，52）的雪儿，去雪隐窟。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 6,
+          "stage": "进入雪隐窟",
+          "instruction": "将药材交给雪隐窟（43，71）的雪灵狐。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 7,
+          "stage": "进入雪隐窟",
+          "instruction": "找雪隐窟（56，66）的紫霞云雀对话。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 8,
+          "stage": "进入雪隐窟",
+          "instruction": "把六棱雪花镖交给雪灵狐。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 9,
+          "stage": "进入雪隐窟",
+          "instruction": "再次找雪灵狐，听御敌方法并看完动画。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 10,
+          "stage": "雪隐窟防守",
+          "instruction": "动画后查看战况，确认波次和剩余灵气。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 11,
+          "stage": "雪隐窟防守",
+          "instruction": "点击碧血蛮妖，清掉三场战斗。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 12,
+          "stage": "雪隐窟防守",
+          "instruction": "点击魅影毒蝎，清掉三场战斗，遇到不同阵容按图处理。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 13,
+          "stage": "雪隐窟防守",
+          "instruction": "点击炎火鬼蝶，先认主怪门派和小怪造型，判断召唤类型。",
+          "notes": [
+            "无互召时可按大唐、魔王、龙宫、地府、主怪的顺序打；成对互召时同步击杀逐浪妖与裂地魔、鬼木伞与乌金妖；五行召唤时按裂地魔、乌金妖、逐浪妖、鬼木伞、主怪的顺序。被封的小怪不会召唤。"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 14,
+          "stage": "锦雀首领战",
+          "instruction": "点锦雀开首领战。",
+          "notes": [
+            "控制一个高伤物理怪并集火另一个；召唤兽可适当防御，减少被主怪击倒。"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 15,
+          "stage": "锦雀首领战",
+          "instruction": "打完看完动画，任务结束。",
+          "notes": [],
+          "image_ids": [
+            "image-05"
+          ]
+        }
+      ],
+      "notes": [
+        "剧目限时 180 分钟，每人每周只能领取一次，失败也计入当周次数。",
+        "领取时需要五人组队。除单人任务外，推进时至少要有三名已领任务的队员参与。",
+        "剧目周一零点刷新，可在日历（Alt+K）的任务页查看。周二维护会清除正在进行的任务。",
+        "离开任务场景后，找癫散班主选择继续观看如梦奇谭，可以回到当前任务场景。",
+        "守窟时每波三只蛊虫，清完当前波会立即出下一波。第一波未在十分钟内清完，第二波也会加入。",
+        "蛊虫存活会消耗剧情角色灵气；想拿「如珠如宝」成就，尽快打首只及播完每波末只的战斗动画。"
+      ],
+      "images": [
+        {
+          "id": "image-01",
+          "url": "https://img.166.net/reunionpub/1_kol_20250116_2addecd52eb1325fd35333a16d805289.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "原文的参与条件、领取方式与玩法说明。",
+          "source_labels": []
+        },
+        {
+          "id": "image-02",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201125/174621-i51u97rc3j.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "开场、雪隐窟交接和防守计时机制。",
+          "source_labels": [
+            {
+              "number": "图2-1",
+              "label": "黑衣人"
+            },
+            {
+              "number": "图2-2",
+              "label": "战况"
+            }
+          ]
+        },
+        {
+          "id": "image-03",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201125/174717-vpbnwtokd8.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "碧血蛮妖和两种魅影毒蝎战。",
+          "source_labels": [
+            {
+              "number": "图2-3",
+              "label": "碧血蛮妖"
+            },
+            {
+              "number": "图2-4",
+              "label": "魅影毒蝎①"
+            },
+            {
+              "number": "图2-5",
+              "label": "魅影毒蝎②"
+            }
+          ]
+        },
+        {
+          "id": "image-04",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210312/175943-5ofkvtdlh2.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "炎火鬼蝶的三种召唤机制。",
+          "source_labels": [
+            {
+              "number": "图2-6",
+              "label": "炎火鬼蝶①"
+            },
+            {
+              "number": "图2-7",
+              "label": "炎火鬼蝶②"
+            },
+            {
+              "number": "图2-8",
+              "label": "炎火鬼蝶③"
+            }
+          ]
+        },
+        {
+          "id": "image-05",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210126/130333-ap75kefdou.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "锦雀首领战及完成动画。",
+          "source_labels": [
+            {
+              "number": "图2-9",
+              "label": "锦雀"
+            }
+          ]
+        },
+        {
+          "id": "image-06",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201125/174943-yao6w0kjpl.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "原文的难度小结和基础奖励参考表。",
+          "source_labels": [
+            {
+              "number": "表3-1",
+              "label": "基础奖励（175 级队长）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rumeng-qianchen-07",
+      "chapter": "如梦前尘",
+      "number": "07",
+      "title": "七星冢",
+      "original_title": "如梦奇谭之第七折【七星冢】",
+      "source_url": "https://ds.163.com/article/5fbe93dc12b80d5332aee456/",
+      "source_author": "叫我小金金吧",
+      "published_date": "2020-11-25",
+      "preparation": [
+        "角色至少 50 级，五人组队，所有成员各带一张对应的戏票。",
+        "找建邺城（49，131）的梨园小贩，用 150 点副本积分购买七星冢戏票。",
+        "找建邺城（18，126）的癫散班主开启如梦奇谭，选择七星冢。",
+        "原图推荐一名封系、两名回复、两名输出。"
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "stage": "寻药",
+          "instruction": "找荼蘼香铺（25，13）的香铺老板，进入药圃。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 2,
+          "stage": "寻药",
+          "instruction": "在药圃采齐五类随机药物。",
+          "notes": [
+            "可问（70，13）的采药小童，也可按图逐处点药物；物种每次会变。"
+          ],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 3,
+          "stage": "寻药",
+          "instruction": "采齐后再找采药小童，去回首山。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 4,
+          "stage": "寻碑",
+          "instruction": "在回首山（192，7）找林白芷，开启冷香萦绕状态。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 5,
+          "stage": "寻碑",
+          "instruction": "往回首山（629，7）找界碑，处理途中五场战斗。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 6,
+          "stage": "寻碑",
+          "instruction": "每赢一场获得一颗冷香丸，必要时在冷香萦绕界面使用。",
+          "notes": [
+            "清醒状态持续 60 秒，可避免行进中随机倒退或跳到别处。"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 7,
+          "stage": "寻碑",
+          "instruction": "点击界碑，传送到七星镇。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 8,
+          "stage": "探查香气",
+          "instruction": "询问镇上五名 NPC，其中镇上青年必出并触发战斗。",
+          "notes": [
+            "小地图勾选任务可找其余四人；同造型敌人要同时击杀，或在其出手前击杀另一只，避免互召。"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 9,
+          "stage": "探查香气",
+          "instruction": "找七星镇（19，96）的快活楼杂役，进入前厅。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 10,
+          "stage": "探查香气",
+          "instruction": "点快活楼前厅（43，11）的林白芷，进入护卫剧情必败战，随后进快活楼地牢。",
+          "notes": [
+            "原图建议开战前收回召唤兽，入战后防御即可。"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 11,
+          "stage": "探查香气",
+          "instruction": "找地牢（23，15）的林白芷对话两次。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 12,
+          "stage": "探查香气",
+          "instruction": "点地牢（18，12）的地牢守卫，进快活楼庭院。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 13,
+          "stage": "毁熏炉",
+          "instruction": "按小地图任务逐一点击八个熏炉，处理其中三场战斗。",
+          "notes": [
+            "可封后排，优先清伤害较高的前排。"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 14,
+          "stage": "解决护院",
+          "instruction": "在快活楼庭院（133，108）点庭院巡守开战。",
+          "notes": [
+            "先逐个清前排，酌情封凌波城。"
+          ],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 15,
+          "stage": "阻止林白术",
+          "instruction": "在快活楼庭院（135，111）点林白术开首领战。",
+          "notes": [
+            "先封凌波城并集火主怪；前排只剩两只或更少时，主怪会召傀儡卫卒补满。注意用水清或晶清解封。"
+          ],
+          "image_ids": [
+            "image-07"
+          ]
+        },
+        {
+          "number": 16,
+          "stage": "阻止林白术",
+          "instruction": "在快活楼庭院（133，110）点林白芷进入动画。",
+          "notes": [],
+          "image_ids": [
+            "image-07"
+          ]
+        },
+        {
+          "number": 17,
+          "stage": "阻止林白术",
+          "instruction": "等动画播完，任务完成。",
+          "notes": [],
+          "image_ids": [
+            "image-07"
+          ]
+        }
+      ],
+      "notes": [
+        "剧目限时 180 分钟，每人每周只能领取一次，失败也计入当周次数。",
+        "领取时需要五人组队。除单人任务外，推进时至少要有三名已领任务的队员参与。",
+        "剧目周一零点刷新，可在日历（Alt+K）的任务页查看。周二维护会清除正在进行的任务。",
+        "离开任务场景后，找癫散班主选择继续观看如梦奇谭，可以回到当前任务场景。",
+        "前厅护卫是剧情必败战；结尾林白术战的前排补怪机制另行处理。"
+      ],
+      "images": [
+        {
+          "id": "image-01",
+          "url": "https://img.166.net/reunionpub/1_kol_20250116_f0aee52d7913afbafecb23ab647cb74f.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "原文的参与条件、领取方式与玩法说明。",
+          "source_labels": []
+        },
+        {
+          "id": "image-02",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201126/012221-yih3o57ptz.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "香铺入口、随机采药和药圃位置。",
+          "source_labels": [
+            {
+              "number": "图2-1",
+              "label": "药物位置"
+            }
+          ]
+        },
+        {
+          "id": "image-03",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201126/012253-mji4yhwobe.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "回首山的冷香丸机制、界碑及三类途中战斗。",
+          "source_labels": [
+            {
+              "number": "图2-2",
+              "label": "途中遇怪类型①"
+            },
+            {
+              "number": "图2-3",
+              "label": "途中遇怪类型②"
+            },
+            {
+              "number": "图2-4",
+              "label": "途中遇怪类型③"
+            }
+          ]
+        },
+        {
+          "id": "image-04",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201126/012325-bvlyf6dh2u.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "镇上青年战、林白芷与前厅必败剧情战。",
+          "source_labels": [
+            {
+              "number": "图2-5",
+              "label": "镇上青年"
+            },
+            {
+              "number": "图2-6",
+              "label": "护卫"
+            }
+          ]
+        },
+        {
+          "id": "image-05",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201126/012354-sdkcg34if7.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "熏炉地点与三场随机熏炉战。",
+          "source_labels": [
+            {
+              "number": "图2-7",
+              "label": "熏炉①"
+            },
+            {
+              "number": "图2-8",
+              "label": "熏炉②"
+            },
+            {
+              "number": "图2-9",
+              "label": "熏炉③"
+            }
+          ]
+        },
+        {
+          "id": "image-06",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201126/012419-pqlr9dj6um.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "快活楼庭院巡守的战斗。",
+          "source_labels": [
+            {
+              "number": "图2-10",
+              "label": "庭院巡守"
+            }
+          ]
+        },
+        {
+          "id": "image-07",
+          "url": "https://img.166.net/reunionpub/ds/kol/20220603/121634-f0iz61hvqd.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "林白术的前排补怪机制与结尾动画。",
+          "source_labels": [
+            {
+              "number": "图2-11",
+              "label": "林白术"
+            }
+          ]
+        },
+        {
+          "id": "image-08",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210207/184647-kqyp1ilw24.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "原文的难度小结和基础奖励参考表。",
+          "source_labels": [
+            {
+              "number": "表3-1",
+              "label": "基础奖励（175 级队长）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rumeng-qianchen-08",
+      "chapter": "如梦前尘",
+      "number": "08",
+      "title": "八行书",
+      "original_title": "如梦奇谭之第八折【八行书】",
+      "source_url": "https://ds.163.com/article/5fc04f964ebd8e465dec9e13/",
+      "source_author": "叫我小金金吧",
+      "published_date": "2020-11-26",
+      "preparation": [
+        "角色至少 50 级，五人组队，所有成员各带一张对应的戏票。",
+        "找建邺城（49，131）的梨园小贩，用 150 点副本积分购买八行书戏票。",
+        "找建邺城（18，126）的癫散班主开启如梦奇谭，选择八行书。",
+        "可配一名封系和一名回复；末战较长，可准备蓝药。"
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "stage": "找回行李",
+          "instruction": "在无尽沙海顺任务坐标点击清沙，也可直接点路上遇到的清沙。",
+          "notes": [
+            "交互可能遇怪，也可能把队伍送到下一个沙点。"
+          ],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 2,
+          "stage": "找回行李",
+          "instruction": "继续点击清沙，完成三场战斗。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 3,
+          "stage": "找回行李",
+          "instruction": "在无尽沙海（276，25）和老丈对话两次，进入蜃海城。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 4,
+          "stage": "取信城主",
+          "instruction": "找蜃海城（36，30）的祭司，进入城主府。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 5,
+          "stage": "取信城主",
+          "instruction": "在城主府（55，27）点击扶乩灵笺，按图中所给顺序完成指定汉字的笔画小游戏。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 6,
+          "stage": "了解现状",
+          "instruction": "找蜃海城（142，95）的祭司对话。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 7,
+          "stage": "了解现状",
+          "instruction": "在附近巡逻，清掉三场沙海斥候战。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 8,
+          "stage": "完成补给",
+          "instruction": "找蜃海城内四个随机 NPC，分别完成他们的补给任务。",
+          "notes": [
+            "四类任务是交五个指定三药（不限品质）、做悲伤动作（Alt+8）、按随机坐标找黑麦草、打哈密瓜。打瓜优先攻击青涩目标，熟透后每次受击仅掉一点血。"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 9,
+          "stage": "完成补给",
+          "instruction": "回蜃海城（142，95）找祭司，进入卧房。",
+          "notes": [],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 10,
+          "stage": "质问祭司",
+          "instruction": "和卧房（20，15）的神秘女子对话两次。",
+          "notes": [],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 11,
+          "stage": "质问祭司",
+          "instruction": "点书房（7，14）的书架，把外形相同的书配成三组并确认。",
+          "notes": [],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 12,
+          "stage": "质问祭司",
+          "instruction": "点书房（12，13）的神秘信笺进入祭司战。",
+          "notes": [
+            "可先控制一只狮驼岭、集火另一只，再处理方寸、魔王寨和余怪；主怪残血会跑。"
+          ],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 13,
+          "stage": "抵御沙怪",
+          "instruction": "找城主府（66，33）的城主对话。",
+          "notes": [],
+          "image_ids": [
+            "image-07"
+          ]
+        },
+        {
+          "number": 14,
+          "stage": "抵御沙怪",
+          "instruction": "点蜃海城（125，83）的城主，完成三轮排兵布阵。",
+          "notes": [
+            "狂沙战车用枪，凶噬兽用骑，销金连弩用步，聚沙妖兵用弓。每轮至少克制两个才进正常战。"
+          ],
+          "image_ids": [
+            "image-07"
+          ]
+        },
+        {
+          "number": 15,
+          "stage": "击败沙海鬼将",
+          "instruction": "点击蜃海城（98，59）的沙海鬼将开最终战。",
+          "notes": [
+            "主怪前期双抗高，召齐五只小怪并使用野兽之力时抗性下降，趁此集火。留意掉蓝和伤势；祭司被封后会用罗汉、圣灵之甲和水清等特技。"
+          ],
+          "image_ids": [
+            "image-08"
+          ]
+        },
+        {
+          "number": 16,
+          "stage": "击败沙海鬼将",
+          "instruction": "找无尽沙海（280，12）的紫鸾进入动画。",
+          "notes": [],
+          "image_ids": [
+            "image-08"
+          ]
+        },
+        {
+          "number": 17,
+          "stage": "击败沙海鬼将",
+          "instruction": "动画播放完毕，任务结束。",
+          "notes": [],
+          "image_ids": [
+            "image-08"
+          ]
+        }
+      ],
+      "notes": [
+        "剧目限时 180 分钟，每人每周只能领取一次，失败也计入当周次数。",
+        "领取时需要五人组队。除单人任务外，推进时至少要有三名已领任务的队员参与。",
+        "剧目周一零点刷新，可在日历（Alt+K）的任务页查看。周二维护会清除正在进行的任务。",
+        "离开任务场景后，找癫散班主选择继续观看如梦奇谭，可以回到当前任务场景。",
+        "排兵布阵至少克制两个敌方单位，才能进入正常战；误入必败战可按原图提示逃跑。"
+      ],
+      "images": [
+        {
+          "id": "image-01",
+          "url": "https://img.166.net/reunionpub/1_kol_20250116_0e321342c4d418dfcd744bf06eba1d32.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "原文的参与条件、领取方式与玩法说明。",
+          "source_labels": []
+        },
+        {
+          "id": "image-02",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201127/013014-akqfy8c3h7.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "清沙触发战斗与老丈传送。",
+          "source_labels": [
+            {
+              "number": "图2-1",
+              "label": "清沙"
+            }
+          ]
+        },
+        {
+          "id": "image-03",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201127/013041-63mcauitw4.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "扶乩灵笺的笔画顺序与城主府入口。",
+          "source_labels": [
+            {
+              "number": "图2-2",
+              "label": "扶乩灵笺"
+            }
+          ]
+        },
+        {
+          "id": "image-04",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201127/013107-91phwdaigl.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "蜃海城巡逻及沙海斥候战。",
+          "source_labels": [
+            {
+              "number": "图2-3",
+              "label": "沙海斥候"
+            }
+          ]
+        },
+        {
+          "id": "image-05",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201127/013147-ss8p19q7h0.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "四类补给任务与哈密瓜成熟度机制。",
+          "source_labels": [
+            {
+              "number": "图2-5",
+              "label": "哈密瓜"
+            }
+          ]
+        },
+        {
+          "id": "image-06",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201127/013218-l5vkpwqd0g.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "书架暗格配对和祭司战。",
+          "source_labels": [
+            {
+              "number": "图2-6",
+              "label": "书架暗格"
+            },
+            {
+              "number": "图2-7",
+              "label": "祭司"
+            }
+          ]
+        },
+        {
+          "id": "image-07",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201127/013311-40ibr71qw5.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "三轮排兵布阵、正常战与必败战。",
+          "source_labels": [
+            {
+              "number": "图2-8",
+              "label": "排兵布阵（备战）"
+            },
+            {
+              "number": "图2-9",
+              "label": "排兵布阵（正常战斗）"
+            },
+            {
+              "number": "图2-10",
+              "label": "排兵布阵（必死战斗）"
+            }
+          ]
+        },
+        {
+          "id": "image-08",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210126/125115-n6u2idr51c.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "沙海鬼将召唤、抗性变化和结尾。",
+          "source_labels": [
+            {
+              "number": "图2-11",
+              "label": "沙海鬼将"
+            }
+          ]
+        },
+        {
+          "id": "image-09",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210128/201426-mwherfvjsu.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "原文的难度小结和基础奖励参考表。",
+          "source_labels": [
+            {
+              "number": "表3-1",
+              "label": "基础奖励（175 级队长）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rumeng-qianchen-09",
+      "chapter": "如梦前尘",
+      "number": "09",
+      "title": "九重塔",
+      "original_title": "如梦奇谭之第九折【九重塔】",
+      "source_url": "https://ds.163.com/article/5fea7f96f7feba09f19dba8b/",
+      "source_author": "叫我小金金吧",
+      "published_date": "2020-12-28",
+      "preparation": [
+        "角色至少 50 级，五人组队，所有成员各带一张对应的戏票。",
+        "找建邺城（49，131）的梨园小贩，用 150 点副本积分购买九重塔戏票。",
+        "找建邺城（18，126）的癫散班主开启如梦奇谭，选择九重塔。",
+        "原图推荐一名封系、一名回复；抗性偏低的队伍可安排两名回复。"
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "stage": "清扫莲台",
+          "instruction": "在灵云寺找五张随机刷新的素生莲台，完成各自的战斗或抄写要求。",
+          "notes": [
+            "抄写时按竹简内容在限时内输入。"
+          ],
+          "image_ids": [
+            "image-02",
+            "image-03"
+          ]
+        },
+        {
+          "number": 2,
+          "stage": "清扫莲台",
+          "instruction": "与无相、法嗔方丈、明信、明觉和香客分别交谈。",
+          "notes": [
+            "Tab 小地图的任务标记可用来规划路线。"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 3,
+          "stage": "清扫莲台",
+          "instruction": "再找明觉、明悟、小沙弥和扫地僧对话。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 4,
+          "stage": "超度逝者",
+          "instruction": "找灵云寺（55，30）的无相。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 5,
+          "stage": "超度逝者",
+          "instruction": "点香客客房（26，8）的书箱，进入无相禅房。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 6,
+          "stage": "超度逝者",
+          "instruction": "点无相禅房（12，13）的无相开战。",
+          "notes": [
+            "可先封主怪逐个清前排，之后控制一个龙宫并处理另一个。"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 7,
+          "stage": "挣脱金铙封印",
+          "instruction": "点击金铙封印场景中图中框出的七件物品，清掉随机触发的心魔战。",
+          "notes": [],
+          "image_ids": [
+            "image-05",
+            "image-06"
+          ]
+        },
+        {
+          "number": 8,
+          "stage": "挣脱金铙封印",
+          "instruction": "点场景里的经卷。",
+          "notes": [],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 9,
+          "stage": "挣脱金铙封印",
+          "instruction": "找金铙封印（21，9）的无名僧人对话。",
+          "notes": [],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 10,
+          "stage": "挣脱金铙封印",
+          "instruction": "继续找无名僧人，传送回灵云寺。",
+          "notes": [],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 11,
+          "stage": "护送僧众",
+          "instruction": "把扫地僧、小沙弥、明悟和明觉逐个送到灵云寺（116，87）的金铙并点击交付。",
+          "notes": [
+            "一次只能送一人，途中必遇一场战斗。明悟可在（20，41）附近点到，明觉可在（67，18）附近接近；小沙弥和明觉还会触发安抚战。"
+          ],
+          "image_ids": [
+            "image-07"
+          ]
+        },
+        {
+          "number": 12,
+          "stage": "击败魇魔",
+          "instruction": "找灵云寺（57，38）的无相心魔，去灵云寺大殿。",
+          "notes": [],
+          "image_ids": [
+            "image-08"
+          ]
+        },
+        {
+          "number": 13,
+          "stage": "击败魇魔",
+          "instruction": "点灵云寺大殿（30，19）的魇魔打一场。",
+          "notes": [],
+          "image_ids": [
+            "image-08"
+          ]
+        },
+        {
+          "number": 14,
+          "stage": "击败魇魔",
+          "instruction": "第二次点击魇魔，完成最终战。",
+          "notes": [
+            "主怪输出较高，高速单位可视情况防御，利用主怪休息回合补血。"
+          ],
+          "image_ids": [
+            "image-08"
+          ]
+        },
+        {
+          "number": 15,
+          "stage": "击败魇魔",
+          "instruction": "打完并看完动画，任务结束。",
+          "notes": [],
+          "image_ids": [
+            "image-08"
+          ]
+        }
+      ],
+      "notes": [
+        "剧目限时 180 分钟，每人每周只能领取一次，失败也计入当周次数。",
+        "领取时需要五人组队。除单人任务外，推进时至少要有三名已领任务的队员参与。",
+        "剧目周一零点刷新，可在日历（Alt+K）的任务页查看。周二维护会清除正在进行的任务。",
+        "离开任务场景后，找癫散班主选择继续观看如梦奇谭，可以回到当前任务场景。"
+      ],
+      "images": [
+        {
+          "id": "image-01",
+          "url": "https://img.166.net/reunionpub/1_kol_20250116_b37f217689621c5167763bbec0a9f3e6.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "原文的参与条件、领取方式与玩法说明。",
+          "source_labels": []
+        },
+        {
+          "id": "image-02",
+          "url": "https://img.166.net/reunionpub/1_kol_20250116_4e3aa2a415a96c6433ae0e7cf11b8e82.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "五个莲台可能触发的遁地战和限时抄写。",
+          "source_labels": [
+            {
+              "number": "图2-1",
+              "label": "遁地"
+            },
+            {
+              "number": "图2-2",
+              "label": "抄写"
+            }
+          ]
+        },
+        {
+          "id": "image-03",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201228/175329-1ltm2d7pvs.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "莲台污垢战及两轮寺内 NPC 对话。",
+          "source_labels": [
+            {
+              "number": "图2-3",
+              "label": "污垢"
+            }
+          ]
+        },
+        {
+          "id": "image-04",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201228/175356-152ghqp4jl.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "从香客客房进禅房，与无相交战。",
+          "source_labels": [
+            {
+              "number": "图2-4",
+              "label": "无相"
+            }
+          ]
+        },
+        {
+          "id": "image-05",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201228/175424-whbf8tk7uo.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "金铙封印需要点击的物品和第一类心魔战。",
+          "source_labels": [
+            {
+              "number": "图2-5",
+              "label": "物品"
+            },
+            {
+              "number": "图2-6",
+              "label": "无相心魔①"
+            }
+          ]
+        },
+        {
+          "id": "image-06",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201228/175458-g93ed6qryk.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "其他心魔战、经卷和返回寺庙的传送。",
+          "source_labels": [
+            {
+              "number": "图2-7",
+              "label": "无相心魔②"
+            },
+            {
+              "number": "图2-8",
+              "label": "无相心魔③"
+            }
+          ]
+        },
+        {
+          "id": "image-07",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201228/175549-4t2s9ngq6u.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "四名僧人的位置、逐人护送和途中战斗。",
+          "source_labels": [
+            {
+              "number": "图2-9",
+              "label": "僧众"
+            },
+            {
+              "number": "图2-10",
+              "label": "遇怪"
+            },
+            {
+              "number": "图2-11",
+              "label": "安抚僧众"
+            }
+          ]
+        },
+        {
+          "id": "image-08",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210126/130803-fhvzt9auqc.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "魇魔两场连战。",
+          "source_labels": [
+            {
+              "number": "图2-12",
+              "label": "魇魔①"
+            },
+            {
+              "number": "图2-13",
+              "label": "魇魔②"
+            }
+          ]
+        },
+        {
+          "id": "image-09",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201228/175701-w54cy7d0vo.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "原文的难度小结和基础奖励参考表。",
+          "source_labels": [
+            {
+              "number": "表3-1",
+              "label": "基础奖励（175 级队长）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fengxiao-longyin-01",
+      "chapter": "风啸龙吟",
+      "number": "01",
+      "title": "冰下囚",
+      "original_title": "如梦奇谭之凤啸龙吟【冰下囚】",
+      "source_url": "https://ds.163.com/article/60104638517f0f1634038961/",
+      "source_author": "叫我小金金吧",
+      "published_date": "2021-01-26",
+      "preparation": [
+        "角色至少 50 级，五人组队，所有成员各带一张对应的戏票。",
+        "找建邺城（49，131）的梨园小贩，用 150 点副本积分购买冰下囚戏票。",
+        "找建邺城（18，126）的癫散班主开启如梦奇谭，选择冰下囚。"
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "stage": "出手相助",
+          "instruction": "找龙窟（105，15）的受伤男子。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 2,
+          "stage": "出手相助",
+          "instruction": "小地图勾选任务，寻找五株药草。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 3,
+          "stage": "出手相助",
+          "instruction": "右键使用药草，制成续命灵丹。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 4,
+          "stage": "出手相助",
+          "instruction": "点击龙窟（18，60）附近任一夜叉守卫开战。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 5,
+          "stage": "出手相助",
+          "instruction": "找龙窟（20，65）的虬龙，进入龙窟深处。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 6,
+          "stage": "各执一词",
+          "instruction": "在龙窟深处（87，56）任选龙女哥哥或虬龙触发一场战斗。",
+          "notes": [
+            "两种阵容都要把小怪清完，再等下一回合打主。哥哥一战注意偶数回合低伤单位遭集火；虬龙一战重点保护血最少的单位。"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 7,
+          "stage": "各执一词",
+          "instruction": "找龙女哥哥对话，进入上古·北俱芦洲。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 8,
+          "stage": "楹花烈焰",
+          "instruction": "在小地图勾选任务，收集五份木柴。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 9,
+          "stage": "楹花烈焰",
+          "instruction": "向上古·北俱芦洲（120，50）的柴火堆交木柴，完成打火。",
+          "notes": [
+            "看提示在三秒内按规定次数点击大小火石，连续成功十次；等动画播完再看新提示。"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 10,
+          "stage": "楹花烈焰",
+          "instruction": "找上古·北俱芦洲（50，143）的一息尚存的凤凰对话。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 11,
+          "stage": "楹花烈焰",
+          "instruction": "把九转回魂丹交给一息尚存的凤凰。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 12,
+          "stage": "楹花烈焰",
+          "instruction": "再和凤凰对话，传送去上古·凤巢。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 13,
+          "stage": "楹花烈焰",
+          "instruction": "点上古·凤巢（93，40）附近任一蛟龙守卫开战。",
+          "notes": [
+            "可封一至两个前排，先杀其余前排再处理主怪。主怪优先打防御最低的单位，召唤兽也会被选中。"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 14,
+          "stage": "楹花烈焰",
+          "instruction": "与蛟龙守卫交谈，去上古·楹花林。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 15,
+          "stage": "楹花烈焰",
+          "instruction": "找上古·楹花林（53，14）的邪恶真龙，触发必败剧情战。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 16,
+          "stage": "楹花烈焰",
+          "instruction": "战后自动回到龙窟深处。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 17,
+          "stage": "北俱命脉",
+          "instruction": "找龙窟深处（90，60）的龙女哥哥对话。",
+          "notes": [],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 18,
+          "stage": "北俱命脉",
+          "instruction": "点龙窟深处（93，55）的小青蛟开战。",
+          "notes": [
+            "可先封一只狮驼岭、打另一只，再控制并清理前排；留意低血召唤兽，保护己方龙女哥哥。"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 19,
+          "stage": "北俱命脉",
+          "instruction": "找龙女哥哥连续对话两次，进入凤巢·楹花林。",
+          "notes": [],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 20,
+          "stage": "化解干戈",
+          "instruction": "到凤巢·楹花林（70，23），选择小青蛟、虬龙或凤凰妹中任意一位对话。",
+          "notes": [],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 21,
+          "stage": "化解干戈",
+          "instruction": "在凤巢·楹花林（73，13）找凤凰妹开首领战。",
+          "notes": [
+            "前两回合会补出后排和前排小怪。先稳住血线、逐个清前排和后排，最后一只小怪倒下后的下个回合再杀主。"
+          ],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 22,
+          "stage": "化解干戈",
+          "instruction": "获胜后看完动画，任务结束。",
+          "notes": [],
+          "image_ids": [
+            "image-06"
+          ]
+        }
+      ],
+      "notes": [
+        "剧目限时 180 分钟，每人每周只能领取一次，失败也计入当周次数。",
+        "领取时需要五人组队。除单人任务外，推进时至少要有三名已领任务的队员参与。",
+        "剧目周一零点刷新，可在日历（Alt+K）的任务页查看。周二维护会清除正在进行的任务。",
+        "离开任务场景后，找癫散班主选择继续观看如梦奇谭，可以回到当前任务场景。",
+        "楹花林的邪恶真龙是剧情必败战。小青蛟战要保护己方龙女哥哥，他不能被击飞。"
+      ],
+      "images": [
+        {
+          "id": "image-01",
+          "url": "https://img.166.net/reunionpub/1_kol_20250116_1cecf6b41744ad96c8ee0c5d3cc76661.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "原文的参与条件、领取方式与玩法说明。",
+          "source_labels": []
+        },
+        {
+          "id": "image-02",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210127/003318-d1h9ti3no0.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "五株药草、续命灵丹与夜叉守卫。",
+          "source_labels": [
+            {
+              "number": "图2-1",
+              "label": "夜叉守卫"
+            }
+          ]
+        },
+        {
+          "id": "image-03",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210313/183426-6q9wchv8pt.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "龙女哥哥和虬龙的二选一战斗。",
+          "source_labels": [
+            {
+              "number": "图2-2",
+              "label": "龙女哥哥"
+            },
+            {
+              "number": "图2-3",
+              "label": "虬龙"
+            }
+          ]
+        },
+        {
+          "id": "image-04",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210127/003414-7z5wt901lm.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "打火小游戏、凤凰救治及蛟龙守卫。",
+          "source_labels": [
+            {
+              "number": "图2-4",
+              "label": "打火小游戏"
+            },
+            {
+              "number": "图2-5",
+              "label": "蛟龙守卫"
+            }
+          ]
+        },
+        {
+          "id": "image-05",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210127/003443-avgl76zji3.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "龙窟深处的小青蛟战与护卫目标。",
+          "source_labels": [
+            {
+              "number": "图2-6",
+              "label": "小青蛟"
+            }
+          ]
+        },
+        {
+          "id": "image-06",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210127/003514-fidc3gw1zt.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "凤凰妹最终战、召唤顺序与破主时机。",
+          "source_labels": [
+            {
+              "number": "图2-7",
+              "label": "凤凰妹"
+            }
+          ]
+        },
+        {
+          "id": "image-07",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210127/003642-yf0tnakvqp.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "原文的难度小结和基础奖励参考表。",
+          "source_labels": [
+            {
+              "number": "表3-1",
+              "label": "基础奖励（175 级队长）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fengxiao-longyin-02",
+      "chapter": "风啸龙吟",
+      "number": "02",
+      "title": "林中曲",
+      "original_title": "如梦奇谭之凤啸龙吟【林中曲】",
+      "source_url": "https://ds.163.com/article/6011324f8ec33242bdd46a0c/",
+      "source_author": "叫我小金金吧",
+      "published_date": "2021-01-27",
+      "preparation": [
+        "角色至少 50 级，五人组队，所有成员各带一张对应的戏票。",
+        "找建邺城（49，131）的梨园小贩，用 150 点副本积分购买林中曲戏票。",
+        "找建邺城（18，126）的癫散班主开启如梦奇谭，选择林中曲。"
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "stage": "昆仑画境",
+          "instruction": "在昆仑（80，80）、（40，105）、（67，126）、（188，75）收集四份木柴。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 2,
+          "stage": "昆仑画境",
+          "instruction": "找避风处（195，63）、（111，78）、（60，128）使用木柴。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 3,
+          "stage": "昆仑画境",
+          "instruction": "成功点火后，自动进神侍宫殿。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 4,
+          "stage": "昆仑画境",
+          "instruction": "按碑文、传书神侍雕像、采玉神侍雕像、鸾鸣神侍雕像的顺序点击。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 5,
+          "stage": "昆仑画境",
+          "instruction": "逐座转动三个雕像，直到每座提示方向正确。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 6,
+          "stage": "昆仑画境",
+          "instruction": "在神侍宫殿（17，27）附近点六块壁画残片。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 7,
+          "stage": "昆仑画境",
+          "instruction": "按原图把破碎壁画拼回去。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 8,
+          "stage": "昆仑画境",
+          "instruction": "拼完后自动进上古·昆仑木林。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 9,
+          "stage": "鸾鸣神侍",
+          "instruction": "找上古·昆仑木林（59，42）的采玉神侍对话。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 10,
+          "stage": "鸾鸣神侍",
+          "instruction": "沿指引调查三处昆仑玉木，坐标（186，30）、（152，104）、（60，100）。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 11,
+          "stage": "鸾鸣神侍",
+          "instruction": "再找采玉神侍对话。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 12,
+          "stage": "鸾鸣神侍",
+          "instruction": "点击上古·昆仑木林（194，144）的成熟昆仑玉木开战，胜利得玉实。",
+          "notes": [
+            "可先控神木林并打凌波城，按队伍抗性调整顺序。"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 13,
+          "stage": "鸾鸣神侍",
+          "instruction": "把玉实给采玉神侍，自动前往上古·醴泉。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 14,
+          "stage": "守泉之音",
+          "instruction": "点上古·醴泉（41，66）的执音开战。",
+          "notes": [
+            "主怪无法攻击，清完小怪即结束。此战按提示，力之音时物理敌人出手，柔之音时法系敌人出手。"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 15,
+          "stage": "守泉之音",
+          "instruction": "找上古·醴泉（55，62）的娃娃。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 16,
+          "stage": "守泉之音",
+          "instruction": "点上古·醴泉（53，60）的守泉开战。",
+          "notes": [
+            "可控神木林，先逐个击破凌波城，再处理主怪和其余敌人。"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 17,
+          "stage": "守泉之音",
+          "instruction": "获胜后自动进入上古·守泉人村落。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 18,
+          "stage": "守泉之音",
+          "instruction": "点守泉人村落（57，71）的娃娃开战。",
+          "notes": [
+            "此战起执音会助战，力之音加物理伤害，柔之音加法术和固定伤害；留意下一回合的提示。"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 19,
+          "stage": "守泉之音",
+          "instruction": "获胜后自动返回上古·醴泉。",
+          "notes": [],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 20,
+          "stage": "醴泉忘忧",
+          "instruction": "找上古·醴泉的执音，回到上古·昆仑木林。",
+          "notes": [],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 21,
+          "stage": "醴泉忘忧",
+          "instruction": "前往上古·昆仑木林（188，123）的清歌台，绕开凤凰造型的守卫。",
+          "notes": [],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 22,
+          "stage": "醴泉忘忧",
+          "instruction": "点击清歌台，进入上古·守泉人村落。",
+          "notes": [],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 23,
+          "stage": "盗取玉实",
+          "instruction": "找守泉人村落（53，71）的守泉长老对话。",
+          "notes": [],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 24,
+          "stage": "盗取玉实",
+          "instruction": "找守泉人村落（58，63）的执音，再回昆仑木林。",
+          "notes": [],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 25,
+          "stage": "盗取玉实",
+          "instruction": "从（186，30）、（152，104）、（60，100）的昆仑玉木中任择其一开战。",
+          "notes": [
+            "可先控两个神木林，清凌波城，再处理剩余输出。"
+          ],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 26,
+          "stage": "盗取玉实",
+          "instruction": "打赢拿玉实，自动回守泉人村落。",
+          "notes": [],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 27,
+          "stage": "上仙责罚",
+          "instruction": "把玉实交给守泉人村落（55，69）的娃娃。",
+          "notes": [],
+          "image_ids": [
+            "image-07"
+          ]
+        },
+        {
+          "number": 28,
+          "stage": "上仙责罚",
+          "instruction": "点守泉人村落（57，56）的守卫首领开战。",
+          "notes": [
+            "可先封龙宫、杀一只狮驼岭，再封杀另一组高伤输出，注意罗汉金钟。"
+          ],
+          "image_ids": [
+            "image-07"
+          ]
+        },
+        {
+          "number": 29,
+          "stage": "箜篌绝响",
+          "instruction": "找守泉人村落（58，63）的执音作答。",
+          "notes": [
+            "五题依次选第 2、1、2、2、2 项；选错需重选。"
+          ],
+          "image_ids": [
+            "image-08"
+          ]
+        },
+        {
+          "number": 30,
+          "stage": "箜篌绝响",
+          "instruction": "答完第五题自动开启执音最终战。",
+          "notes": [
+            "可先控一只凌波城、杀一只凌波城，再根据阵容控制龙宫，优先削减高伤输出。柔之音回合留意较高法伤。"
+          ],
+          "image_ids": [
+            "image-08"
+          ]
+        },
+        {
+          "number": 31,
+          "stage": "箜篌绝响",
+          "instruction": "获胜并看完动画，任务结束。",
+          "notes": [],
+          "image_ids": [
+            "image-08"
+          ]
+        }
+      ],
+      "notes": [
+        "剧目限时 180 分钟，每人每周只能领取一次，失败也计入当周次数。",
+        "领取时需要五人组队。除单人任务外，推进时至少要有三名已领任务的队员参与。",
+        "剧目周一零点刷新，可在日历（Alt+K）的任务页查看。周二维护会清除正在进行的任务。",
+        "离开任务场景后，找癫散班主选择继续观看如梦奇谭，可以回到当前任务场景。",
+        "战斗获得曲谱经验，会提高本剧目里音律助战效果；可点界面右下角的音符查看。",
+        "绕守卫时全队都要避开凤凰，任何一人碰到就回起点。战斗多，宜提前检查耐久。"
+      ],
+      "images": [
+        {
+          "id": "image-01",
+          "url": "https://img.166.net/reunionpub/1_kol_20250116_98db2110b2427cadd1edd38472717582.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "原文的参与条件、领取方式与玩法说明。",
+          "source_labels": []
+        },
+        {
+          "id": "image-02",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210127/171046-48w5s1v3u2.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "昆仑木柴与避风点、雕像与壁画拼图。",
+          "source_labels": [
+            {
+              "number": "图2-1",
+              "label": "音符作用"
+            },
+            {
+              "number": "图2-2",
+              "label": "昆仑"
+            },
+            {
+              "number": "图2-3",
+              "label": "壁画原样"
+            }
+          ]
+        },
+        {
+          "id": "image-03",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210207/124922-os6nckj439.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "三大奇景的坐标、成熟玉木战以及玉实交接。",
+          "source_labels": [
+            {
+              "number": "图2-4",
+              "label": "成熟的昆仑玉木"
+            }
+          ]
+        },
+        {
+          "id": "image-04",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210127/172440-dhk3u4fjz7.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "初遇执音和守泉的两场战斗。",
+          "source_labels": [
+            {
+              "number": "图2-5",
+              "label": "执音"
+            },
+            {
+              "number": "图2-6",
+              "label": "守泉"
+            }
+          ]
+        },
+        {
+          "id": "image-05",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210127/171850-s0daqy6h1v.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "娃娃战和力之音、柔之音的增伤效果。",
+          "source_labels": [
+            {
+              "number": "图2-7",
+              "label": "娃娃"
+            }
+          ]
+        },
+        {
+          "id": "image-06",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210127/171929-eksrwj5mus.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "避开守卫、清歌台和再次获取玉实。",
+          "source_labels": [
+            {
+              "number": "图2-8",
+              "label": "昆仑玉木"
+            }
+          ]
+        },
+        {
+          "id": "image-07",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210127/171943-yq4kgvtwun.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "交付玉实后与守卫首领交手。",
+          "source_labels": [
+            {
+              "number": "图2-9",
+              "label": "守卫首领"
+            }
+          ]
+        },
+        {
+          "id": "image-08",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210127/171957-zua3esik08.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "与执音的五道选择题和最终战。",
+          "source_labels": [
+            {
+              "number": "图2-10",
+              "label": "执音"
+            }
+          ]
+        },
+        {
+          "id": "image-09",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210127/172102-3rwbpulcsk.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "原文的难度小结和基础奖励参考表。",
+          "source_labels": [
+            {
+              "number": "表3-1",
+              "label": "基础奖励（175 级队长）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fengxiao-longyin-03",
+      "chapter": "风啸龙吟",
+      "number": "03",
+      "title": "蜃海影",
+      "original_title": "如梦奇谭之凤啸龙吟【蜃海影】",
+      "source_url": "https://ds.163.com/article/60a3e7f68ec3323a1db2bcda/",
+      "source_author": "叫我小金金吧",
+      "published_date": "2021-05-18",
+      "preparation": [
+        "角色至少 50 级，五人组队，所有成员各带一张对应的戏票。",
+        "找建邺城（49，131）的梨园小贩，用 150 点副本积分购买蜃海影戏票。",
+        "找建邺城（18，126）的癫散班主开启如梦奇谭，选择蜃海影。"
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "stage": "海上风浪",
+          "instruction": "登上大海船后，在（164，70）附近点水怪，打完五场。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 2,
+          "stage": "海上风浪",
+          "instruction": "自动进水晶宫殿，找（30，65）的少女对话两次。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 3,
+          "stage": "海上风浪",
+          "instruction": "按随机位置寻找珊瑚树、珊瑚贝。",
+          "notes": [
+            "可分头找，限时 180 秒；超时仍会推进，但无额外奖励。点击也可能触发简单战斗。"
+          ],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 4,
+          "stage": "海上风浪",
+          "instruction": "找水晶宫殿（178，81）的小龙女传送到东海深海。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 5,
+          "stage": "海上风浪",
+          "instruction": "点东海深海（30，15）的小龙女开战，胜利后回水晶宫殿。",
+          "notes": [
+            "优先控杀前排龙宫，注意狮驼岭的群体物理伤害。"
+          ],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 6,
+          "stage": "海上风浪",
+          "instruction": "找水晶宫殿（98，58）的龟丞相对话。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 7,
+          "stage": "黑潮暗影",
+          "instruction": "用 Tab 小地图的任务标记找到巡逻夜叉甲、乙、丙，分别对话。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 8,
+          "stage": "黑潮暗影",
+          "instruction": "找水晶宫殿（100，54）的小龙女，回东海深海。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 9,
+          "stage": "黑潮暗影",
+          "instruction": "找东海深海（30，34）的小龙女对话。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 10,
+          "stage": "黑潮暗影",
+          "instruction": "点东海深海（12，12）的黑影开战。",
+          "notes": [
+            "逐个清前排，再处理主怪、地府小怪。"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 11,
+          "stage": "黑潮暗影",
+          "instruction": "点东海深海（16，12）的小龙女开战。",
+          "notes": [
+            "可轮流封一只地府、杀一只地府。法抗低时优先控前排。"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 12,
+          "stage": "黑潮暗影",
+          "instruction": "点击东海深海（16，12）的晕过去的小龙女，进海底封印。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 13,
+          "stage": "黑潮暗影",
+          "instruction": "找海底封印（29，29）的龙昭开启五音法阵。",
+          "notes": [
+            "在起点或移动路线上点击混沌之息开战并消灭，至少保住五音中的一个；全部消失需重来。"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 14,
+          "stage": "海底幻境",
+          "instruction": "点海底封印（53，36）的发光石头，传送到不知何处。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 15,
+          "stage": "海底幻境",
+          "instruction": "可在地图上找五块随机石碑补看剧情，此步可跳过。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 16,
+          "stage": "海底幻境",
+          "instruction": "找不知何处（62，27）的影鲛祭司答五题，等他停下再点下一题。",
+          "notes": [
+            "原图正确答案的关键词：东海海底、岱屿与员峤、封印化外混沌以保护水下眷属、蜃龙、幻影之力。题序会变。",
+            "答错需打阵眼，按金、木、土、水、火推进；本属性两只都击败后，下回合才能打下一属性。"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 17,
+          "stage": "海底幻境",
+          "instruction": "找不知何处（17，84）的影鲛祭司，返回海底封印。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 18,
+          "stage": "血祭封印",
+          "instruction": "找海底封印（20，26）的小龙女交谈。",
+          "notes": [],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 19,
+          "stage": "血祭封印",
+          "instruction": "点海底封印（16，20）的影刃，完成第一场战斗。",
+          "notes": [],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 20,
+          "stage": "影鲛祭司",
+          "instruction": "再次点海底封印（16，20）的影刃，打最终战。",
+          "notes": [
+            "开场弱点与主怪生命链接，可优先打弱点；注意前两回合的高伤害，优先削减嗜血利刃，留意漂动目标的点选偏差。"
+          ],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 21,
+          "stage": "影鲛祭司",
+          "instruction": "打赢并看完动画，任务结束。",
+          "notes": [],
+          "image_ids": [
+            "image-06"
+          ]
+        }
+      ],
+      "notes": [
+        "剧目限时 180 分钟，每人每周只能领取一次，失败也计入当周次数。",
+        "领取时需要五人组队。除单人任务外，推进时至少要有三名已领任务的队员参与。",
+        "剧目周一零点刷新，可在日历（Alt+K）的任务页查看。周二维护会清除正在进行的任务。",
+        "离开任务场景后，找癫散班主选择继续观看如梦奇谭，可以回到当前任务场景。",
+        "祭司五道题全对可省一场较长的五行阵眼战。答错后要严格按可攻击的属性打。",
+        "最终战红色蜃气妖用法术打，蓝色用物理打。嗜血利刃盯血最少的单位，低血单位可防御。"
+      ],
+      "images": [
+        {
+          "id": "image-01",
+          "url": "https://img.166.net/reunionpub/1_kol_20250116_744db339c3b4d6b3761c96137e06e6f8.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "原文的参与条件、领取方式与玩法说明。",
+          "source_labels": []
+        },
+        {
+          "id": "image-02",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210518/234857-yowksp79vd.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "海船五场水怪、水晶宫采集与首场小龙女战。",
+          "source_labels": [
+            {
+              "number": "图2-1",
+              "label": "水怪（共5场）"
+            },
+            {
+              "number": "图2-2",
+              "label": "小龙女"
+            }
+          ]
+        },
+        {
+          "id": "image-03",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210518/234936-84smahtk3r.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "黑影、小龙女与五音法阵的拦截点。",
+          "source_labels": [
+            {
+              "number": "图2-3",
+              "label": "黑影"
+            },
+            {
+              "number": "图2-4",
+              "label": "小龙女"
+            },
+            {
+              "number": "图2-5",
+              "label": "混沌之息与五音"
+            }
+          ]
+        },
+        {
+          "id": "image-04",
+          "url": "https://img.166.net/reunionpub/ds/kol/20211106/175113-g3ql0bcz6f.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "海底幻境五题、可选石碑与五行阵眼战。",
+          "source_labels": [
+            {
+              "number": "图2-6",
+              "label": "影鲛祭司"
+            }
+          ]
+        },
+        {
+          "id": "image-05",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210518/235017-0lyo87qgk4.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "血祭封印阶段的影刃战。",
+          "source_labels": [
+            {
+              "number": "图2-7",
+              "label": "影刃"
+            }
+          ]
+        },
+        {
+          "id": "image-06",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210518/235813-8rumagow7v.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "影刃最终战的弱点、生命链接和蜃气妖克制。",
+          "source_labels": [
+            {
+              "number": "图2-8",
+              "label": "影刃"
+            }
+          ]
+        },
+        {
+          "id": "image-07",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210518/235400-68ewlq0pts.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "原文的难度小结和基础奖励参考表。",
+          "source_labels": [
+            {
+              "number": "表3-1",
+              "label": "基础奖励（175 级队长）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fengxiao-longyin-04",
+      "chapter": "风啸龙吟",
+      "number": "04",
+      "title": "跃凌云",
+      "original_title": "如梦奇谭之凤啸龙吟【跃凌云】",
+      "source_url": "https://ds.163.com/article/60cb2abc66636f48c830f367/",
+      "source_author": "叫我小金金吧",
+      "published_date": "2021-06-17",
+      "preparation": [
+        "角色至少 50 级，五人组队，所有成员各带一张对应的戏票。",
+        "找建邺城（49，131）的梨园小贩，用 150 点副本积分购买跃凌云戏票。",
+        "找建邺城（18，126）的癫散班主开启如梦奇谭，选择跃凌云。",
+        "准备蓝药，战斗中主动操作，尤其注意后期连体机制。"
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "stage": "绿洲泉水",
+          "instruction": "点击丝绸之路·沙漠（258，27）的泉水旁树荫。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 2,
+          "stage": "绿洲泉水",
+          "instruction": "找沙漠（269，31）的龙鲤开战。",
+          "notes": [
+            "优先控制泪妖及狮驼岭输出；低抗召唤兽可以防御。"
+          ],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 3,
+          "stage": "绿洲泉水",
+          "instruction": "和龙鲤对话。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 4,
+          "stage": "绿洲泉水",
+          "instruction": "点沙漠（270，30）的大水泡。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 5,
+          "stage": "绿洲泉水",
+          "instruction": "和旁边的龙鲤对话。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 6,
+          "stage": "寻觅恩人",
+          "instruction": "到沙漠（495，33）、（519，33）、（564，36）分别找干河村村民。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 7,
+          "stage": "寻觅恩人",
+          "instruction": "和老婆婆或老爷爷对话，进房屋。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 8,
+          "stage": "寻觅恩人",
+          "instruction": "点房屋（23，13）的山老伯开战。",
+          "notes": [
+            "优先清其他敌人，留意山老伯之魂血量；受伤或被击飞会改变主怪下轮动作。"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 9,
+          "stage": "明德慎罚",
+          "instruction": "找凌云渡（85，17）的般若天女。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 10,
+          "stage": "明德慎罚",
+          "instruction": "找凌云渡（94，17）的龙鲤。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 11,
+          "stage": "登顶凌云",
+          "instruction": "点凌云渡（84，39）的迷雾之障开战。",
+          "notes": [
+            "优先清无抗性小怪；前期不可点的死亡单位会随敌人减员变为可击杀目标。"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 12,
+          "stage": "登顶凌云",
+          "instruction": "在凌云渡（35，64）附近找布衣和尚、年轻僧人和小沙弥。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 13,
+          "stage": "登顶凌云",
+          "instruction": "找凌云渡（32，68）的骨瘦如柴的僧人。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 14,
+          "stage": "登顶凌云",
+          "instruction": "在（32，68）到（84，39）沿路采五份随机药材，注意建筑后面。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 15,
+          "stage": "登顶凌云",
+          "instruction": "把药材交回骨瘦如柴的僧人。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 16,
+          "stage": "登顶凌云",
+          "instruction": "点凌云渡（59，112）的迷雾之障开战。",
+          "notes": [
+            "先清前排，并适当控制龙宫；低防御召唤兽可防御前排破血。"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 17,
+          "stage": "登顶凌云",
+          "instruction": "找（79，143）的迷雾之障对话两次，进入怨气之地。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 18,
+          "stage": "登顶凌云",
+          "instruction": "找怨气之地（70，88）的龙鲤。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 19,
+          "stage": "登顶凌云",
+          "instruction": "去怨气之地（71，106）、（112，107）、（117，84）打怨憎之鬼、怨气僵尸、怨气骷髅。",
+          "notes": [],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 20,
+          "stage": "登顶凌云",
+          "instruction": "找怨气之地（92，89）的龙鲤对话。",
+          "notes": [],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 21,
+          "stage": "登顶凌云",
+          "instruction": "找凌云渡（105，172）的山老伯开战。",
+          "notes": [
+            "奇数回合主怪保护「山老伯之魂」，偶数回合保护「山老伯之魄」；应单点当回合没受保护的目标。"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 22,
+          "stage": "登顶凌云",
+          "instruction": "点凌云渡（79，185）的迷雾之障打首领。",
+          "notes": [
+            "看怪与己方同色连体标记，连体未解除时用单点避免误伤己方；五蕴剩一只或更少时解除，期间后排不可选。先压制狮驼岭或神木林并优先处理女儿村。"
+          ],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 23,
+          "stage": "善因善果",
+          "instruction": "找凌云渡（26，199）的龙鲤对话两次，进须弥山。",
+          "notes": [],
+          "image_ids": [
+            "image-07"
+          ]
+        },
+        {
+          "number": 24,
+          "stage": "善因善果",
+          "instruction": "找须弥山（58，167）的持国巡守。",
+          "notes": [],
+          "image_ids": [
+            "image-07"
+          ]
+        },
+        {
+          "number": 25,
+          "stage": "善因善果",
+          "instruction": "沿（58，167）往（102，89）走，点击并清掉三处尘土和三处污垢。",
+          "notes": [],
+          "image_ids": [
+            "image-07"
+          ]
+        },
+        {
+          "number": 26,
+          "stage": "善因善果",
+          "instruction": "找须弥山（102，89）的毗舍童子，任务结束。",
+          "notes": [],
+          "image_ids": [
+            "image-07"
+          ]
+        }
+      ],
+      "notes": [
+        "剧目限时 180 分钟，每人每周只能领取一次，失败也计入当周次数。",
+        "领取时需要五人组队。除单人任务外，推进时至少要有三名已领任务的队员参与。",
+        "剧目周一零点刷新，可在日历（Alt+K）的任务页查看。周二维护会清除正在进行的任务。",
+        "离开任务场景后，找癫散班主选择继续观看如梦奇谭，可以回到当前任务场景。",
+        "山老伯第二战关系到「护你周全」成就；按奇偶回合切换保护目标，避免群秒误打。"
+      ],
+      "images": [
+        {
+          "id": "image-01",
+          "url": "https://img.166.net/reunionpub/1_kol_20250116_2a9fc4d6e06b94a98b800814abd44dbc.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "原文的参与条件、领取方式与玩法说明。",
+          "source_labels": []
+        },
+        {
+          "id": "image-02",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210617/183921-bw8susazc1.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "沙漠树荫和首场龙鲤战。",
+          "source_labels": [
+            {
+              "number": "图2-1",
+              "label": "龙鲤①"
+            }
+          ]
+        },
+        {
+          "id": "image-03",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210617/183944-tf3zgqljhc.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "干河村村民坐标和初遇山老伯。",
+          "source_labels": [
+            {
+              "number": "图2-2",
+              "label": "山老伯①"
+            }
+          ]
+        },
+        {
+          "id": "image-04",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210617/184211-7owuh5p8mi.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "般若天女、随机药材和两场迷雾之障。",
+          "source_labels": [
+            {
+              "number": "图2-3",
+              "label": "迷雾之障①"
+            },
+            {
+              "number": "图2-4",
+              "label": "迷雾之障②"
+            }
+          ]
+        },
+        {
+          "id": "image-05",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210617/184236-spj0ait46o.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "怨气之地三场与第二场山老伯护魂机制。",
+          "source_labels": [
+            {
+              "number": "图2-5",
+              "label": "怨憎之鬼（怨气僵尸、怨气骷髅）"
+            },
+            {
+              "number": "图2-6",
+              "label": "山老伯②"
+            }
+          ]
+        },
+        {
+          "id": "image-06",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210617/185743-vhst67y0ip.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "首领迷雾之障的颜色连体和解连体条件。",
+          "source_labels": [
+            {
+              "number": "图2-7",
+              "label": "迷雾之障③"
+            }
+          ]
+        },
+        {
+          "id": "image-07",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210617/184401-3860todssb.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "须弥山尘土、污垢战及任务终点。",
+          "source_labels": [
+            {
+              "number": "图2-8",
+              "label": "尘土（污垢）"
+            }
+          ]
+        },
+        {
+          "id": "image-08",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210617/184432-fz4gd3tay2.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "原文的难度小结和基础奖励参考表。",
+          "source_labels": [
+            {
+              "number": "表3-1",
+              "label": "基础奖励（175 级队长）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fengxiao-longyin-05",
+      "chapter": "风啸龙吟",
+      "number": "05",
+      "title": "雷之鸣",
+      "original_title": "如梦奇谭之凤啸龙吟【雷之鸣】",
+      "source_url": "https://ds.163.com/article/61360d11c5a32500019cf096/",
+      "source_author": "叫我小金金吧",
+      "published_date": "2021-09-06",
+      "preparation": [
+        "角色至少 50 级，五人组队，所有成员各带一张对应的戏票。",
+        "找建邺城（49，131）的梨园小贩，用 150 点副本积分购买雷之鸣戏票。",
+        "找建邺城（18，126）的癫散班主开启如梦奇谭，选择雷之鸣。",
+        "备一份三级药，金创药不算，第一阶段可能需要交药。"
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "stage": "地府大乱",
+          "instruction": "找阴曹地府（44，56）的钟馗，选第一项领拘魂索。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 2,
+          "stage": "地府大乱",
+          "instruction": "解散队伍，分头找五只随机位置的逃窜小鬼，靠近后对目标使用拘魂索。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 3,
+          "stage": "地府大乱",
+          "instruction": "找钟馗确认捕获进度，五只抓完后重新组队。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 4,
+          "stage": "地府大乱",
+          "instruction": "重新和钟馗对话。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 5,
+          "stage": "地府大乱",
+          "instruction": "找阴曹地府（54，57）的牛头或（40，48）的马面对话。",
+          "notes": [
+            "若触发赠药，把金创药以外的三级药交给牛头。"
+          ],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 6,
+          "stage": "地府大乱",
+          "instruction": "找牛头，传送到地狱迷宫。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 7,
+          "stage": "迷途之人",
+          "instruction": "点地狱迷宫（59，38）的蓝衣男子开战。",
+          "notes": [
+            "怪物第 5 回合会跑，维持血线、适当防御即可。"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 8,
+          "stage": "迷途之人",
+          "instruction": "战毕再和蓝衣男子对话。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 9,
+          "stage": "迷途之人",
+          "instruction": "点地狱迷宫（70，19）的逃窜恶鬼开战。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 10,
+          "stage": "迷途之人",
+          "instruction": "找雷龙对话，回阴曹地府。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 11,
+          "stage": "迷途之人",
+          "instruction": "点阴曹地府（44，56）的钟馗开战。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 12,
+          "stage": "迷途之人",
+          "instruction": "找阴曹地府（98，19）的雷龙，去赤水洲。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 13,
+          "stage": "天火之怒",
+          "instruction": "点赤水洲（153，11）的赤水巫娥开战。",
+          "notes": [
+            "可先控一只大唐、杀另一只，再控龙宫并继续清怪。"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 14,
+          "stage": "天火之怒",
+          "instruction": "点赤水洲（135，22）的天女魃开战，胜利后进阪泉谷。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 15,
+          "stage": "赤水前尘",
+          "instruction": "找阪泉谷（76，21）的雷龙对话。",
+          "notes": [],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 16,
+          "stage": "赤水前尘",
+          "instruction": "找阪泉谷（17，28）害怕的村民，传送到涿鹿之野。",
+          "notes": [],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 17,
+          "stage": "赤水前尘",
+          "instruction": "按任务找魔族妖兽（136，93）开战。",
+          "notes": [
+            "原图该行标阪泉谷，前后流程在涿鹿之野；若地图不同，按游戏任务追踪定位。可先控狮驼岭、清后排。"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 18,
+          "stage": "赤水前尘",
+          "instruction": "找涿鹿之野（128，88）的应龙对话。",
+          "notes": [],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 19,
+          "stage": "赤水前尘",
+          "instruction": "找涿鹿之野（123，89）的雷龙传送回阪泉谷。",
+          "notes": [],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 20,
+          "stage": "赤水前尘",
+          "instruction": "找阪泉谷（75，14）的雷龙，传送到玄水洞窟。",
+          "notes": [],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 21,
+          "stage": "赤水前尘",
+          "instruction": "点玄水洞窟（46，40）的护玉石兽开战。",
+          "notes": [],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 22,
+          "stage": "赤水前尘",
+          "instruction": "点玄水洞窟（58，40）的璞玉，获得任务物品并返阪泉谷。",
+          "notes": [],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 23,
+          "stage": "赤水前尘",
+          "instruction": "把璞玉交给阪泉谷（81，16）的应龙。",
+          "notes": [],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 24,
+          "stage": "赤水前尘",
+          "instruction": "找阪泉谷（75，14）的雷龙对话。",
+          "notes": [],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 25,
+          "stage": "赤水前尘",
+          "instruction": "找阪泉谷（40，20）的村民，去涿鹿之野。",
+          "notes": [],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 26,
+          "stage": "愿君莫愁",
+          "instruction": "找涿鹿之野（43，56）的应龙对话。",
+          "notes": [],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 27,
+          "stage": "愿君莫愁",
+          "instruction": "点涿鹿之野（113，83）的天女魃打第一场。",
+          "notes": [
+            "先压制方寸和高伤物理，再逐个清怪。"
+          ],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 28,
+          "stage": "愿君莫愁",
+          "instruction": "同位置再点天女魃开首领战，打完传到大唐国境。",
+          "notes": [
+            "堕魔天火对单个人物造成约 50% 气血上限的固定伤害；无小怪时必放。可先控杀怨恨，再集火主怪，并优先维持回复。"
+          ],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 29,
+          "stage": "愿君莫愁",
+          "instruction": "找大唐国境（196，292）的雷龙，任选对话选项，任务结束。",
+          "notes": [],
+          "image_ids": [
+            "image-06"
+          ]
+        }
+      ],
+      "notes": [
+        "剧目限时 180 分钟，每人每周只能领取一次，失败也计入当周次数。",
+        "领取时需要五人组队。除单人任务外，推进时至少要有三名已领任务的队员参与。",
+        "剧目周一零点刷新，可在日历（Alt+K）的任务页查看。周二维护会清除正在进行的任务。",
+        "离开任务场景后，找癫散班主选择继续观看如梦奇谭，可以回到当前任务场景。",
+        "天女魃的堕魔天火按目标气血上限扣约一半，首领战尽量让人物始终保持半血以上。"
+      ],
+      "images": [
+        {
+          "id": "image-01",
+          "url": "https://img.166.net/reunionpub/1_kol_20250116_62af03280e335485f7c7d02b975b91ac.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "原文的参与条件、领取方式与玩法说明。",
+          "source_labels": []
+        },
+        {
+          "id": "image-02",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210906/203643-zk0jgms3na.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "钟馗发放拘魂索、分头捉小鬼与进入迷宫。",
+          "source_labels": []
+        },
+        {
+          "id": "image-03",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210906/203922-cuni65qg2b.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "蓝衣男子、逃窜恶鬼和钟馗三场战斗。",
+          "source_labels": [
+            {
+              "number": "图2-1",
+              "label": "蓝衣男子"
+            },
+            {
+              "number": "图2-2",
+              "label": "逃窜恶鬼"
+            },
+            {
+              "number": "图2-3",
+              "label": "钟馗"
+            }
+          ]
+        },
+        {
+          "id": "image-04",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210907/165325-9y8j45ag3p.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "赤水洲的赤水巫娥和第一次天女魃战。",
+          "source_labels": [
+            {
+              "number": "图2-4",
+              "label": "赤水巫娥"
+            },
+            {
+              "number": "图2-5",
+              "label": "天女魃①"
+            }
+          ]
+        },
+        {
+          "id": "image-05",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210906/204059-pa6451qfdi.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "涿鹿之野、护玉石兽、取玉及来回传送。",
+          "source_labels": [
+            {
+              "number": "图2-6",
+              "label": "魔族妖兽"
+            },
+            {
+              "number": "图2-7",
+              "label": "护玉石兽"
+            }
+          ]
+        },
+        {
+          "id": "image-06",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210906/204116-pz4qhao9j2.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "天女魃的两场战斗、堕魔天火与结尾对话。",
+          "source_labels": [
+            {
+              "number": "图2-8",
+              "label": "天女魃②"
+            },
+            {
+              "number": "图2-9",
+              "label": "天女魃 BOSS"
+            }
+          ]
+        },
+        {
+          "id": "image-07",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210906/204151-6du3vzsirt.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "原文的难度小结和基础奖励参考表。",
+          "source_labels": [
+            {
+              "number": "表3-1",
+              "label": "基础奖励（175 级队长）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fengxiao-longyin-06",
+      "chapter": "风啸龙吟",
+      "number": "06",
+      "title": "金羽曳",
+      "original_title": "如梦奇谭之凤啸龙吟【金羽曳】",
+      "source_url": "https://ds.163.com/article/622892a7c3e1e5000101742a/",
+      "source_author": "叫我小金金吧",
+      "published_date": "2022-03-09",
+      "preparation": [
+        "角色至少 50 级，五人组队，所有成员各带一张对应的戏票。",
+        "找建邺城（49，131）的梨园小贩，用 150 点副本积分购买金羽曳戏票。",
+        "找建邺城（18，126）的癫散班主开启如梦奇谭，选择金羽曳。"
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "stage": "金梧之叶",
+          "instruction": "找小村村口（110，124）的小灵鹤开战。",
+          "notes": [
+            "可封主后逐个清怪。"
+          ],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 2,
+          "stage": "金梧之叶",
+          "instruction": "战后再和小灵鹤对话。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 3,
+          "stage": "金梧之叶",
+          "instruction": "在小村村口（148，67）附近采五份特殊草药。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 4,
+          "stage": "金梧之叶",
+          "instruction": "到小村村口（137，85）点击石头交草药，拿药汁。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 5,
+          "stage": "金梧之叶",
+          "instruction": "回找小灵鹤，进入凤栖之梧。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 6,
+          "stage": "金凤一族",
+          "instruction": "找凤栖之梧（102，77）的金凤守卫。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 7,
+          "stage": "金凤一族",
+          "instruction": "找凤栖之梧（39，123）的金翼开战。",
+          "notes": [
+            "可逐个控狮驼岭并击杀神木林；酌情使用罗汉。"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 8,
+          "stage": "金凤一族",
+          "instruction": "到圣树之下（68，56）和金凤勇士对话三次。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 9,
+          "stage": "金凤一族",
+          "instruction": "找圣树之下（37，15）附近的鹓鶵，传送进夏至典礼。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 10,
+          "stage": "夏夜典礼",
+          "instruction": "找夏至典礼（43，35）的金凤勇士，传送到建木之上。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 11,
+          "stage": "夏夜典礼",
+          "instruction": "点建木之上（25，92）的上古鹓鶵开战。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 12,
+          "stage": "夏夜典礼",
+          "instruction": "和上古鹓鶵对话两次，按坐标找受困鸟族并逐一解救。",
+          "notes": [
+            "可单人或二三人小队做，每人作为队长或单人完成的次数最多五次。任务可能直接完成、开战，或要求把鸟移到华容道出口；参考移动顺序见原图。"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 13,
+          "stage": "夏夜典礼",
+          "instruction": "再找上古鹓鶵对话两次，开启第二场战斗。",
+          "notes": [
+            "前两回合先后召出四个后排和五个前排。先清小怪，剩主怪时防御，圣树之灵会击败主怪。"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 14,
+          "stage": "夏夜典礼",
+          "instruction": "找夏至典礼（43，35）的金凤勇士，回圣树之下。",
+          "notes": [],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 15,
+          "stage": "金梧绽放",
+          "instruction": "点圣树之下（61，43）的金梧利刃开战。",
+          "notes": [
+            "可先控杀凌波城，再处理狮驼岭与其他敌人。"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 16,
+          "stage": "圣树奇迹",
+          "instruction": "分别点圣树之下（67，35）、（86，17）、（45，73）的初绽金梧叶并完成战斗。",
+          "notes": [],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 17,
+          "stage": "圣树奇迹",
+          "instruction": "和圣树之下（63，34）的金凤勇士对话。",
+          "notes": [],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 18,
+          "stage": "圣树奇迹",
+          "instruction": "按任务给出的坐标，右键使用金梧叶。",
+          "notes": [],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 19,
+          "stage": "圣树奇迹",
+          "instruction": "点圣树之下（65，41）的圣树之灵开首领战。",
+          "notes": [
+            "控制凌波城并单体集火主怪，主怪倒下后清后排及其余。"
+          ],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 20,
+          "stage": "圣树奇迹",
+          "instruction": "战后与圣树之灵对话。",
+          "notes": [],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 21,
+          "stage": "圣树奇迹",
+          "instruction": "找夏至典礼（91，18）的金翼，对话结束任务。",
+          "notes": [],
+          "image_ids": [
+            "image-06"
+          ]
+        }
+      ],
+      "notes": [
+        "剧目限时 180 分钟，每人每周只能领取一次，失败也计入当周次数。",
+        "领取时需要五人组队。除单人任务外，推进时至少要有三名已领任务的队员参与。",
+        "剧目周一零点刷新，可在日历（Alt+K）的任务页查看。周二维护会清除正在进行的任务。",
+        "离开任务场景后，找癫散班主选择继续观看如梦奇谭，可以回到当前任务场景。",
+        "本篇原图注明，奖励可受回梦丹、回梦饮和年卡特权加成，双倍和精修时间不加成。",
+        "圣树之灵存活时会持续召唤树灵庇佑，首领先集火主怪。"
+      ],
+      "images": [
+        {
+          "id": "image-01",
+          "url": "https://img.166.net/reunionpub/1_kol_20250116_bec20e8b40abf4e2774494ce25d2e100.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "原文的参与条件、领取方式与玩法说明。",
+          "source_labels": []
+        },
+        {
+          "id": "image-02",
+          "url": "https://img.166.net/reunionpub/ds/kol/20220309/193708-3bs18yl6cf.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "小灵鹤开场战、采草药及到凤栖之梧的入口。",
+          "source_labels": [
+            {
+              "number": "图2-1",
+              "label": "小村村口战斗"
+            }
+          ]
+        },
+        {
+          "id": "image-03",
+          "url": "https://img.166.net/reunionpub/1_kol_20251224_f1e6e6891f86e63a811b0fe6d62c38c6?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "金翼战、夏至典礼入口及首次上古鹓鶵战。",
+          "source_labels": [
+            {
+              "number": "图2-2",
+              "label": "金翼"
+            },
+            {
+              "number": "图2-3",
+              "label": "上古鹓鶵①"
+            }
+          ]
+        },
+        {
+          "id": "image-04",
+          "url": "https://img.166.net/reunionpub/1_kol_20251224_7da91d44c69b22f9874b8e219b80a5d6?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "解救受困鸟族的战斗、华容道布局和参考移动顺序。",
+          "source_labels": [
+            {
+              "number": "图2-4-1",
+              "label": "受困鸟族"
+            },
+            {
+              "number": "图2-4-2",
+              "label": "小游戏"
+            },
+            {
+              "number": "表2-1",
+              "label": "点击顺序（参考）"
+            }
+          ]
+        },
+        {
+          "id": "image-05",
+          "url": "https://img.166.net/reunionpub/ds/kol/20220309/193849-ul932csdmt.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "上古鹓鶵第二战的召唤机制与金梧利刃战。",
+          "source_labels": [
+            {
+              "number": "图2-5",
+              "label": "上古鹓鶵②"
+            },
+            {
+              "number": "图2-6",
+              "label": "金梧利刃"
+            }
+          ]
+        },
+        {
+          "id": "image-06",
+          "url": "https://img.166.net/reunionpub/ds/kol/20220309/193936-c8s7tnljp6.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "初绽金梧叶的两类战斗、圣树之灵首领和结尾。",
+          "source_labels": [
+            {
+              "number": "图2-7",
+              "label": "初绽金梧叶①"
+            },
+            {
+              "number": "图2-8",
+              "label": "初绽金梧叶②"
+            },
+            {
+              "number": "图2-9",
+              "label": "圣树之灵"
+            }
+          ]
+        },
+        {
+          "id": "image-07",
+          "url": "https://img.166.net/reunionpub/ds/kol/20220309/194005-sntjhqgc69.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "原文的难度小结和基础奖励参考表。",
+          "source_labels": [
+            {
+              "number": "表3-1",
+              "label": "基础奖励（175 级队长）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wuxiang-puti-01",
+      "chapter": "无相菩提",
+      "number": "01",
+      "title": "业焰熔金",
+      "original_title": "如梦奇谭之【业焰熔金】",
+      "source_url": "https://ds.163.com/article/5fec2fe2f7feba053834353d/",
+      "source_author": "叫我小金金吧",
+      "published_date": "2020-12-30",
+      "preparation": [
+        "先完成一个系列的全部剧目，令戏折子中的菩提金叶亮起。",
+        "任务单人领取，可以邀请帮手；原图建议一封、两回复、两输出。"
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "stage": "解锁挑战",
+          "instruction": "完成一个系列所有剧目，使戏折子里的金叶亮起。",
+          "notes": [],
+          "image_ids": [
+            "image-01",
+            "image-02"
+          ]
+        },
+        {
+          "number": 2,
+          "stage": "领取挑战",
+          "instruction": "找建邺城（18，126）的癫散班主，进入净化沧浪前尘、回顾戏目领取业焰熔金的菜单；选对应戏折子翻到末页，点击金叶。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 3,
+          "stage": "净化金叶",
+          "instruction": "跟任务指引找随机指定的 NPC 开战，按抽到的对应主题处理，战胜即净化一片。",
+          "notes": [
+            "共通：留意封印满三单位后的群体解封；某些阵容有玉清或晶清。",
+            "悲喜（一斛珠）：可封一只狮驼岭并集火另一只；主怪按悲歌、欢喜数量切换招式。",
+            "聚散（双城记）：优先清前排及狮驼岭，留意后排残血起纸人、辅助复活。",
+            "生死（三生石）：法伤较高，逐个清前排，辅助及时补罗汉。",
+            "成败（四灵印）：控狮驼岭并打主，注意前排大唐会破碎防御最高的单位。",
+            "恩仇（五更寒）：可控龙宫、集火主怪，再逐个处理物理；前排天宫会从五雷转用错乱。",
+            "爱恨（六棱雪）：先集火特殊凌波城，它倒下时其余敌人会回满血，再处理主怪和前排。",
+            "兴衰（七星冢）：优先处理会补前排的主怪，再清高伤输出。",
+            "荣辱（八行书）：备蓝药，先清凌波城、魔王寨、普陀及小怪；等主怪召满五只、起野兽之力后集火。",
+            "正邪（九重塔）：先对付主怪，酌情控壁垒力劈单位，注意地狱之息的锁魂术。"
+          ],
+          "image_ids": [
+            "image-02",
+            "image-03",
+            "image-04",
+            "image-05",
+            "image-06"
+          ]
+        }
+      ],
+      "notes": [
+        "没有任务时间限制，无法取消，下线不会消失。普通战斗死亡有损失。",
+        "九片菩提金叶全亮前不会重复同一主题；全部净化后可领无相菩提，完成后能再做业焰熔金。",
+        "队员的协助奖励随当天参与次数衰减。原图注明现金模式每场扣 20 点三界功绩。"
+      ],
+      "images": [
+        {
+          "id": "image-01",
+          "url": "https://img.166.net/reunionpub/1_kol_20250116_cc02a82978d59b73f7bb070ed11e4601.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "原文的参与条件、领取方式与玩法说明。",
+          "source_labels": []
+        },
+        {
+          "id": "image-02",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210127/203154-w6qc0df9yh.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "戏折子最后一页、菩提金叶领取按钮、悲喜阵容。",
+          "source_labels": [
+            {
+              "number": "图2-0",
+              "label": "如梦前尘"
+            },
+            {
+              "number": "图2-1",
+              "label": "一斛珠"
+            }
+          ]
+        },
+        {
+          "id": "image-03",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210127/203300-3pw4scgdve.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "聚散和生死阵容的门派分布与清怪建议。",
+          "source_labels": [
+            {
+              "number": "图2-2",
+              "label": "双城记"
+            },
+            {
+              "number": "图2-3",
+              "label": "三生石"
+            }
+          ]
+        },
+        {
+          "id": "image-04",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210823/121635-wt1l3vpino.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "成败与恩仇阵容的前后排威胁。",
+          "source_labels": [
+            {
+              "number": "图2-4",
+              "label": "四灵印"
+            },
+            {
+              "number": "图2-5",
+              "label": "五更寒"
+            }
+          ]
+        },
+        {
+          "id": "image-05",
+          "url": "https://img.166.net/reunionpub/ds/kol/20220603/121851-8hal64osnj.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "爱恨阵容的特殊怪，以及兴衰阵容的前排补怪。",
+          "source_labels": [
+            {
+              "number": "图2-6",
+              "label": "六棱雪"
+            },
+            {
+              "number": "图2-7",
+              "label": "七星冢"
+            }
+          ]
+        },
+        {
+          "id": "image-06",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210127/204510-kgzchm1rde.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "荣辱的召唤与抗性变化，正邪阵容的锁魂和首领。",
+          "source_labels": [
+            {
+              "number": "图2-8",
+              "label": "八行书"
+            },
+            {
+              "number": "图2-9",
+              "label": "九重塔"
+            }
+          ]
+        },
+        {
+          "id": "image-07",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210122/175113-vpwa8lfkrd.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "九场挑战的奖励和协助次数衰减说明。",
+          "source_labels": [
+            {
+              "number": "表3-1",
+              "label": "基础奖励（175 级，一天内杀完 9 场）"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wuxiang-puti-02",
+      "chapter": "无相菩提",
+      "number": "02",
+      "title": "无相菩提",
+      "original_title": "如梦奇谭之【无相菩提】",
+      "source_url": "https://ds.163.com/article/5fedd5307c8722196f6c449b/",
+      "source_author": "叫我小金金吧",
+      "published_date": "2020-12-31",
+      "preparation": [
+        "角色至少 50 级，已完成九个主题的业焰熔金。单人领取，可组队请帮手。",
+        "原图推荐一封、两回复、两输出；预留按任务随机要求购买烹饪的时间。"
+      ],
+      "steps": [
+        {
+          "number": 1,
+          "stage": "寻找明净之镜",
+          "instruction": "先完成九个主题的业焰熔金。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 2,
+          "stage": "寻找明净之镜",
+          "instruction": "在建邺城（18，126）找癫散班主，选择进行无相菩提任务。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 3,
+          "stage": "寻找明净之镜",
+          "instruction": "点大唐国境（174，327）的翡冷半蛟开战。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 4,
+          "stage": "寻找明净之镜",
+          "instruction": "战后继续和翡冷半蛟对话。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 5,
+          "stage": "寻找明净之镜",
+          "instruction": "点长安城（422，22）的白景祥开战。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 6,
+          "stage": "寻找明净之镜",
+          "instruction": "战后与白景祥交谈。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 7,
+          "stage": "寻找明净之镜",
+          "instruction": "到长寿村（25，162）与迦诺尊者对话两次。",
+          "notes": [],
+          "image_ids": [
+            "image-02"
+          ]
+        },
+        {
+          "number": 8,
+          "stage": "寻找明净之镜",
+          "instruction": "按任务找第一名随机指定的 NPC，打天罡无极战。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 9,
+          "stage": "寻找明净之镜",
+          "instruction": "按任务找第二名随机指定的 NPC，打切磋之影战。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 10,
+          "stage": "寻找明净之镜",
+          "instruction": "找阴曹地府的门派师傅地藏王对话。",
+          "notes": [],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 11,
+          "stage": "寻找明净之镜",
+          "instruction": "点龙城录进入填诗，依据诗盘和给出的上下句补全空格。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 12,
+          "stage": "寻找明净之镜",
+          "instruction": "再点龙城录查看其他线索，选择魏征。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 13,
+          "stage": "寻找明净之镜",
+          "instruction": "找金銮殿（70，42）的魏征，选择如梦奇谭系列任务。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 14,
+          "stage": "寻找明净之镜",
+          "instruction": "从长安城（436，59）进入云来酒店，问老板要哪种随机烹饪，品质不限。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 15,
+          "stage": "寻找明净之镜",
+          "instruction": "交烹饪给酒店老板，换取任务物品。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 16,
+          "stage": "寻找明净之镜",
+          "instruction": "把酒店老板给的物品交给魏征。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 17,
+          "stage": "寻找明净之镜",
+          "instruction": "回长寿村（25，162）找迦诺尊者，传送到菩提峰并获明净之镜。",
+          "notes": [],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 18,
+          "stage": "菩提峰",
+          "instruction": "右键使用明净之镜，令凡尘生息在场景内显现。",
+          "notes": [],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 19,
+          "stage": "菩提峰",
+          "instruction": "点菩提峰（46，44）的凡尘生息·沈唐开战。",
+          "notes": [
+            "控制狮驼岭并减员，封三个或更多单位时主怪会用晶清。"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 20,
+          "stage": "菩提峰",
+          "instruction": "经过传送圈①（28，73），点凌空莲（13，38），选择心随意动。",
+          "notes": [],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 21,
+          "stage": "菩提峰",
+          "instruction": "点凡尘生息·魔化村长（25，23），待它化成凌空莲，再选心随意动。",
+          "notes": [],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 22,
+          "stage": "菩提峰",
+          "instruction": "经过传送圈②（105，72），点凡尘生息·祭司（130，59）；化莲后选心随意动。",
+          "notes": [],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 23,
+          "stage": "菩提峰",
+          "instruction": "点菩提峰（94，9）的凡尘生息·凌云瀚开战。",
+          "notes": [
+            "可先控后排大唐并处理主怪，再控方寸、逐个清前排大唐和龙宫。"
+          ],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 24,
+          "stage": "菩提峰",
+          "instruction": "先经过传送圈③（77，15），再经过传送圈④（75，39）。",
+          "notes": [],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 25,
+          "stage": "菩提峰",
+          "instruction": "点凡尘生息·卫临（58，18），等他化莲，选择心随意动。",
+          "notes": [],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 26,
+          "stage": "菩提峰",
+          "instruction": "点凌空莲（41，9），选择心随意动。",
+          "notes": [],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 27,
+          "stage": "菩提峰",
+          "instruction": "点凡尘生息·林白术（13，22）开战。",
+          "notes": [
+            "优先杀主，前排减员后主怪会补傀儡卫卒。可控住大唐和魔王寨。"
+          ],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 28,
+          "stage": "菩提峰",
+          "instruction": "林白术战后化作凌空莲，选择心随意动。",
+          "notes": [],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 29,
+          "stage": "菩提峰",
+          "instruction": "点凡尘生息·高远山（39，27）开战。",
+          "notes": [
+            "主怪首回合破碎防御最高的人物；可先集火主并控凌波城，封印数不要过多。"
+          ],
+          "image_ids": [
+            "image-07"
+          ]
+        },
+        {
+          "number": 30,
+          "stage": "菩提峰",
+          "instruction": "点凡尘生息·雪灵狐（41，46）开战。",
+          "notes": [
+            "特殊凌波城被击飞会使敌方其余单位回满血，宜先单体集火它，再打主与前排；封三只或更多会触发玉清。"
+          ],
+          "image_ids": [
+            "image-07"
+          ]
+        },
+        {
+          "number": 31,
+          "stage": "菩提峰",
+          "instruction": "经过传送圈⑤（30，41），找凡尘生息·无相（27，23），进入动画。",
+          "notes": [],
+          "image_ids": [
+            "image-07"
+          ]
+        },
+        {
+          "number": 32,
+          "stage": "菩提峰",
+          "instruction": "在菩提峰（27，23）和翡冷半蛟交谈。",
+          "notes": [],
+          "image_ids": [
+            "image-07"
+          ]
+        },
+        {
+          "number": 33,
+          "stage": "选择结局",
+          "instruction": "二选一开首领战，胜利后立即结束剧目。",
+          "notes": [
+            "归于红尘：找（27，23）的翡冷半蛟，留意约 60% 气血上限的重击和低血点杀，酌情用速度阵应对普陀的笑里。",
+            "菩提空性：找（39，39）的迦诺尊者，可先控五庄、击杀狮驼岭，再处理大唐和高伤法系，按需使用晶清和罗汉。"
+          ],
+          "image_ids": [
+            "image-08"
+          ]
+        }
+      ],
+      "notes": [
+        "剧目限时 180 分钟，每周一次；超时可回癫散班主按原图指引重领。再回菩提峰后要重新用明净之镜，凡尘生息才会显示。",
+        "两条结局每次只能选一条；原图认为「归于红尘」更难。",
+        "奖励不受双倍、精修时间、回梦丹和回梦饮影响，帮手协助奖励随次数衰减。"
+      ],
+      "images": [
+        {
+          "id": "image-01",
+          "url": "https://ok.166.net/reunionpub/1_kol_20250116_acee9fc73d85cd46cb4522b15de023bf.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "原文的参与条件、领取方式与玩法说明。",
+          "source_labels": []
+        },
+        {
+          "id": "image-02",
+          "url": "https://ok.166.net/reunionpub/ds/kol/20210120/163907-wqjhbl0rgu.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "领取任务、翡冷半蛟、白景祥与迦诺尊者。",
+          "source_labels": [
+            {
+              "number": "图2-1",
+              "label": "翡冷半蛟"
+            },
+            {
+              "number": "图2-2",
+              "label": "白景祥"
+            }
+          ]
+        },
+        {
+          "id": "image-03",
+          "url": "https://ok.166.net/reunionpub/ds/kol/20201231/194330-jc5ndl6bu2.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "两场随机指定 NPC 的战斗与地藏王。",
+          "source_labels": [
+            {
+              "number": "图2-3",
+              "label": "天罡无极"
+            },
+            {
+              "number": "图2-4",
+              "label": "切磋之影"
+            }
+          ]
+        },
+        {
+          "id": "image-04",
+          "url": "https://ok.166.net/reunionpub/ds/kol/20201231/194533-b0l5sjtapu.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "龙城录填诗、魏征与酒店老板换线索。",
+          "source_labels": [
+            {
+              "number": "图2-5",
+              "label": "填诗"
+            }
+          ]
+        },
+        {
+          "id": "image-05",
+          "url": "https://ok.166.net/reunionpub/ds/kol/20201231/194657-hemskn3j2l.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "菩提峰路线、明净之镜及沈唐战。",
+          "source_labels": [
+            {
+              "number": "图2-6",
+              "label": "菩提峰路线图（参考）"
+            },
+            {
+              "number": "图2-7",
+              "label": "沈唐"
+            }
+          ]
+        },
+        {
+          "id": "image-06",
+          "url": "https://ok.166.net/reunionpub/ds/kol/20201231/194925-bfsvj4305s.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "凌云瀚、传送圈、凌空莲和林白术战。",
+          "source_labels": [
+            {
+              "number": "图2-8",
+              "label": "凌云瀚"
+            },
+            {
+              "number": "图2-9",
+              "label": "林白术"
+            }
+          ]
+        },
+        {
+          "id": "image-07",
+          "url": "https://ok.166.net/reunionpub/ds/kol/20201231/194947-r4z1ujtkv5.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "高远山、雪灵狐及看结局前的路线。",
+          "source_labels": [
+            {
+              "number": "图2-10",
+              "label": "高远山"
+            },
+            {
+              "number": "图2-11",
+              "label": "雪灵狐"
+            }
+          ]
+        },
+        {
+          "id": "image-08",
+          "url": "https://ok.166.net/reunionpub/ds/kol/20201231/213906-iub4lpry9g.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "归于红尘和菩提空性两条结局的首领。",
+          "source_labels": [
+            {
+              "number": "图2-12",
+              "label": "翡冷半蛟"
+            },
+            {
+              "number": "图2-13",
+              "label": "迦诺尊者"
+            }
+          ]
+        },
+        {
+          "id": "image-09",
+          "url": "https://ok.166.net/reunionpub/ds/kol/20201231/202254-3osuws0abg.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "原文的难度小结和基础奖励参考表。",
+          "source_labels": [
+            {
+              "number": "表3-1",
+              "label": "基础奖励（175 级队长）"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
