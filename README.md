@@ -15,3 +15,14 @@ node server.mjs
 导入文件采用与 [现有攻略](data/guides.json) 一致的 JSON 格式。一份文件对应一个大项，使用 `schema_version`、`collection` 和 `guides` 字段。
 
 配图可以提供远程 `url`，也可以提供 `local_file`，即 `images/` 目录下 64 位小写十六进制文件名加 `.png` 的本地图片。神器任务样板使用本地配图，可离线查看。
+
+## 独立工具
+
+- [灵光宝匣计时](tools/timer/README.md)：独立 Windows V7：运行 `tools\timer\desktop\build.cmd MhxyTimer-v7.exe` 构建，直接启动 `.local\timer\bin\MhxyTimer-v7.exe`。
+- 新增独立工具统一放在 `tools/<工具名>/`，本地构建产物放在 `.local/`，个人运行状态单独保存在本机应用数据目录，不混入攻略 `data/`，也不提交个人状态和原始程序。
+
+## 后续架构规划
+
+- [共享游戏监控引擎与统一 EXE 初版规划](docs/architecture/shared-monitoring-engine.md)（设计已记录，暂未实施）。
+
+- [灵光宝匣计时 V7 代码位置与功能目录](tools/timer/docs/module-map.md)。
