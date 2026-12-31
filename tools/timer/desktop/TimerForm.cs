@@ -5,13 +5,18 @@ using System.Linq;
 using System.Media;
 using System.Runtime.InteropServices;
 using System.Windows.Forms;
+using MhxyTools.Monitoring;
 
 namespace MhxyTools.Timer {
     public sealed class TimerForm : Form {
         static readonly Color Bg=Color.FromArgb(27,34,42), Ink=Color.FromArgb(228,235,240), Accent=Color.FromArgb(105,202,196), Muted=Color.FromArgb(158,171,185), Amber=Color.FromArgb(242,188,104);
         static readonly Color RowIdle=Color.FromArgb(40,49,59),RowReady=Color.FromArgb(31,62,63),RowRunning=Color.FromArgb(58,49,39),ButtonBg=Color.FromArgb(49,61,74);
         readonly TimerCore core; readonly Panel list,listHost; readonly VScrollBar roleScroll; readonly Label status,summary; readonly TextBox input; readonly NumericUpDown duration; readonly CheckBox pass,sound,topmost; readonly OverlaySlider opacity;
-        readonly System.Windows.Forms.Timer tick; readonly float uiScale; bool sizingCards; TableLayoutPanel settingsPanel,controlsPanel; Button settingsToggle; bool settingsExpanded=true; int settingsHeight; readonly bool testing; readonly Dictionary<Role,Card> cards=new Dictionary<Role,Card>(); VisionMonitor monitor; bool hotkey,passing; Observation latest; Form passSwitch; readonly ToolTip diagnosticTip=new ToolTip();
+        readonly Button clearAll, undoClear, monitoringToggle;
+        readonly MonitoringEngine engine;
+        readonly IDictionary<string, Bitmap> templates;
+        int monitoringSession;
+        readonly System.Windows.Forms.Timer tick; readonly float uiScale; bool sizingCards; TableLayoutPanel settingsPanel,controlsPanel; Button settingsToggle; bool settingsExpanded=true; int settingsHeight; readonly bool testing; readonly Dictionary<Role,Card> cards=new Dictionary<Role,Card>(); TreasureBoxMonitor monitor; bool hotkey,passing; Observation latest; Form passSwitch; readonly ToolTip diagnosticTip=new ToolTip();
         const int Hotkey=314; const int WM_HOTKEY=0x312,GWL_EXSTYLE=-20,WS_EX_TRANSPARENT=0x20;
         [DllImport("dwmapi.dll")] static extern int DwmSetWindowAttribute(IntPtr hwnd,int attribute,ref int value,int size);
         [DllImport("user32.dll")] static extern bool ReleaseCapture();
@@ -21,7 +26,9 @@ namespace MhxyTools.Timer {
         [DllImport("user32.dll")] static extern int GetWindowLong(IntPtr hwnd,int index);
         [DllImport("user32.dll")] static extern int SetWindowLong(IntPtr hwnd,int index,int value);
         sealed class Card {public Panel Panel; public Label Name,Time,Detail; public Panel Marker; public int Previous=-2;}
-        public TimerForm(TimerCore timer,IDictionary<string,Bitmap> templates,bool testMode=false){testing=testMode;
+        public TimerForm(TimerCore timer, MonitoringEngine engine, IDictionary<string,Bitmap> templates, bool testMode=false){testing=testMode;
+            this.engine = engine;
+            this.templates = templates;
             core=timer;Text="灵光宝匣计时 · 梦幻工具";AutoScaleMode=AutoScaleMode.None;
             ForeColor=Ink;BackColor=Bg;FormBorderStyle=FormBorderStyle.None;
             using(var g=CreateGraphics())uiScale=Math.Max(1,g.DpiY/120f);
@@ -49,14 +56,13 @@ namespace MhxyTools.Timer {
             listHost.SizeChanged+=(s,e)=>SizeCards();roleScroll.ValueChanged+=(s,e)=>SizeCards();
             list.MouseWheel+=ScrollRoles;
             // Footer uses measured content heights and a flexible trailing column.
-            var settings=Footer(6);settingsPanel=settings;
-            for(int i=0;i<5;i++)settings.ColumnStyles.Add(new ColumnStyle(SizeType.AutoSize));
+            var settings=Footer(5);settingsPanel=settings;
+            for(int i=0;i<4;i++)settings.ColumnStyles.Add(new ColumnStyle(SizeType.AutoSize));
             settings.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,100));
             settings.Controls.Add(new Label{Text="冷却(分)",AutoSize=true,Anchor=AnchorStyles.Left,Margin=new Padding(0,0,S(5),0)},0,0);
             duration=new NumericUpDown{Minimum=1,Maximum=1440,Value=Math.Max(1,Math.Min(1440,core.State.Duration/60)),Width=S(49),Anchor=AnchorStyles.Left,Margin=new Padding(0,0,S(4),0)};settings.Controls.Add(duration,1,0);
             settings.Controls.Add(Button("应用",40,()=>core.SetDuration((int)duration.Value*60)),2,0);
-            settings.Controls.Add(Button("全清",42,()=>core.ResetAll()),3,0);
-            sound=new OverlayCheck{Font=Font,Text="提醒",AutoSize=true,Checked=true,Anchor=AnchorStyles.Left,Margin=new Padding(S(4),0,0,0)};settings.Controls.Add(sound,4,0);root.Controls.Add(settings,0,2);
+            sound=new OverlayCheck{Font=Font,Text="提醒",AutoSize=true,Checked=true,Anchor=AnchorStyles.Left,Margin=new Padding(S(4),0,0,0)};settings.Controls.Add(sound,3,0);root.Controls.Add(settings,0,2);
             var controls=Footer(5);controlsPanel=controls;
             controls.ColumnStyles.Add(new ColumnStyle(SizeType.AutoSize));controls.ColumnStyles.Add(new ColumnStyle(SizeType.AutoSize));
             controls.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute,S(64)));controls.ColumnStyles.Add(new ColumnStyle(SizeType.Percent,100));controls.ColumnStyles.Add(new ColumnStyle(SizeType.AutoSize));
@@ -68,13 +74,84 @@ namespace MhxyTools.Timer {
             input=new TextBox{Anchor=AnchorStyles.Left|AnchorStyles.Right,MinimumSize=new Size(S(38),0),Margin=new Padding(S(2),0,S(3),0),BackColor=ButtonBg,ForeColor=Ink,BorderStyle=BorderStyle.FixedSingle};controls.Controls.Add(input,3,0);
             controls.Controls.Add(Button("添加",39,()=>{core.Add(input.Text);input.Clear();Rebuild();}),4,0);root.Controls.Add(controls,0,3);
             duration.BackColor=ButtonBg;duration.ForeColor=Ink;
-            status=new Label{Text=core.LoadWarning??"等待游戏窗口",Dock=DockStyle.Top,Height=LineHeight(Font),AutoEllipsis=true,ForeColor=Muted,TextAlign=ContentAlignment.MiddleLeft,Margin=new Padding(0,S(3),0,0),Cursor=Cursors.Hand};root.Controls.Add(status,0,4);
-            status.Click+=(s,e)=>ShowDiagnostics();diagnosticTip.SetToolTip(status,"点击查看识别诊断");
+            var footer = Footer(4);
+            footer.RowStyles[0] = new RowStyle(SizeType.Absolute, LineHeight(Font) + S(2));
+            footer.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100));
+            footer.ColumnStyles.Add(new ColumnStyle(SizeType.AutoSize));
+            footer.ColumnStyles.Add(new ColumnStyle(SizeType.AutoSize));
+            footer.ColumnStyles.Add(new ColumnStyle(SizeType.AutoSize));
+            status=new Label{Name="monitoringStatus",Dock=DockStyle.Fill,AutoEllipsis=true,ForeColor=Muted,TextAlign=ContentAlignment.MiddleLeft,Margin=new Padding(0,0,S(4),0)};
+            footer.Controls.Add(status, 0, 0);
+            monitoringToggle = Button("关闭监听", 64, ToggleMonitoring);
+            monitoringToggle.Name = "monitoringToggle";
+            monitoringToggle.Enabled = engine != null;
+            footer.Controls.Add(monitoringToggle, 1, 0);
+            undoClear = Button("撤销清除", 64, core.UndoClear);
+            undoClear.ForeColor = Accent;
+            undoClear.Visible = false;
+            diagnosticTip.SetToolTip(undoClear, "恢复最近一次清除的计时（10 秒内）");
+            footer.Controls.Add(undoClear, 2, 0);
+            clearAll = Button("全清", 42, core.ResetAll);
+            clearAll.AccessibleName = "清除全部计时";
+            clearAll.Margin = new Padding(0);
+            diagnosticTip.SetToolTip(clearAll, "清除全部计时，保留角色");
+            footer.Controls.Add(clearAll, 3, 0);
+            root.Controls.Add(footer, 0, 4);
+            status.Click += (s, e) => ShowDiagnostics();
+            UpdateMonitoringStatus();
             var tip=new ToolTip();tip.SetToolTip(pass,"穿透开启后按 Ctrl+Shift+F10 恢复交互");tip.SetToolTip(opacity,"调节面板透明度");tip.SetToolTip(input,"手动角色名");
             tick=new System.Windows.Forms.Timer{Interval=250};tick.Tick+=(s,e)=>Render();tick.Start();Rebuild();if(!testing)RestorePanel();
-            Shown+=(s,e)=>{EnsureFiveRolesFit();SizeCards();if(testing)return;hotkey=RegisterHotKey(Handle,Hotkey,0x0002|0x0004|0x4000,0x79);pass.Enabled=hotkey;monitor=new VisionMonitor(templates,OnObservation);};
+            Shown += (s, e) => {
+                EnsureFiveRolesFit();
+                SizeCards();
+                if (!testing) {
+                    hotkey = RegisterHotKey(Handle, Hotkey, 0x0002 | 0x0004 | 0x4000, 0x79);
+                    pass.Enabled = hotkey;
+                }
+                if (core.State.MonitoringEnabled) Safe(StartMonitoring);
+            };
             LocationChanged+=(s,e)=>PositionPassSwitch(); SizeChanged+=(s,e)=>PositionPassSwitch(); pass.LocationChanged+=(s,e)=>PositionPassSwitch();
-            FormClosing+=(s,e)=>{if(!testing)try{SavePanel();}catch{}if(passSwitch!=null)passSwitch.Dispose();tick.Stop();if(monitor!=null)monitor.Dispose();else foreach(var template in templates.Values)template.Dispose();if(hotkey)UnregisterHotKey(Handle,Hotkey);};
+            FormClosing += (s, e) => { if (!testing) try { SavePanel(); } catch { } };
+        }
+        protected override void Dispose(bool disposing) {
+            if (disposing && !IsDisposed) {
+                StopMonitoring();
+                if (hotkey && IsHandleCreated) UnregisterHotKey(Handle, Hotkey);
+                if (passSwitch != null) passSwitch.Dispose();
+                if (tick != null) tick.Dispose();
+                diagnosticTip.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        void ToggleMonitoring() {
+            bool enabled = !core.State.MonitoringEnabled;
+            core.SetMonitoringEnabled(enabled);
+            UpdateMonitoringStatus();
+            if (enabled) StartMonitoring();
+            else StopMonitoring();
+        }
+
+        void StartMonitoring() {
+            if (engine == null || monitor != null) return;
+            int session = ++monitoringSession;
+            monitor = new TreasureBoxMonitor(engine, templates, observation => OnObservation(session, observation));
+        }
+
+        void StopMonitoring() {
+            if (monitor == null) return;
+            monitoringSession++;
+            monitor.Dispose();
+            monitor = null;
+        }
+
+        void UpdateMonitoringStatus() {
+            latest = null;
+            bool enabled = core.State.MonitoringEnabled;
+            monitoringToggle.Text = enabled ? "关闭监听" : "开启监听";
+            status.Text = enabled ? (core.LoadWarning ?? "等待游戏窗口") : "监听已关闭";
+            status.Cursor = enabled ? Cursors.Hand : Cursors.Default;
+            diagnosticTip.SetToolTip(status, enabled ? "点击查看识别诊断" : "监听已关闭");
         }
         void RestorePanel(){
             var state=core.State;
@@ -88,7 +165,7 @@ namespace MhxyTools.Timer {
                     Location=candidate.Location;
             }
             if(!state.SettingsExpanded){
-                settingsExpanded=false;settingsHeight=S(state.SettingsHeight);settingsPanel.Visible=controlsPanel.Visible=false;settingsToggle.Text="设置";
+                settingsExpanded=false;settingsHeight=S(state.SettingsHeight);settingsPanel.Visible=controlsPanel.Visible=clearAll.Visible=false;settingsToggle.Text="设置";
             }
             SizeCards();
         }
@@ -157,8 +234,39 @@ namespace MhxyTools.Timer {
             b.FlatAppearance.BorderColor=Color.FromArgb(72,89,105);b.Click+=(s,e)=>Safe(action);return b;
         }
         void Safe(Action action){try{action();if(!IsDisposed&&!Disposing)Render();}catch(Exception ex){if(!IsDisposed&&!Disposing)status.Text=ex.Message;}}
-        static string DiagnosticText(Observation o){if(o==null)return "识别线程正在启动。";return String.Format("状态：{0}\n候选游戏窗口：{1}\n标题：{2}\n标签：{3} / {4}\n窗口尺寸：{5}×{6}\n截图模式：{7}\n匹配分数：{8}\n监控：{9}\n采样帧率：{10:0.0} fps\n平均帧耗时：{11:0.0} ms\n本帧：{12}\n\n角色身份来自窗口标题中的服务器和数字ID。",o.Status,o.CandidateCount,o.WindowTitle??"未找到",o.Tab<0?"未知":(o.Tab+1).ToString(),o.TabCount,o.Width,o.Height,o.Mode??"尚未匹配",o.Score.HasValue?o.Score.Value.ToString("P1"):"无",o.Background?"后台":"前台",o.Fps,o.CostMs,o.Reused?"画面不变，复用匹配":"新画面");}
-        void OnObservation(Observation o){if(IsDisposed||!IsHandleCreated)return;try{BeginInvoke(new Action(()=>{if(IsDisposed)return;Safe(()=>{latest=o;status.Text=(passing?"穿透中 · ":"")+o.Status+(o.Score.HasValue?"  "+o.Score.Value.ToString("P0"):"")+(o.Width>0?" · "+o.Width+"×"+o.Height:"");diagnosticTip.SetToolTip(status,DiagnosticText(o));if(o.Id!=null){core.Observe(o.Id,o.Name,o.Triggered);core.SyncTabOrder(o.WindowHandle,o.Tab,o.TabCount,o.Id,o.TabLabels);Rebuild();}});}));}catch(InvalidOperationException){} }
+        static string DiagnosticText(Observation observation) {
+            if (observation == null) return "识别线程正在启动。";
+            var window = observation.Window;
+            return String.Format("状态：{0}\n候选游戏窗口：{1}\n标题：{2}\n标签：{3} / {4}\n窗口尺寸：{5}×{6}\n截图模式：{7}\n匹配分数：{8}\n监控：{9}\n采样帧率：{10:0.0} fps\n平均帧耗时：{11:0.0} ms\n本帧：{12}\n\n角色身份来自窗口标题中的服务器和数字ID。",
+                observation.Status, window.CandidateCount, window.WindowTitle ?? "未找到",
+                window.Tab < 0 ? "未知" : (window.Tab + 1).ToString(), window.TabCount,
+                window.Width, window.Height, observation.Mode ?? "尚未匹配",
+                observation.Score.HasValue ? observation.Score.Value.ToString("P1") : "无",
+                window.Background ? "后台" : "前台", window.Fps, window.CostMs,
+                observation.Reused ? "画面不变，复用匹配" : "新画面");
+        }
+
+        void OnObservation(int session, Observation observation) {
+            if (IsDisposed || !IsHandleCreated) return;
+            try {
+                BeginInvoke(new Action(() => {
+                    if (IsDisposed || Disposing || session != monitoringSession) return;
+                    Safe(() => {
+                        latest = observation;
+                        var window = observation.Window;
+                        status.Text = (passing ? "穿透中 · " : "") + observation.Status
+                            + (observation.Score.HasValue ? "  " + observation.Score.Value.ToString("P0") : "")
+                            + (window.Width > 0 ? " · " + window.Width + "×" + window.Height : "");
+                        diagnosticTip.SetToolTip(status, DiagnosticText(observation));
+                        if (window.RoleId == null) return;
+                        core.Observe(window.RoleId, window.RoleName, observation.Triggered);
+                        core.SyncTabOrder(window.WindowHandle, window.Tab, window.TabCount, window.RoleId,
+                            window.TabLabels == null ? null : window.TabLabels.ToArray());
+                        Rebuild();
+                    });
+                }));
+            } catch (InvalidOperationException) { }
+        }
         void Rebuild(){
             if(cards.Count==core.State.Roles.Count&&core.State.Roles.All(r=>cards.ContainsKey(r))){SyncCardOrder();return;}
             foreach(var old in cards.Values)old.Panel.Dispose();cards.Clear();list.Controls.Clear();
@@ -265,6 +373,7 @@ namespace MhxyTools.Timer {
         internal string VerifySettingsCollapse(){
             int expandedHeight=Height;
             ToggleSettings();PerformLayout();Application.DoEvents();
+            if (!monitoringToggle.Visible) throw new InvalidOperationException("Collapsed settings hid the monitoring toggle");
             if(settingsPanel.Visible||controlsPanel.Visible||Height>=expandedHeight)throw new InvalidOperationException("Settings did not collapse");
             string result=VerifyFiveCardLayout();
             ToggleSettings();PerformLayout();Application.DoEvents();
@@ -287,19 +396,54 @@ namespace MhxyTools.Timer {
             VerifyFiveCardLayout();
             return "Narrow, shortened collapse: "+result;
         }
-        internal string VerifyDirectActions(){
-            var roles=core.State.Roles.ToArray();var r=roles[0];
-            HandleRoleClick(r,MouseButtons.Left,Keys.None);
-            if(!r.ReadyAt.HasValue)throw new InvalidOperationException("Left-click did not start");
-            core.Start(roles[1]);
-            HandleRoleClick(r,MouseButtons.Right,Keys.None);
-            if(r.ReadyAt.HasValue||!roles[1].ReadyAt.HasValue||!core.State.Roles.Contains(r))throw new InvalidOperationException("Right-click reset isolation");
-            if(cards[r].Panel.ContextMenuStrip!=null)throw new InvalidOperationException("Right-click context menu still attached");
-            settingsPanel.Controls.OfType<Button>().First(b=>b.Text=="全清").PerformClick();
-            if(core.State.Roles.Any(role=>role.ReadyAt.HasValue))throw new InvalidOperationException("Clear-all did not execute immediately");
-            HandleRoleClick(r,MouseButtons.Right,Keys.Shift);
-            if(core.State.Roles.Contains(r))throw new InvalidOperationException("Shift-right did not remove");
-            return "Direct record/reset/reset-all/remove: PASS";
+        internal string VerifyDirectActions(string undoPreviewPath, Action<long> advanceClock) {
+            var roles = core.State.Roles.ToArray();
+            var role = roles[0];
+            var other = roles[1];
+            HandleRoleClick(role, MouseButtons.Left, Keys.None);
+            long? originalStart = role.StartedAt, originalReady = role.ReadyAt;
+            if (!originalReady.HasValue) throw new InvalidOperationException("Left-click did not start");
+            core.Start(other);
+            long? otherReady = other.ReadyAt;
+
+            HandleRoleClick(role, MouseButtons.Right, Keys.None);
+            HandleRoleClick(role, MouseButtons.Right, Keys.None);
+            if (role.ReadyAt.HasValue || other.ReadyAt != otherReady || !core.State.Roles.Contains(role) || !undoClear.Visible)
+                throw new InvalidOperationException("Right-click did not clear only the selected timer and offer undo");
+            if (cards[role].Panel.ContextMenuStrip != null) throw new InvalidOperationException("Right-click context menu still attached");
+
+            Size = new Size(MinimumSize.Width, S(274));
+            ToggleSettings();
+            VerifyFiveCardLayout();
+            if (!undoClear.Visible || clearAll.Visible) throw new InvalidOperationException("Undo disappeared with the settings");
+            using (var preview = new Bitmap(Width, Height)) {
+                DrawToBitmap(preview, new Rectangle(Point.Empty, preview.Size));
+                preview.Save(undoPreviewPath, System.Drawing.Imaging.ImageFormat.Png);
+            }
+            undoClear.PerformClick();
+            if (role.StartedAt != originalStart || role.ReadyAt != originalReady || undoClear.Visible)
+                throw new InvalidOperationException("Undo did not restore the original timer");
+            ToggleSettings();
+            if (settingsPanel.Contains(clearAll)) throw new InvalidOperationException("Clear-all belongs in the footer");
+
+            clearAll.PerformClick();
+            if (core.State.Roles.Any(item => item.ReadyAt.HasValue) || !undoClear.Visible)
+                throw new InvalidOperationException("Clear-all did not execute immediately and offer undo");
+            advanceClock(1000);
+            core.Observe(role.Id, role.Name, true);
+            long? newReady = role.ReadyAt;
+            undoClear.PerformClick();
+            if (newReady == originalReady || role.ReadyAt != newReady || other.ReadyAt != otherReady)
+                throw new InvalidOperationException("Undo all overwrote a newer timer or missed a cleared timer");
+
+            HandleRoleClick(other, MouseButtons.Right, Keys.None);
+            advanceClock(10000);
+            Render();
+            core.UndoClear();
+            if (undoClear.Visible || other.ReadyAt.HasValue) throw new InvalidOperationException("Undo did not expire");
+            HandleRoleClick(role, MouseButtons.Right, Keys.Shift);
+            if (core.State.Roles.Contains(role)) throw new InvalidOperationException("Shift-right did not remove");
+            return "Direct record/reset/reset-all/remove and timed undo: PASS";
         }
         void ToggleSettings(){
             if(settingsPanel==null||controlsPanel==null)return;
@@ -307,7 +451,7 @@ namespace MhxyTools.Timer {
             // from an earlier DPI/window size or persisted collapsed state.
             int target=Math.Max(listHost.ClientSize.Height,MinimumListHeight());
             int before=Height;
-            settingsExpanded=!settingsExpanded;settingsPanel.Visible=controlsPanel.Visible=settingsExpanded;
+            settingsExpanded=!settingsExpanded;settingsPanel.Visible=controlsPanel.Visible=clearAll.Visible=settingsExpanded;
             settingsToggle.Text=settingsExpanded?"收起":"设置";
             PerformLayout();foreach(Control child in Controls)child.PerformLayout();
             if(WindowState==FormWindowState.Normal){
@@ -319,6 +463,8 @@ namespace MhxyTools.Timer {
             EnsureFiveRolesFit();SizeCards();PositionPassSwitch();
         }
         void Render(){
+            undoClear.Visible = core.CanUndoClear;
+            clearAll.Enabled = core.State.Roles.Any(role => role.StartedAt.HasValue || role.ReadyAt.HasValue);
             int running=0,ready=0;bool beep=false;
             foreach(var role in core.State.Roles){
                 Card c;if(!cards.TryGetValue(role,out c))continue;
@@ -333,8 +479,9 @@ namespace MhxyTools.Timer {
             summary.Text=String.Format("宝匣计时 · {0}分",core.State.Duration/60);diagnosticTip.SetToolTip(summary,String.Format("角色 {0} · 冷却 {1} · 就绪 {2} · 拖动标题移动窗口",core.State.Roles.Count,running,ready));
             if(beep&&sound.Checked)SystemSounds.Asterisk.Play();
         }
-                void ShowDiagnostics(){
-            var answer=MessageBox.Show(DiagnosticText(latest)+"\n粗匹配："+(latest==null?"—":latest.RoughScore.ToString("P1"))+"\n标签顺序："+(latest!=null&&latest.TabLabels!=null?"完整读取":"逐个确认")+"\n\n是否保存最近一次检测的游戏截图及识别区域（仅保存在本机）？","自动识别诊断",MessageBoxButtons.YesNo,MessageBoxIcon.Information);
+        void ShowDiagnostics(){
+            if (monitor == null) return;
+            var answer=MessageBox.Show(DiagnosticText(latest)+"\n粗匹配："+(latest==null?"—":latest.RoughScore.ToString("P1"))+"\n标签顺序："+(latest!=null&&latest.Window.TabLabels!=null?"完整读取":"逐个确认")+"\n\n是否保存最近一次检测的游戏截图及识别区域（仅保存在本机）？","自动识别诊断",MessageBoxButtons.YesNo,MessageBoxIcon.Information);
             if(answer==DialogResult.Yes&&monitor!=null)Safe(()=>MessageBox.Show("已保存到：\n"+monitor.SaveDiagnostic(),"诊断截图"));
         }
         sealed class EscapeSwitch:Form{
@@ -359,7 +506,7 @@ namespace MhxyTools.Timer {
             }
             PositionPassSwitch();
         }
-        void SetPass(bool enabled){if(!hotkey&&enabled){pass.Checked=false;return;}if(passing==enabled)return;passing=enabled;int s=GetWindowLong(Handle,GWL_EXSTYLE);SetWindowLong(Handle,GWL_EXSTYLE,enabled?s|WS_EX_TRANSPARENT:s&~WS_EX_TRANSPARENT);if(enabled)ShowPassSwitch();else if(passSwitch!=null)passSwitch.Hide();if(enabled)status.Text="穿透已开启 · Ctrl+Shift+F10 恢复";else status.Text="穿透已关闭";}
+        void SetPass(bool enabled){if(!hotkey&&enabled){pass.Checked=false;return;}if(passing==enabled)return;passing=enabled;int s=GetWindowLong(Handle,GWL_EXSTYLE);SetWindowLong(Handle,GWL_EXSTYLE,enabled?s|WS_EX_TRANSPARENT:s&~WS_EX_TRANSPARENT);if(enabled)ShowPassSwitch();else if(passSwitch!=null)passSwitch.Hide();if(core.State.MonitoringEnabled)status.Text=enabled?"穿透已开启 · Ctrl+Shift+F10 恢复":"穿透已关闭";}
         void DragCaption(object sender,MouseEventArgs e){
             if(e.Button!=MouseButtons.Left||passing)return;
             ReleaseCapture();SendMessage(Handle,0x00A1,(IntPtr)2,IntPtr.Zero);

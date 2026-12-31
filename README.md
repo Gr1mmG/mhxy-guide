@@ -19,10 +19,11 @@ node server.mjs
 ## 独立工具
 
 - [灵光宝匣计时](tools/timer/README.md)：独立 Windows V7：运行 `tools\timer\desktop\build.cmd MhxyTimer-v7.exe` 构建，直接启动 `.local\timer\bin\MhxyTimer-v7.exe`。
+- [科举查题](tools/quiz/README.md)是独立的 Windows 离线查题小窗，内置[科举题库](question-bank/README.md)。
 - 新增独立工具统一放在 `tools/<工具名>/`，本地构建产物放在 `.local/`，个人运行状态单独保存在本机应用数据目录，不混入攻略 `data/`，也不提交个人状态和原始程序。
 
-## 后续架构规划
+## 共享监听与架构规划
 
-- [共享游戏监控引擎与统一 EXE 初版规划](docs/architecture/shared-monitoring-engine.md)（设计已记录，暂未实施）。
+- 游戏窗口、角色和截图监听已提取为共享模块，V7 计时器继续独立运行。[共享监听接入](tools/shared-monitoring/README.md) · [统一 EXE 规划](docs/architecture/shared-monitoring-engine.md)
 
 - [灵光宝匣计时 V7 代码位置与功能目录](tools/timer/docs/module-map.md)。

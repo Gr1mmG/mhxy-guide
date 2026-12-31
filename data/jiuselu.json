@@ -1,0 +1,824 @@
+{
+  "schema_version": 1,
+  "collection": "九色鹿",
+  "index_url": "https://ds.163.com/article/61ad6095849ee200016d0c1e/",
+  "guides": [
+    {
+      "id": "jiuselu-shang",
+      "chapter": "九色鹿",
+      "number": "01",
+      "title": "九色鹿上",
+      "original_title": "奇遇任务之【九色鹿上】",
+      "source_url": "https://ds.163.com/article/64c844794649d80001f09874/",
+      "published_date": "2023-07-31",
+      "preparation": [
+        "等级至少 50 级，五人组队，全员已学会奇遇技能。队内有人当天已做本任务或达到本周次数上限时无法领取。",
+        "任务开放时间为每日 08:00–24:00，限时 60 分钟，每日最多 1 次、每周最多 2 次，周一 00:00 重置。组队后可用 Alt+K 在任务页查看队伍能否开启。",
+        "从丝绸之路（160，9）的佛窟传送人进入无名佛窟，在（14，25）找涅槃圣莲开启九色鹿·上。开局对话会提示本次指定的抽奖结局。"
+      ],
+      "notes": [
+        "常用路线编号按各次对话的选项位置记录。原攻略推荐 2112（魔源现身，8 场战斗），指定结局是斩妖除魔时，可用 21212（7 场）。",
+        "六个结局及示例路线：人心不古 2111（5 场）、魔源现身 2112（8 场）、妖女？佳人？21211（5 场）、斩妖除魔 21212（7 场）、怒发冲冠 221（4 场）、神鹿有难 222（3 场）。完整的片段和探险值见分支图。",
+        "任务时间内可找涅槃圣莲重新进入。战斗死亡按正常规则扣除损失。基础奖励为经验和金钱，战斗有概率掉落物品。"
+      ],
+      "source_author": "叫我小金金吧",
+      "steps": [
+        {
+          "number": 1,
+          "stage": "佛窟与森林",
+          "instruction": "确认队伍可以开启任务后，在无名佛窟找涅槃圣莲领取，记下对话提示的抽奖结局。",
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 2,
+          "stage": "佛窟与森林",
+          "instruction": "右键使用布帛，点击九色鹿壁画（14，33）开战。胜利后再次点击壁画进入森林。",
+          "notes": [
+            "可先封大唐或狮驼怪。"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 3,
+          "stage": "佛窟与森林",
+          "instruction": "找森林（91，12）的九色鹿，2112 路线选第二项，让它离开河边。再找九色鹿打完一场，把布帛交给它并传送。",
+          "notes": [
+            "若首选告知危险，按路线图在河边选择救人或阻止救人，对应后续路线会少一场战斗。"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 4,
+          "stage": "河边与重返森林",
+          "instruction": "和河边（26，47）的九色鹿对话，2112 路线选第一项一起救人。再次点击开战，取胜后返回森林。",
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 5,
+          "stage": "河边与重返森林",
+          "instruction": "先找调达（87，15），再找九色鹿（91，12）。2112 路线选第一项，继续劝说九色鹿。",
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 6,
+          "stage": "河边与重返森林",
+          "instruction": "击败灵芝娃娃（128，70），把灵芝叶交给九色鹿，再从路牌（4，66）去皇宫外。",
+          "notes": [
+            "战斗中可先封法系怪。"
+          ],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 7,
+          "stage": "皇宫外与后花园",
+          "instruction": "在皇宫外（90，81）点皇榜，2112 路线选第二项，判断调达不会揭榜。找调达（95，77）开战。",
+          "notes": [
+            "选择调达会揭榜则打另一场战斗并走向人心不古，战斗见后面的分支。"
+          ],
+          "image_ids": [
+            "image-07"
+          ]
+        },
+        {
+          "number": 8,
+          "stage": "皇宫外与后花园",
+          "instruction": "找皇宫卫兵（138，98）对话，经神秘洞口（104，117）进入后花园。",
+          "image_ids": [
+            "image-07"
+          ]
+        },
+        {
+          "number": 9,
+          "stage": "皇宫外与后花园",
+          "instruction": "击败魔气源头，再找齐三株魔草。位置随机，魔气源头可按追踪寻路，魔草中有一株会开战。",
+          "notes": [
+            "找魔草时取得封印魔草和护身符，收齐并取胜后传送进皇宫。"
+          ],
+          "image_ids": [
+            "image-08"
+          ]
+        },
+        {
+          "number": 10,
+          "stage": "皇宫终战",
+          "instruction": "找调达（47，23），把封印魔草和护身符交给国王（64，33）。和国王对话摧毁魔草，动画后再点国王开战。",
+          "notes": [
+            "主怪残血会吞小怪回血。可先封主并清小怪，物理输出留意反震。"
+          ],
+          "image_ids": [
+            "image-09"
+          ]
+        },
+        {
+          "number": 11,
+          "stage": "皇宫终战",
+          "instruction": "战胜后找国王选择前往森林，完成九色鹿·上的收尾。",
+          "notes": [
+            "要完成百晓任务或领取抽奖，记得和国王完成最后一次对话。"
+          ],
+          "image_ids": [
+            "image-09"
+          ]
+        },
+        {
+          "number": 12,
+          "stage": "皇宫终战",
+          "instruction": "若完成开局指定的结局，按任务提示掷骰抽奖。",
+          "image_ids": [
+            "image-10"
+          ]
+        },
+        {
+          "number": 13,
+          "stage": "其他结局与片段",
+          "instruction": "第二次选择阻止九色鹿救人时，取胜后在皇宫选择反抗禁卫军或和平说明来意，分别走怒发冲冠或神鹿有难。",
+          "notes": [
+            "若在河边直接击杀调达，胜利后揭皇榜，再用是否立刻擒住女子来决定妖女？佳人？或斩妖除魔。"
+          ],
+          "image_ids": [
+            "image-11"
+          ]
+        },
+        {
+          "number": 14,
+          "stage": "其他结局与片段",
+          "instruction": "救人回森林后，第三次也可选先离开森林寻找妖魔。跟踪调达时，用追踪蝶跟随蓝色指引，指引消失就再次使用；随后判断调达是否会揭榜。",
+          "notes": [
+            "要走 21211 或 21212，在遇见调达时选击杀。取胜后右键打开密信，逐个框选成语并确认，再去揭皇榜。"
+          ],
+          "image_ids": [
+            "image-11",
+            "image-12"
+          ]
+        },
+        {
+          "number": 15,
+          "stage": "其他结局与片段",
+          "instruction": "调达会揭榜时先击倒伤害较高的左右侍卫。揭榜后的路线若立刻擒住女子，打完该场即可走妖女？佳人？；选暗中调查则进入后续魔草与皇宫战斗，走斩妖除魔。",
+          "image_ids": [
+            "image-13"
+          ]
+        },
+        {
+          "number": 16,
+          "stage": "其他结局与片段",
+          "instruction": "走怒发冲冠时，选择反抗禁卫军后可优先封住或击杀伤害较高的禁卫军。",
+          "image_ids": [
+            "image-14"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": "image-01",
+          "url": "https://img.166.net/reunionpub/1_kol_20250116_6059c34abc60055acf91c499da75dee4.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "参与条件与玩法"
+        },
+        {
+          "id": "image-02",
+          "url": "https://img.166.net/reunionpub/ds/kol/20230730/235318-0kdsmv6ljg.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "选项、片段与六个结局"
+        },
+        {
+          "id": "image-03",
+          "url": "https://img.166.net/reunionpub/ds/kol/20230731/191249-isd8tzvqfh.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "确认资格与领取任务"
+        },
+        {
+          "id": "image-04",
+          "url": "https://img.166.net/reunionpub/ds/kol/20230731/191326-ue6mnt45d0.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "佛窟壁画和第一次选择"
+        },
+        {
+          "id": "image-05",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210105/005801-bco0s9qj1u.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "河边的救人选择与战斗"
+        },
+        {
+          "id": "image-06",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210105/005830-rvng4bwsy3.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "调达、灵芝娃娃与森林出口"
+        },
+        {
+          "id": "image-07",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210105/005909-iv6rd41bec.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "皇榜、调达与通往后花园的洞口"
+        },
+        {
+          "id": "image-08",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210105/005930-7tpzme0sy4.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "魔气源头与魔草"
+        },
+        {
+          "id": "image-09",
+          "url": "https://img.166.net/reunionpub/ds/kol/20230729/181206-he90b3wprv.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "皇宫终战及任务收尾"
+        },
+        {
+          "id": "image-10",
+          "url": "https://img.166.net/reunionpub/ds/kol/20230729/181226-o2bsgm47hz.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "指定结局抽奖"
+        },
+        {
+          "id": "image-11",
+          "url": "https://img.166.net/reunionpub/ds/kol/20230729/181312-pr8ow0syad.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "阻止救人、击杀调达与追踪蝶"
+        },
+        {
+          "id": "image-12",
+          "url": "https://img.166.net/reunionpub/ds/kol/20230729/181333-m62pjedztn.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "击杀调达与密信小游戏"
+        },
+        {
+          "id": "image-13",
+          "url": "https://img.166.net/reunionpub/ds/kol/20230729/181354-fwugqad3t9.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "调达揭榜与擒住女子"
+        },
+        {
+          "id": "image-14",
+          "url": "https://img.166.net/reunionpub/ds/kol/20230729/181417-rubckt0v57.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "反抗禁卫军"
+        }
+      ]
+    },
+    {
+      "id": "jiuselu-xia",
+      "chapter": "九色鹿",
+      "number": "02",
+      "title": "九色鹿下",
+      "original_title": "奇遇任务之【九色鹿·下】",
+      "source_url": "https://ds.163.com/article/5fe0495912b80d649b5346b4/",
+      "published_date": "2020-12-21",
+      "preparation": [
+        "等级至少 50 级，五人组队，全员已学会奇遇技能。队内有人当天完成过奇遇或已达周次数上限，会影响领取。",
+        "先解锁九色鹿·上对应的结局。经丝绸之路（160，9）的佛窟传送人进无名佛窟，在（14，25）找涅槃圣莲开启下篇。",
+        "带 4 个三级药，金创药和佛光舍利子不算。任务每日 08:00–24:00 开放，限时 120 分钟，每周最多 1 次，周一 00:00 重置。"
+      ],
+      "notes": [
+        "地图布局和 NPC 坐标会变化，按主室和门口的标志物找路。原攻略流程图用蓝底标主线，黄底标支线。",
+        "主线顺序为森林入口 A、林间岔路 B、森林深处 C、森林尽头 D。四张画卷残卷、樵夫斧子、发钗与露水、五行封魔阵均有对应支线或成就。",
+        "任务时间内可经涅槃圣莲返回。组队状态下触发的单人任务由队长获得奖励，战斗死亡有正常损失。"
+      ],
+      "source_author": "叫我小金金吧",
+      "steps": [
+        {
+          "number": 1,
+          "stage": "森林入口（主室 A）",
+          "instruction": "进场在起点附近逐棵查看树，找到鼠标指向时冒泡的一棵，点击击败拦路妖魔。",
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 2,
+          "stage": "森林入口（主室 A）",
+          "instruction": "上篇是神鹿有难或怒发冲冠时，找附近的死去的士兵选择救不救调达，两条路线都要战斗。",
+          "notes": [
+            "救调达记录迷途归路，终点可走花好月圆；不救则点调达开战，记录同类相残，终点走灵鹿献身。"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 3,
+          "stage": "森林入口（主室 A）",
+          "instruction": "在主室 A 拾取画卷残卷①，墙脚也要找。进入西北或东北一侧的门，击败阎罗妖取得符印图语。",
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 4,
+          "stage": "森林入口（主室 A）",
+          "instruction": "击败门口的藤蔓，沿门进入荷池副室。荷池战后可再点池子补血补魔或领随机奖励，副室里还有画卷残卷②。",
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 5,
+          "stage": "森林入口（主室 A）",
+          "instruction": "回主室 A 往东南找巨石，用符印图语触发临摹。按左边图形描出相近的笔画，完成后沿巨石旁的门进主室 B。",
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 6,
+          "stage": "林间岔路（主室 B）",
+          "instruction": "若上篇是人心不古，先和国王对话。可帮调达解释并战斗，也可不解释，再点击调达阻止他刺杀国王。",
+          "notes": [
+            "选择不解释可收录执迷不返；两种选择最后都走灵鹿献身。"
+          ],
+          "image_ids": [
+            "image-07"
+          ]
+        },
+        {
+          "number": 7,
+          "stage": "林间岔路（主室 B）",
+          "instruction": "在 B 室拾取画卷残卷③和装有王妃发钗的袋子。往东南击败巡逻妖兵，然后进门救昏迷的士兵。",
+          "notes": [
+            "按随机提示从小水池打水交给士兵、打败敌人或给三级药。救完后找将士首领取照妖镜。"
+          ],
+          "image_ids": [
+            "image-07"
+          ]
+        },
+        {
+          "number": 8,
+          "stage": "林间岔路（主室 B）",
+          "instruction": "回 B 室往东北打露珠儿，取得乾坤玉露。先前捡到发钗的队伍可再点露珠儿接采露支线，采五次后回去再打一场。",
+          "notes": [
+            "按诗句选花：玉骨冰肌对应茉莉花，不摇香已乱对应蔷薇，娇羞默默对应海棠，碧海青天对应满天星，国色天香对应牡丹。"
+          ],
+          "image_ids": [
+            "image-08"
+          ]
+        },
+        {
+          "number": 9,
+          "stage": "林间岔路（主室 B）",
+          "instruction": "可到露珠儿附近的副室打奇怪的石头，拿画卷残卷④。收齐残卷后右键触发临摹，取得山水画卷后再右键进入支线战斗。",
+          "notes": [
+            "打石头可先清主。山水画卷战可分别控杀两个狮驼怪与两个龙宫怪。"
+          ],
+          "image_ids": [
+            "image-08"
+          ]
+        },
+        {
+          "number": 10,
+          "stage": "林间岔路（主室 B）",
+          "instruction": "可在露珠儿副室找骸骨，按界面下方给出的顺序拖动符咒。沿门去樵夫处，点击水草开战取得随机斧子。",
+          "notes": [
+            "拿到金斧或银斧时，直接送还可得樵夫的护身符。铁斧可直接归还。"
+          ],
+          "image_ids": [
+            "image-09"
+          ]
+        },
+        {
+          "number": 11,
+          "stage": "林间岔路（主室 B）",
+          "instruction": "回 B 室往西南，消耗乾坤玉露挑战炼神火。打完沿炼神火旁的门去主室 C。",
+          "image_ids": [
+            "image-09"
+          ]
+        },
+        {
+          "number": 12,
+          "stage": "森林深处（主室 C）",
+          "instruction": "在 C 室中间找九色鹿。若上篇是妖女？佳人？或斩妖除魔，可选择收角或不收；上篇为魔源现身时点九色鹿两次。",
+          "notes": [
+            "收角可记录神鹿之托，结局南柯一梦；不收角记录孤军深入，结局灵鹿献身。"
+          ],
+          "image_ids": [
+            "image-10"
+          ]
+        },
+        {
+          "number": 13,
+          "stage": "森林深处（主室 C）",
+          "instruction": "可在西南副室先捡与机关人五行对应的水晶石，再击败机关人。和变出来的古藤精对话后，按道具提示到生机泉打五桶水。",
+          "image_ids": [
+            "image-10"
+          ]
+        },
+        {
+          "number": 14,
+          "stage": "森林深处（主室 C）",
+          "instruction": "可在东南副室找花灵，转动五盏莲灯，让五盏灯各是不同的颜色，完成五行封魔阵。",
+          "notes": [
+            "成阵后若花灵提示有妖魔，去 A、B、C 及其副室找五个妖魔残党。成就严阵以待要求在 15 秒内完成布阵。"
+          ],
+          "image_ids": [
+            "image-10"
+          ]
+        },
+        {
+          "number": 15,
+          "stage": "森林深处（主室 C）",
+          "instruction": "可找受伤的将军。持照妖镜可以直接识破并触发战斗，没有镜子则要交一个三级药。",
+          "image_ids": [
+            "image-10"
+          ]
+        },
+        {
+          "number": 16,
+          "stage": "森林深处（主室 C）",
+          "instruction": "回 C 室走西北方向找迷雾。持樵夫护身符会触发迷雾战，没带护身符会损失一半气血和魔法。沿迷雾旁的门进入 D 室。",
+          "image_ids": [
+            "image-10"
+          ]
+        },
+        {
+          "number": 17,
+          "stage": "森林尽头（主室 D）",
+          "instruction": "点击神志不清的王妃。此前收下鹿角或救了调达只打一场；不收角、不救调达及人心不古分支要打两场。",
+          "notes": [
+            "两场路线可先击倒爪牙，再清主怪；第二场先封一个狮驼、杀另一个，再处理怨毒。"
+          ],
+          "image_ids": [
+            "image-11"
+          ]
+        },
+        {
+          "number": 18,
+          "stage": "森林尽头（主室 D）",
+          "instruction": "上篇是魔源现身时，王妃有两个选项，两条都需打两场。阻止王妃获得红颜薄命片段与花落人亡结局；唤醒王妃获得义胆红唇片段与爱别离结局。",
+          "notes": [
+            "阻止路线先处理前排和魔化王妃，后续注意狮驼输出；唤醒路线可分别控杀狮驼和法系。"
+          ],
+          "image_ids": [
+            "image-12"
+          ]
+        },
+        {
+          "number": 19,
+          "stage": "森林尽头（主室 D）",
+          "instruction": "打完王妃对应的战斗即完成结局。经验和金钱随主线及所做支线结算，原图提供示例奖励。",
+          "image_ids": [
+            "image-13"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": "image-01",
+          "url": "https://img.166.net/reunionpub/1_kol_20250116_8f04c33e821bed883b5b38fb7452f3c6.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "参与条件与领任务时间"
+        },
+        {
+          "id": "image-02",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201221/144722-iknec3bpmq.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "上篇结局、下篇分支与成就对照"
+        },
+        {
+          "id": "image-03",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201221/144811-vhz04bwe3s.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "四个主室与副室简图"
+        },
+        {
+          "id": "image-04",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201221/144956-6k28qen0my.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "NPC 和道具外观"
+        },
+        {
+          "id": "image-05",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201221/145137-uias61w9e2.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "起点拦路妖魔与调达分支"
+        },
+        {
+          "id": "image-06",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201221/145332-rbvljw3as4.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "阎罗妖、藤蔓、荷池和临摹"
+        },
+        {
+          "id": "image-07",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201221/145408-md8fprs3oh.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "国王分支、巡逻妖兵与伤兵"
+        },
+        {
+          "id": "image-08",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201221/145527-m9a1oqhsz8.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "露水诗句、石头和山水画卷"
+        },
+        {
+          "id": "image-09",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201221/145716-it2q7chkdv.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "符咒之书、樵夫斧子和炼神火"
+        },
+        {
+          "id": "image-10",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201221/145833-mr7k1sajh6.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "九色鹿、五行封魔阵和迷雾"
+        },
+        {
+          "id": "image-11",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201221/145926-cs8oqzsnvr.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "王妃与常见结局战斗"
+        },
+        {
+          "id": "image-12",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210108/153742-5fgpwknhbu.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "魔源现身的两条王妃路线"
+        },
+        {
+          "id": "image-13",
+          "url": "https://img.166.net/reunionpub/ds/kol/20201221/150253-w62m0y7319.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "主支线基础奖励参考"
+        }
+      ]
+    },
+    {
+      "id": "weimojie-jingbian",
+      "chapter": "九色鹿",
+      "number": "03",
+      "title": "维摩诘经变",
+      "original_title": "奇遇任务之【维摩诘经变】",
+      "source_url": "https://ds.163.com/article/6004dd9666636f49e6efedbc/",
+      "published_date": "2021-01-17",
+      "preparation": [
+        "等级至少 50 级，五人组队，全员已学会奇遇技能。队内有人当天完成过奇遇或已达周次数上限，会影响领取。",
+        "经丝绸之路（160，9）的佛窟传送人进入无名佛窟，在（14，25）找涅槃圣莲选维摩诘经变。每日 08:00–24:00 可开启，限时 120 分钟，每周最多 1 次。",
+        "推荐带封系、1–2 个回复门派和输出。建议提前确定要刷的结局、片段或助战成员。"
+      ],
+      "notes": [
+        "原攻略标注两个结局：无口之女处选呵斥可走勇闯魔窟；依次选再问问、请菩萨帮忙、疏散百姓可走智者成谜。选再问问后找老者，可继续真伪智者支线。",
+        "队长负责配置佛缘盘，可花探险值强化出战者，最多增加 25 级修炼。队长逃跑或死亡按战斗失败处理。",
+        "中途离开后可在限时内找涅槃圣莲回场。毗耶离城（118，40）的调皮魔怪可传送至其他场景。"
+      ],
+      "source_author": "叫我小金金吧",
+      "steps": [
+        {
+          "number": 1,
+          "stage": "调查怪人怪事",
+          "instruction": "在毗耶离城找医生（80，54）、壮汉（69，35）或女子（45，30）打听消息。",
+          "notes": [
+            "要收录童子善思，第一步必须先找壮汉，再找小女孩（83，21），再回找壮汉。"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 2,
+          "stage": "调查怪人怪事",
+          "instruction": "找无口之女（123，42）选路线。呵斥会立刻进战，取胜后去（109，69）、（46，101）、（26，15）各打一只黄金虫，可用 Alt+A 开战。",
+          "notes": [
+            "选择呵斥会收录无口之女，三只全打完可收录黄金之虫。"
+          ],
+          "image_ids": [
+            "image-03"
+          ]
+        },
+        {
+          "number": 3,
+          "stage": "调查怪人怪事",
+          "instruction": "呵斥路线找维摩诘管家（151，91）进宅，把装满黄金虫的笼子交给维摩诘（24，10），再点他回城。之后找管家和医生，再找引路力士（130，112）去庵罗树园。",
+          "notes": [
+            "做童子善思时，回城后先找小女孩，按提示走到指定地点并用 Alt+6 做惊吓动作，再找她交任务。"
+          ],
+          "image_ids": [
+            "image-04"
+          ]
+        },
+        {
+          "number": 4,
+          "stage": "调查怪人怪事",
+          "instruction": "若开局选再问问，先找神秘人（112，17），再回去击败无口之女拿半部佛经。再次找神秘人后，到管家（151，91）选请菩萨帮忙或先问老者。",
+          "notes": [
+            "请菩萨路线直接找引路力士（130，112）；问老者路线多找一次神秘人，再经引路力士去庵罗树园。"
+          ],
+          "image_ids": [
+            "image-03",
+            "image-04"
+          ]
+        },
+        {
+          "number": 5,
+          "stage": "庵罗树园与佛缘盘",
+          "instruction": "找文殊菩萨（129，67）领取佛缘盘。右键设置一位出战者和四位助战者。",
+          "notes": [
+            "原攻略推荐迦叶力士出战，弥勒力士和持世力士助战，剩余两个位置自选。弥勒可提供复活，持世可提供罗汉或晶清。"
+          ],
+          "image_ids": [
+            "image-05"
+          ]
+        },
+        {
+          "number": 6,
+          "stage": "庵罗树园与佛缘盘",
+          "instruction": "打开小地图的任务筛选寻找十方力士。弥勒菩萨（128，60）、须菩提（122，33）及优波离（93，78）需要战斗。收完所需人选后找文殊菩萨对话两次进入森林。",
+          "notes": [
+            "弥勒和优波离可优先控封系或高输出单位；须菩提战可先封两个物理怪。"
+          ],
+          "image_ids": [
+            "image-06"
+          ]
+        },
+        {
+          "number": 7,
+          "stage": "森林协助文殊菩萨",
+          "instruction": "若已完成小女孩的前置支线，找森林（15，59）的善思童子并赢下战斗，获得其助战。",
+          "notes": [
+            "可先封物理怪容辩，击杀法系怪知书。"
+          ],
+          "image_ids": [
+            "image-07"
+          ]
+        },
+        {
+          "number": 8,
+          "stage": "森林协助文殊菩萨",
+          "instruction": "找文殊菩萨（26，97），再击败青狮（46，98）。可先封物理输出、集火主怪。",
+          "image_ids": [
+            "image-07"
+          ]
+        },
+        {
+          "number": 9,
+          "stage": "森林协助文殊菩萨",
+          "instruction": "找魔君部将（100，68）开战，可站在（94，82）按 Alt+A。取胜后回找青狮。",
+          "notes": [
+            "可控两个魔王寨怪，再清物理和法系输出。"
+          ],
+          "image_ids": [
+            "image-08"
+          ]
+        },
+        {
+          "number": 10,
+          "stage": "森林协助文殊菩萨",
+          "instruction": "可找灵芝童子（128，70），在（133，79）也能点到他。击败逞凶妖精（58，94）后，回找童子收录仙草仙缘并解锁助战。",
+          "image_ids": [
+            "image-08"
+          ]
+        },
+        {
+          "number": 11,
+          "stage": "森林协助文殊菩萨",
+          "instruction": "从森林路牌（7，3）回毗耶离城。走呵斥或请菩萨路线的队伍去管家处；问老者路线继续找神秘人。",
+          "image_ids": [
+            "image-08"
+          ]
+        },
+        {
+          "number": 12,
+          "stage": "入魔窟前的三条路线",
+          "instruction": "呵斥或请菩萨路线：由管家（151，91）进宅，找维摩诘（18，9），选择迎战魔将或疏散百姓。",
+          "image_ids": [
+            "image-09"
+          ]
+        },
+        {
+          "number": 13,
+          "stage": "入魔窟前的三条路线",
+          "instruction": "选择迎战后，在城内（24，11）击败波旬部将。15 回合内获胜触发邪魔遁逃，16 回合起获胜触发天将魔火。",
+          "notes": [
+            "刻意打 16 回合以上时可取消佛缘盘出战者，防止助战提前击杀敌人。"
+          ],
+          "image_ids": [
+            "image-09"
+          ]
+        },
+        {
+          "number": 14,
+          "stage": "入魔窟前的三条路线",
+          "instruction": "邪魔遁逃路线找文殊菩萨（132，90）拿半部佛经，使用后入魔窟。天将魔火路线先分别找女子、壮汉、医生打三场魔火，再找文殊菩萨传送。",
+          "image_ids": [
+            "image-10"
+          ]
+        },
+        {
+          "number": 15,
+          "stage": "入魔窟前的三条路线",
+          "instruction": "选择疏散百姓后，分别找女子、壮汉、医生打三场。再找文殊菩萨（132，90）迎战恶魔，之后依次找管家、文殊菩萨和波旬部将（24，11），入魔窟。",
+          "notes": [
+            "三场护民战可先清主，恶魔战可集火主并封两个魔王寨怪。"
+          ],
+          "image_ids": [
+            "image-10",
+            "image-11"
+          ]
+        },
+        {
+          "number": 16,
+          "stage": "入魔窟前的三条路线",
+          "instruction": "问老者路线：找神秘人（112，17），经管家进宅，击败维摩诘之影。再和宅内（29，15）的神秘人对话，使用维摩诘的血进魔窟。",
+          "notes": [
+            "这场可控一物理、一法系，削减敌方物理输出后再杀主。"
+          ],
+          "image_ids": [
+            "image-12"
+          ]
+        },
+        {
+          "number": 17,
+          "stage": "魔窟与终战",
+          "instruction": "在魔窟找到情丝、巫毒、武勇、烛灵、赤炎五位魔将，任选三位击败。可以用小地图的任务标记找人。",
+          "notes": [
+            "打巫毒可优先封狮驼，打武勇可先集火主；打赤炎可先控一杀一处理物理单位，再压制法系并清主。"
+          ],
+          "image_ids": [
+            "image-13",
+            "image-14"
+          ]
+        },
+        {
+          "number": 18,
+          "stage": "魔窟与终战",
+          "instruction": "在魔窟（103，107）挑战拦路守将，胜利后进入魔窟深处。",
+          "notes": [
+            "这场敌人血量和伤害较高。原攻略建议封狮驼、集火龙宫，再控制凌波并根据主怪输出决定击杀顺序。"
+          ],
+          "image_ids": [
+            "image-14"
+          ]
+        },
+        {
+          "number": 19,
+          "stage": "魔窟与终战",
+          "instruction": "找魔窟深处（41，31）的维摩诘挑战虚幻魔影，取胜结束任务。",
+          "notes": [
+            "先控制一个大唐，集火主怪；随后控杀两个龙宫和其余大唐怪。迦叶出战、持世和弥勒助战可作参考。"
+          ],
+          "image_ids": [
+            "image-15"
+          ]
+        }
+      ],
+      "images": [
+        {
+          "id": "image-01",
+          "url": "https://img.166.net/reunionpub/1_kol_20250116_a08a245980f20f13d4a6951250490ce4.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "参与条件与玩法"
+        },
+        {
+          "id": "image-02",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210117/000236-2cy3fvbwp0.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "片段、结局与成就对照"
+        },
+        {
+          "id": "image-03",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210117/000553-dj6ltpurzi.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "无口之女与初始分支"
+        },
+        {
+          "id": "image-04",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210117/000624-9ucyfmtsrq.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "维摩诘宅和引路力士"
+        },
+        {
+          "id": "image-05",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210117/000838-svkace164f.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "佛缘盘与助战能力表"
+        },
+        {
+          "id": "image-06",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210117/001156-2gs43s1bto.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "三名需要战斗的十方力士"
+        },
+        {
+          "id": "image-07",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210117/001435-zknr3f8sel.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "善思童子与青狮"
+        },
+        {
+          "id": "image-08",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210117/001606-grfqs7jalk.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "森林魔将、灵芝童子和出口"
+        },
+        {
+          "id": "image-09",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210117/001659-ahe2pv8g9z.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "魔将或疏散百姓的选择"
+        },
+        {
+          "id": "image-10",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210117/001829-fym5noezg8.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "天将魔火与疏散百姓战斗"
+        },
+        {
+          "id": "image-11",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210117/001903-cgmlhvz7jk.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "疏散路线后续与魔窟入口"
+        },
+        {
+          "id": "image-12",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210117/001950-ynzhgsfo6i.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "真伪智者分支"
+        },
+        {
+          "id": "image-13",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210117/002010-aqycgz3d6r.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "可选魔将的战斗阵容"
+        },
+        {
+          "id": "image-14",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210117/002042-9ytpjksl5s.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "赤炎魔将与拦路守将"
+        },
+        {
+          "id": "image-15",
+          "url": "https://img.166.net/reunionpub/ds/kol/20210117/002101-wefjk4spni.png?imageView&tostatic=0&thumbnail=1500x0",
+          "caption": "魔窟深处的终战"
+        }
+      ]
+    }
+  ]
+}

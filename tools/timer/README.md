@@ -13,7 +13,8 @@ tools\timer\desktop\build.cmd MhxyTimer-v7.exe
 直接运行 `.local\timer\bin\MhxyTimer-v7.exe`，无需 Node.js、攻略网页服务或额外识别助手。启动前关闭旧计时实例。需要 Windows 自带 .NET Framework；识别模板已内嵌。工具包含计时、自动游戏窗口识别、角色 ID 和标签排序、后台捕捉、暗色浮窗、置顶、透明度、鼠标穿透及提醒。
 
 - 左键角色记录计时，右键直接清除，Shift+右键移除角色。
-- 全清不二次确认，穿透可用 Ctrl+Shift+F10 恢复交互。
+- 右键清除和底部「全清」直接执行，10 秒内可撤销最近一次清除。穿透可用 Ctrl+Shift+F10 恢复交互。
+- 底部状态旁可开启或关闭自动监听。首次默认开启，之后记住选择。重新开启后用两帧确认宝匣提示，关闭计时窗口时自动退订。暂停监听期间，已有倒计时、提醒和手动操作照常使用。
 - 点击底部状态查看诊断；截图仅在主动保存时写入本机。
 
 个人状态保存于 `%LOCALAPPDATA%\MhxyTools\Timer\state.json`，构建产物在 `.local/`，不提交个人状态或二进制文件。
@@ -21,11 +22,11 @@ tools\timer\desktop\build.cmd MhxyTimer-v7.exe
 ## 目录
 
 - `desktop/`：独立 Windows EXE 源码与构建脚本。
-- `vision/`：窗口截图、区域映射及图像匹配。
 - `templates/`：内嵌识别模板。
 - `docs/`：功能分析、模块位置与后续架构记录。
+- [`../shared-monitoring/`](../shared-monitoring/README.md) 提供窗口定位、角色确认、截图及订阅调度。
 
-`desktop/TimerCore.cs`、`desktop/VisionMonitor.cs`、`vision/WindowVision.cs`、`desktop/TimerForm.cs` 分别承担业务、识别调度、底层捕捉匹配和界面，以便后续接入公共监控引擎。
+`desktop/TreasureBoxMonitor.cs` 订阅共享监听，执行宝匣识别确认并向浮窗发布结果。`desktop/TreasureBoxMatcher.cs` 负责宝匣模板匹配。
 
 运行 `MhxyTimer-v7.exe --self-test`（或通过 Start-Process -Wait -PassThru 检查退出码）可离线检查稳定身份、角色排序、识别、持久化、界面缩放/收起及直接操作。退出码 0 表示通过，日志保存在 EXE 目录。离线匹配使用合成窗口，不等于真实游戏的全部行为已验收。
 
@@ -65,6 +66,6 @@ tools\timer\desktop\build.cmd MhxyTimer-v7.exe
 - 收起/展开按实际视口高度重新计算；窗口缩小后收起仍确保五个角色可见（屏幕高度允许时）。
 - 左键记录、右键直接清除、Shift+右键移除角色；全清直接执行，无计时操作确认弹窗。
 - 离线测试覆盖窄窗口收起、列表完整显示、直接操作与角色隔离。实机交互等待用户验收。
-## 共享引擎后续规划
+## 共享引擎
 
-- [共享监控引擎架构](../../docs/architecture/shared-monitoring-engine.md)：当前仅记录设计，V7 仍保持独立运行。
+- V7 已接入共享监听，构建时将共享源码编进单个 EXE。[共享监控引擎架构](../../docs/architecture/shared-monitoring-engine.md)

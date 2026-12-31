@@ -18,7 +18,17 @@ let collections = [];
 let active = null;
 let statusTimer;
 let directoryOpen = false;
-const collapsedCollections = new Set();
+const expandedCollections = new Set();
+const collectionOrderKey = 'mhxy-guide.collection-order';
+let collectionOrder = [];
+let collectionDrag = null;
+
+try {
+  const savedOrder = JSON.parse(localStorage.getItem(collectionOrderKey));
+  if (Array.isArray(savedOrder)) collectionOrder = savedOrder.filter(name => typeof name === 'string');
+} catch {
+  // The directory still works when browser storage is unavailable.
+}
 
 function element(tag, className, ...children) {
   const result = document.createElement(tag);
@@ -118,15 +128,132 @@ function setActive(collection, guide) {
 function setDirectory(open) {
   directoryOpen = open;
   directory.hidden = compactLayout.matches && !open;
+  if (directory.hidden) clearCollectionDrag();
   directoryToggle.hidden = !compactLayout.matches;
   directoryToggle.setAttribute('aria-expanded', String(!directory.hidden));
 }
 
+function moveCollection(section, before) {
+  if (before === section || section.nextElementSibling === before) return false;
+  const handle = section.querySelector('.collection-handle');
+  const hadFocus = document.activeElement === handle;
+  catalog.insertBefore(section, before);
+  if (hadFocus) handle.focus({ preventScroll: true });
+  collectionOrder = Array.from(catalog.children, item => item.dataset.collection);
+  try {
+    localStorage.setItem(collectionOrderKey, JSON.stringify(collectionOrder));
+  } catch {
+    // Keep the new order for the current page even without browser storage.
+  }
+  return true;
+}
+
+function markCollectionDrop(drag, target, side) {
+  if (target === drag.target && side === drag.side) return;
+  drag.target?.classList.remove('collection-drop-before', 'collection-drop-after');
+  drag.target = target;
+  drag.side = side;
+  if (target) target.classList.add(`collection-drop-${side}`);
+}
+
+function updateCollectionDrop(drag, x, y) {
+  const bounds = catalog.getBoundingClientRect();
+  const inside = x >= bounds.left && x <= bounds.right && y >= bounds.top && y <= bounds.bottom;
+  if (!inside) {
+    markCollectionDrop(drag, null);
+    return;
+  }
+
+  const sections = Array.from(catalog.children).filter(section => section !== drag.section);
+  const next = sections.find(section => {
+    const bounds = section.getBoundingClientRect();
+    return y < bounds.top + bounds.height / 2;
+  });
+  const before = next ?? null;
+  if (drag.section.nextElementSibling === before) markCollectionDrop(drag, null);
+  else if (next) markCollectionDrop(drag, next, 'before');
+  else markCollectionDrop(drag, sections.at(-1), 'after');
+
+  const edge = Math.min(34, bounds.height / 4);
+  const distance = Math.max(0, bounds.top + edge - y) - Math.max(0, y - bounds.bottom + edge);
+  const scrollTop = catalog.scrollTop;
+  catalog.scrollTop -= distance / 3;
+  if (catalog.scrollTop !== scrollTop) {
+    drag.frame = requestAnimationFrame(() => updateCollectionDrop(drag, x, y));
+  }
+}
+
+function clearCollectionDrag() {
+  const drag = collectionDrag;
+  if (!drag) return;
+  collectionDrag = null;
+  cancelAnimationFrame(drag.frame);
+  drag.section.classList.remove('collection-dragging');
+  markCollectionDrop(drag, null);
+  if (drag.handle.hasPointerCapture(drag.pointerId)) drag.handle.releasePointerCapture(drag.pointerId);
+}
+
+function addCollectionHandle(section, header) {
+  const name = section.dataset.collection;
+  const dots = element('span', 'collection-handle-dots', ...Array.from({ length: 6 }, () => element('span')));
+  dots.setAttribute('aria-hidden', 'true');
+  const handle = button('collection-handle', dots);
+  handle.title = '上下拖拽排序，也可用方向键';
+  handle.setAttribute('aria-label', `移动「${name}」`);
+  handle.setAttribute('aria-keyshortcuts', 'ArrowUp ArrowDown');
+  header.prepend(handle);
+
+  handle.addEventListener('pointerdown', event => {
+    if (!event.isPrimary || event.button !== 0 || collectionDrag) return;
+    handle.setPointerCapture(event.pointerId);
+    collectionDrag = { section, handle, pointerId: event.pointerId, startY: event.clientY };
+  });
+  handle.addEventListener('pointermove', event => {
+    const drag = collectionDrag;
+    if (drag?.pointerId !== event.pointerId) return;
+    if (!drag.started && Math.abs(event.clientY - drag.startY) < 5) return;
+    drag.started = true;
+    section.classList.add('collection-dragging');
+    cancelAnimationFrame(drag.frame);
+    updateCollectionDrop(drag, event.clientX, event.clientY);
+  });
+  handle.addEventListener('pointerup', event => {
+    const drag = collectionDrag;
+    if (drag?.pointerId !== event.pointerId) return;
+    const { target, side } = drag;
+    clearCollectionDrag();
+    if (target) moveCollection(section, side === 'before' ? target : target.nextElementSibling);
+  });
+  handle.addEventListener('lostpointercapture', event => {
+    if (collectionDrag?.pointerId === event.pointerId) clearCollectionDrag();
+  });
+  handle.addEventListener('keydown', event => {
+    if (event.key === 'Escape') clearCollectionDrag();
+    if (!['ArrowUp', 'ArrowDown'].includes(event.key) || collectionDrag) return;
+    event.preventDefault();
+    const previous = section.previousElementSibling;
+    const next = section.nextElementSibling;
+    const before = event.key === 'ArrowUp' ? previous : next?.nextElementSibling;
+    if (event.key === 'ArrowUp' ? !previous : !next) return;
+    if (moveCollection(section, before)) {
+      handle.scrollIntoView({ block: 'nearest' });
+      const position = Array.from(catalog.children).indexOf(section) + 1;
+      showStatus(`已将「${name}」移至第 ${position} 位。`);
+    }
+  });
+}
+
 function renderCatalog() {
+  clearCollectionDrag();
   const query = search.value.trim().toLocaleLowerCase();
   count.textContent = `${collections.length} 个大项`;
+  const positions = new Map(collectionOrder.map((name, index) => [name, index]));
+  const ordered = collections.toSorted((left, right) =>
+    (positions.get(left.collection) ?? collectionOrder.length) -
+    (positions.get(right.collection) ?? collectionOrder.length),
+  );
   const sections = [];
-  for (const collection of collections) {
+  for (const collection of ordered) {
     const matches = collection.guides.filter(guide => guide.title.toLocaleLowerCase().includes(query));
     if (!matches.length) continue;
 
@@ -143,16 +270,22 @@ function renderCatalog() {
       return element('li', '', item);
     }));
     list.id = `collection-${sections.length + 1}`;
-    list.hidden = !query && collapsedCollections.has(collection.collection);
+    list.hidden = !query && !expandedCollections.has(collection.collection);
     toggle.setAttribute('aria-controls', list.id);
     toggle.setAttribute('aria-expanded', String(!list.hidden));
     toggle.addEventListener('click', () => {
       list.hidden = !list.hidden;
       toggle.setAttribute('aria-expanded', String(!list.hidden));
-      if (list.hidden) collapsedCollections.add(collection.collection);
-      else collapsedCollections.delete(collection.collection);
+      if (!query) {
+        if (list.hidden) expandedCollections.delete(collection.collection);
+        else expandedCollections.add(collection.collection);
+      }
     });
-    sections.push(element('section', 'collection', toggle, list));
+    const header = element('div', 'collection-header', toggle);
+    const section = element('section', 'collection', header, list);
+    section.dataset.collection = collection.collection;
+    if (!query && collections.length > 1) addCollectionHandle(section, header);
+    sections.push(section);
   }
   catalog.replaceChildren(...(sections.length ? sections : [
     element('p', 'directory-message', query ? '没有找到匹配的攻略。' : '暂无攻略'),

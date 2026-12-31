@@ -10,6 +10,7 @@ using System.Runtime.InteropServices;
 using System.Security.Principal;
 using System.Threading;
 using System.Windows.Forms;
+using MhxyTools.Monitoring;
 
 namespace MhxyTools.Timer {
     static class Program {
@@ -24,12 +25,18 @@ namespace MhxyTools.Timer {
             string user=WindowsIdentity.GetCurrent().User.Value;
             bool fresh;using(var mutex=new Mutex(true,"Local\\MhxyTools.Timer.Desktop."+user,out fresh)){
                 if(!fresh){var hwnd=FindWindow(null,"灵光宝匣计时 · 梦幻工具");if(hwnd!=IntPtr.Zero){ShowWindowAsync(hwnd,9);SetForegroundWindow(hwnd);}else MessageBox.Show("计时工具正在启动，稍等后再试。","梦幻工具");return 0;}
-                MhxyTimerVision.Init();Application.EnableVisualStyles();Application.SetCompatibleTextRenderingDefault(false);
+                MonitoringEngine.InitializeDpiAwareness();Application.EnableVisualStyles();Application.SetCompatibleTextRenderingDefault(false);
                 string state=Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),"MhxyTools","Timer","state.json");
-                Application.Run(new TimerForm(new TimerCore(state),Templates()));return 0;
+                var templates = Templates();
+                try {
+                    using (var engine = new MonitoringEngine())
+                    using (var form = new TimerForm(new TimerCore(state), engine, templates))
+                        Application.Run(form);
+                } finally { foreach (var template in templates.Values) template.Dispose(); }
+                return 0;
             }
         }
-        static int SelfTest(){MhxyTimerVision.Init();Application.EnableVisualStyles();Application.SetCompatibleTextRenderingDefault(false);string dir=Path.Combine(Path.GetTempPath(),"mhxy-timer-"+Guid.NewGuid().ToString("N"));Directory.CreateDirectory(dir);string log=Path.Combine(AppDomain.CurrentDomain.BaseDirectory,"self-test.log");var lines=new List<string>();try{
+        static int SelfTest(){MonitoringEngine.InitializeDpiAwareness();Application.EnableVisualStyles();Application.SetCompatibleTextRenderingDefault(false);string dir=Path.Combine(Path.GetTempPath(),"mhxy-timer-"+Guid.NewGuid().ToString("N"));Directory.CreateDirectory(dir);string log=Path.Combine(AppDomain.CurrentDomain.BaseDirectory,"self-test.log");var lines=new List<string>();try{
             long now=100000;var c=new TimerCore(Path.Combine(dir,"state.json"),()=>now);var a=c.Observe("game:realm:101","A",true);now+=9000;var b=c.Observe("game:realm:202","B",true);long ar=a.ReadyAt.Value,br=b.ReadyAt.Value;now+=12000;c.Observe(b.Id,"B",true);c.Observe(a.Id,"A",true);if(a.ReadyAt.Value!=ar||b.ReadyAt.Value!=br)throw new Exception("Identity regression");
             var copy=new TimerCore(Path.Combine(dir,"state.json"),()=>now);if(copy.State.Roles.Count!=2||copy.State.Roles[0].ReadyAt!=ar)throw new Exception("Persistence regression");
             lines.Add("Stable identity and state persistence: PASS");
@@ -48,17 +55,24 @@ namespace MhxyTools.Timer {
             ordered.SyncTabOrder((IntPtr)11,4,5,restored.Id,null);
             if(!ordered.State.Roles.Select(r=>r.Name).SequenceEqual(new[]{"Role 3","Role 5","Role 2","Role 4","Role 1"}))throw new Exception("Active tab drag fallback");
             lines.Add("Tab reorder, ID isolation, deletion/reidentification, fallback: PASS");
-            string id,name;if(!VisionMonitor.TryIdentity("梦幻西游 ONLINE - (追忆[测试区] - 测试角色[123456])",out id,out name)||id!="game:追忆[测试区]:123456"||name!="测试角色")throw new Exception("Title parsing");
-            if(!VisionMonitor.TryIdentity("梦幻西游 ONLINE - （某区 - 角色乙［987］）",out id,out name)||id!="game:某区:987")throw new Exception("Full-width title parsing");
-            if(VisionMonitor.TryIdentity("梦幻西游 登录中",out id,out name))throw new Exception("Unknown identity must be rejected");
-            var one=new MhxyTimerVision.GameWindow{Handle=(IntPtr)1,Title="梦幻西游单开",TabCount=1,Area=900000};var five=new MhxyTimerVision.GameWindow{Handle=(IntPtr)2,Title="梦幻西游五开",TabCount=5,Area=400000};
-            if(VisionMonitor.ChooseWindow(new[]{one,five},one.Handle).Handle!=five.Handle)throw new Exception("Multibox prioritization");
-            if(MhxyTimerVision.SameSnapshot(one,five))throw new Exception("Window snapshot isolation");
+            string id,name;if(!WindowTracker.TryIdentity("梦幻西游 ONLINE - (追忆[测试区] - 测试角色[123456])",out id,out name)||id!="game:追忆[测试区]:123456"||name!="测试角色")throw new Exception("Title parsing");
+            if(!WindowTracker.TryIdentity("梦幻西游 ONLINE - （某区 - 角色乙［987］）",out id,out name)||id!="game:某区:987")throw new Exception("Full-width title parsing");
+            if(WindowTracker.TryIdentity("梦幻西游 登录中",out id,out name))throw new Exception("Unknown identity must be rejected");
+            var one=new WindowCapture.GameWindow{Handle=(IntPtr)1,Title="梦幻西游单开",TabCount=1,Area=900000};var five=new WindowCapture.GameWindow{Handle=(IntPtr)2,Title="梦幻西游五开",TabCount=5,Area=400000};
+            if(WindowTracker.ChooseWindow(new[]{one,five},one.Handle).Handle!=five.Handle)throw new Exception("Multibox prioritization");
+            if(WindowCapture.SameSnapshot(one,five))throw new Exception("Window snapshot isolation");
             var gate=new DetectionGate();if(gate.Sample(true)||!gate.Sample(true)||gate.Sample(true))throw new Exception("Two frame confirmation");gate.ResetConfirmation();if(gate.Sample(true)||gate.Sample(true))throw new Exception("Tab switch must not re-trigger visible dialog");gate.Sample(false);gate.Sample(false);if(gate.Sample(true)||!gate.Sample(true))throw new Exception("New dialog edge");
             lines.Add("Title parsing, multi-window selection, snapshot isolation, confirmation/latch: PASS");
-            var templates=Templates();try{var matcher=new MhxyTimerVision.Matcher(templates);
+            MonitoringTests.VerifySharedSampling();
+            lines.Add("Shared capture, independent sampling rates, idle and restart: PASS");
+            MonitoringTests.VerifyRoleChangeAndUnsubscribe();
+            lines.Add("Role change discards results and unsubscribing leaves other tasks running: PASS");
+            var templates=Templates();try{
+                MonitoringTests.VerifyMonitoringToggle(templates, dir);
+                lines.Add("Monitoring defaults, persisted toggle, fresh two-frame confirmation and window close: PASS");
+                var matcher=new TreasureBoxMatcher.Matcher(templates);
                 foreach(string size in new[]{"652x543","812x663","1036x831","972x783","556x470"}){
-                    string[] dims=size.Split('x');int width=Int32.Parse(dims[0]),height=Int32.Parse(dims[1]);var region=MhxyTimerVision.MapRegion(width,height);Bitmap template;bool exact=templates.TryGetValue(size,out template);if(!exact)template=templates["652x543"];
+                    string[] dims=size.Split('x');int width=Int32.Parse(dims[0]),height=Int32.Parse(dims[1]);var region=TreasureBoxMatcher.MapRegion(width,height);Bitmap template;bool exact=templates.TryGetValue(size,out template);if(!exact)template=templates["652x543"];
                     int tw=exact?template.Width:(int)Math.Round(template.Width*region.Width/440.0),th=exact?template.Height:(int)Math.Round(template.Height*region.Height/95.0);int x=region.X+region.Width/20,y=region.Y+region.Height/5;
                     using(var frame=new Bitmap(width,height,PixelFormat.Format24bppRgb)){
                         using(var g=Graphics.FromImage(frame)){g.Clear(Color.FromArgb(38,51,42));g.DrawImage(template,new Rectangle(x,y,tw,th));}
@@ -91,7 +105,7 @@ namespace MhxyTools.Timer {
             if(TimerForm.FrameHit(new Point(0,0),new Size(300,270),4)!=13||TimerForm.FrameHit(new Point(299,269),new Size(300,270),4)!=17||TimerForm.FrameHit(new Point(150,100),new Size(300,270),4)!=1)throw new Exception("Floating panel resize zones");
             lines.Add("Borderless panel resize hit zones: PASS");
             var layoutCore=ordered;
-            using(var form=new TimerForm(layoutCore,new Dictionary<string,Bitmap>(),true)){
+            using(var form=new TimerForm(layoutCore,null,new Dictionary<string,Bitmap>(),true)){
                 form.ShowInTaskbar=false;form.Opacity=0;form.Location=new Point(Screen.PrimaryScreen.Bounds.Right+5000,Screen.PrimaryScreen.Bounds.Bottom+5000);form.Show();Application.DoEvents();
                 lines.Add(form.VerifyFiveCardLayout());
                 layoutCore.SyncTabOrder(hwnd,1,5,restored.Id,moved);
@@ -112,7 +126,9 @@ namespace MhxyTools.Timer {
                     form.DrawToBitmap(preview,new Rectangle(Point.Empty,preview.Size));
                     preview.Save(Path.Combine(AppDomain.CurrentDomain.BaseDirectory,"layout-preview-expanded.png"),ImageFormat.Png);
                 }
-                lines.Add("Card display reordered: PASS");lines.Add(form.VerifyDirectActions());form.Close();
+                lines.Add("Card display reordered: PASS");
+                lines.Add(form.VerifyDirectActions(Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "layout-preview-undo.png"), elapsed => now += elapsed));
+                form.Close();
             }
             lines.Add("All offline tests: PASS");File.WriteAllLines(log,lines);return 0;
         } catch(Exception e){lines.Add("FAIL: "+e.ToString());File.WriteAllLines(log,lines);return 1;}finally{Directory.Delete(dir,true);}}
