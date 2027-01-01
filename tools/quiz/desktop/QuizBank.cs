@@ -83,6 +83,42 @@ namespace MhxyTools.Quiz {
                 .ToList();
         }
 
+        internal List<Question> MatchRecognizedPrompt(string input) {
+            var term = Normalize(input);
+            if (term.Length < 5 || term.Length > 128) return new List<Question>();
+            var exact = questions.Where(item => item.SearchPrompt == term).ToList();
+            if (exact.Count > 0 || term.Length < 8) return exact;
+
+            int budget = Math.Max(1, term.Length / 6);
+            var candidates = questions
+                .Where(item => Math.Abs(item.SearchPrompt.Length - term.Length) <= budget)
+                .Select(item => new { Item = item, Distance = EditDistance(term, item.SearchPrompt) })
+                .Where(match => match.Distance <= budget)
+                .OrderBy(match => match.Distance)
+                .ToList();
+            if (candidates.Count == 0) return exact;
+            int nearest = candidates[0].Distance;
+            return candidates.Where(match => match.Distance == nearest)
+                .Take(12).Select(match => match.Item).ToList();
+        }
+
+        static int EditDistance(string left, string right) {
+            var previous = new int[right.Length + 1];
+            var current = new int[right.Length + 1];
+            for (int j = 0; j < previous.Length; j++) previous[j] = j;
+            for (int i = 1; i <= left.Length; i++) {
+                current[0] = i;
+                for (int j = 1; j <= right.Length; j++) {
+                    int substitution = previous[j - 1] + (left[i - 1] == right[j - 1] ? 0 : 1);
+                    current[j] = Math.Min(substitution, 1 + Math.Min(previous[j], current[j - 1]));
+                }
+                var swap = previous;
+                previous = current;
+                current = swap;
+            }
+            return previous[right.Length];
+        }
+
         static int SearchOrder(Question item, string term) {
             if (item.SearchPrompt == term) return 0;
             if (item.SearchPrompt.StartsWith(term, StringComparison.Ordinal)) return 1;

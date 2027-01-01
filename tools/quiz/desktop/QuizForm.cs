@@ -1,8 +1,11 @@
 using System;
+using System.Diagnostics;
 using System.Drawing;
 using System.Linq;
 using System.Runtime.InteropServices;
 using System.Windows.Forms;
+using MhxyTools.Monitoring;
+using MhxyTools.Overlay;
 
 namespace MhxyTools.Quiz {
     sealed class QuizForm : Form {
@@ -21,19 +24,26 @@ namespace MhxyTools.Quiz {
         static readonly Color Edge = Color.FromArgb(72, 89, 105);
 
         readonly QuizBank bank;
+        readonly MonitoringEngine engine;
         readonly TableLayoutPanel layout;
         readonly TextBox search;
         readonly ListBox results;
         readonly Panel detail;
         readonly FlowLayoutPanel detailFlow;
-        readonly Label status, answer, prompt;
+        readonly Label status, answer, prompt, hint;
         readonly Button copy, clear;
+        readonly CheckBox listen;
+        readonly ToolTip monitorTip = new ToolTip();
         readonly Timer debounce;
         readonly Font titleFont, answerFont;
         readonly float scale;
+        QuizMonitor monitor;
+        QuizRecognition recognized;
+        int monitorGeneration;
 
-        public QuizForm(QuizBank bank) {
+        public QuizForm(QuizBank bank, MonitoringEngine engine) {
             this.bank = bank;
+            this.engine = engine;
             Text = Caption;
             BackColor = Background;
             ForeColor = Ink;
@@ -64,9 +74,10 @@ namespace MhxyTools.Quiz {
             layout.RowStyles.Add(new RowStyle(SizeType.Absolute, S(36)));
             Controls.Add(layout);
 
-            var header = Horizontal(4);
+            var header = Horizontal(5);
             header.BackColor = Header;
             header.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100));
+            header.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, S(92)));
             header.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, S(53)));
             header.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, S(33)));
             header.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, S(31)));
@@ -89,9 +100,19 @@ namespace MhxyTools.Quiz {
                 pin.ForeColor = pin.Checked ? Accent : Ink;
                 pin.BackColor = pin.Checked ? RowSelected : ButtonBackground;
             };
-            header.Controls.Add(pin, 1, 0);
-            header.Controls.Add(ActionButton("—", "最小化", () => WindowState = FormWindowState.Minimized), 2, 0);
-            header.Controls.Add(ActionButton("×", "关闭查题", Close), 3, 0);
+            listen = new CheckBox {
+                Text = "开启监听", AccessibleName = "开启科举监听", Appearance = Appearance.Button,
+                AutoSize = false, FlatStyle = FlatStyle.Flat, Dock = DockStyle.Fill, TextAlign = ContentAlignment.MiddleCenter,
+                ForeColor = Ink, BackColor = ButtonBackground, Margin = new Padding(0, S(2), S(4), S(2)), Cursor = Cursors.Hand
+            };
+            listen.FlatAppearance.BorderColor = Edge;
+            listen.FlatAppearance.CheckedBackColor = RowSelected;
+            listen.CheckedChanged += (sender, args) => SetListening();
+            MonitorPresentation.SetToggle(listen, false, monitorTip);
+            header.Controls.Add(listen, 1, 0);
+            header.Controls.Add(pin, 2, 0);
+            header.Controls.Add(ActionButton("—", "最小化", () => WindowState = FormWindowState.Minimized), 3, 0);
+            header.Controls.Add(ActionButton("×", "关闭查题", Close), 4, 0);
             layout.Controls.Add(header, 0, 0);
 
             var searchRow = Horizontal(2);
@@ -150,10 +171,11 @@ namespace MhxyTools.Quiz {
             footer.Margin = new Padding(0, S(5), 0, 0);
             footer.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100));
             footer.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, S(92)));
-            var hint = SmallLabel();
-            hint.Text = "↑↓ 选择 · Enter 复制";
+            hint = SmallLabel();
+            MonitorPresentation.SetStatus(hint, MonitorState.Paused, null, monitorTip);
             footer.Controls.Add(hint, 0, 0);
             copy = ActionButton("复制答案", "复制选中题目的答案", CopyAnswer);
+            monitorTip.SetToolTip(copy, "↑↓ 选择结果，Enter 复制答案");
             footer.Controls.Add(copy, 1, 0);
             layout.Controls.Add(footer, 0, 5);
 
@@ -203,8 +225,43 @@ namespace MhxyTools.Quiz {
             return button;
         }
 
+        void SetListening() {
+            int generation = ++monitorGeneration;
+            var previous = monitor;
+            monitor = null;
+            // A frame can still be inside OCR. Invalidate its UI updates immediately.
+            if (previous != null) System.Threading.ThreadPool.QueueUserWorkItem(_ => previous.Dispose());
+            recognized = null;
+            MonitorPresentation.SetToggle(listen, listen.Checked, monitorTip);
+            MonitorPresentation.SetStatus(hint, listen.Checked ? MonitorState.Waiting : MonitorState.Paused, null, monitorTip);
+            RefreshSearch();
+            if (!listen.Checked) return;
+            try {
+                monitor = new QuizMonitor(engine, bank, (result, state, message) => {
+                    try {
+                        BeginInvoke((MethodInvoker)delegate {
+                            if (generation != monitorGeneration || IsDisposed) return;
+                            string display = result != null && search.TextLength > 0
+                                ? "已识别 · 清空搜索可查看候选" : message;
+                            MonitorPresentation.SetStatus(hint, state, display, monitorTip);
+                            if (Object.ReferenceEquals(recognized, result) ||
+                                (recognized != null && result != null && recognized.Prompt == result.Prompt)) return;
+                            recognized = result;
+                            if (search.TextLength == 0) RefreshSearch();
+                        });
+                    } catch (InvalidOperationException) {
+                        // The window handle may have been destroyed while the frame was in flight.
+                    }
+                });
+            } catch (Exception error) {
+                listen.Checked = false;
+                MonitorPresentation.SetStatus(hint, MonitorState.Error, error.Message, monitorTip);
+            }
+        }
+
         void RefreshSearch() {
-            var found = bank.Search(search.Text);
+            bool automatic = search.TextLength == 0 && recognized != null;
+            var found = automatic ? recognized.Candidates : bank.Search(search.Text);
             results.BeginUpdate();
             try {
                 results.Items.Clear();
@@ -213,7 +270,8 @@ namespace MhxyTools.Quiz {
             } finally {
                 results.EndUpdate();
             }
-            status.Text = QuizBank.Normalize(search.Text).Length == 0
+            status.Text = automatic ? (found.Count == 0 ? "题库无匹配" : "监听候选 · " + found.Count + " 题") + " · " + recognized.Prompt :
+                QuizBank.Normalize(search.Text).Length == 0
                 ? "离线题库 · " + bank.Count.ToString("N0") + " 道题"
                 : "匹配 " + found.Count.ToString("N0") + " 题" + (found.Count > ResultLimit ? " · 显示前 " + ResultLimit + " 题" : "");
             clear.Enabled = search.TextLength > 0;
@@ -227,7 +285,8 @@ namespace MhxyTools.Quiz {
             answer.Visible = item != null;
             if (item == null) {
                 prompt.ForeColor = Muted;
-                prompt.Text = search.TextLength == 0 ? "输入几个字即可查题。" : "没有匹配的题目，试试更短的关键词。";
+                prompt.Text = search.TextLength > 0 ? "没有匹配的题目，试试更短的关键词。" :
+                    recognized != null ? "识别题干：" + recognized.Prompt : "输入几个字即可查题。";
             } else {
                 answer.Text = "答案　" + item.Answer;
                 prompt.ForeColor = Ink;
@@ -379,13 +438,49 @@ namespace MhxyTools.Quiz {
             RefreshSearch();
         }
 
+        internal QuizRecognition VerifyListening() {
+            search.Text = "三星堆";
+            debounce.Stop();
+            RefreshSearch();
+            int manualCount = results.Items.Count;
+            listen.Checked = true;
+            if (monitor == null) throw new InvalidOperationException(hint.Text);
+            var deadline = Stopwatch.StartNew();
+            while (recognized == null && deadline.ElapsedMilliseconds < 8000) {
+                Application.DoEvents();
+                System.Threading.Thread.Sleep(20);
+            }
+            if (recognized == null) throw new InvalidOperationException("未收到已确认的科举题干：" + hint.Text);
+            if (search.Text != "三星堆" || results.Items.Count != manualCount)
+                throw new InvalidOperationException("自动监听覆盖了手动搜索。");
+            var result = recognized;
+            search.Clear();
+            if (results.Items.Count != result.Candidates.Count ||
+                (result.Candidates.Count > 0 && !Object.ReferenceEquals(results.SelectedItem, result.Candidates[0])))
+                throw new InvalidOperationException("监听候选没有显示在查题列表。");
+            listen.Checked = false;
+            if (results.Items.Count != 0) throw new InvalidOperationException("停止监听后残留旧结果。");
+            return result;
+        }
+
         protected override void Dispose(bool disposing) {
             if (disposing) {
+                monitorGeneration++;
+                if (monitor != null) monitor.Dispose();
                 if (debounce != null) debounce.Dispose();
                 if (titleFont != null) titleFont.Dispose();
                 if (answerFont != null) answerFont.Dispose();
+                monitorTip.Dispose();
             }
             base.Dispose(disposing);
+        }
+
+        protected override bool ProcessCmdKey(ref Message msg, Keys keyData) {
+            if (keyData == Keys.F8 && listen != null && listen.Enabled) {
+                if ((msg.LParam.ToInt64() & (1L << 30)) == 0) listen.Checked = !listen.Checked;
+                return true;
+            }
+            return base.ProcessCmdKey(ref msg, keyData);
         }
 
         [DllImport("user32.dll")] static extern bool ReleaseCapture();

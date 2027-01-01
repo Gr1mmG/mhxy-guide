@@ -1,0 +1,72 @@
+{
+  "name": "mhxy-tools",
+  "version": "0.4.3",
+  "private": true,
+  "description": "梦幻西游攻略、灵光宝匣计时与科举查题",
+  "author": "Gr1mmG",
+  "main": "desktop/main.mjs",
+  "scripts": {
+    "build:tools": "tools\\timer\\desktop\\build.cmd MhxyTimer-v7.exe && tools\\quiz\\desktop\\build.cmd && tools\\guide-tracker\\build.cmd",
+    "desktop": "npm run build:tools && electron .",
+    "build:windows": "npm run build:tools && electron-builder --win portable --x64"
+  },
+  "devDependencies": {
+    "electron": "45.8.3",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "io.github.gr1mmg.mhxytools",
+    "productName": "梦幻工具",
+    "directories": {
+      "output": ".local/desktop/dist"
+    },
+    "files": [
+      "desktop/**",
+      "guide-service.mjs",
+      "index.html",
+      "app.js",
+      "styles.css",
+      "data/**",
+      "images/**",
+      "guide-progress.mjs",
+      "appearance.mjs",
+      "window-motion.mjs"
+    ],
+    "extraResources": [
+      {
+        "from": ".local/timer/bin",
+        "to": "tools",
+        "filter": [
+          "MhxyTimer-v7.exe"
+        ]
+      },
+      {
+        "from": ".local/quiz/bin",
+        "to": "tools",
+        "filter": [
+          "MhxyQuiz.exe"
+        ]
+      },
+      {
+        "from": ".local/guide-tracker/bin",
+        "to": "tools",
+        "filter": [
+          "MhxyGuideTracker.exe"
+        ]
+      }
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "portable": {
+      "artifactName": "梦幻工具.exe"
+    }
+  }
+}

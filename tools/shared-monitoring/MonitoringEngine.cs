@@ -80,7 +80,7 @@ namespace MhxyTools.Monitoring {
                     delay = Poll(tracker, current, metrics, clock, start);
                 } catch (Exception error) {
                     tracker.Invalidate();
-                    Report(current, new MonitoringStatus { Message = "监控异常：" + error.Message }, true);
+                    Report(current, new MonitoringStatus { Message = "监控异常：" + error.Message, IsFaulted = true }, true);
                     delay = 1200;
                 }
 
@@ -111,6 +111,7 @@ namespace MhxyTools.Monitoring {
                     var image = screen ?? window;
                     if (image == null) {
                         status.Message = "游戏截图失败：" + status.RoleName;
+                        status.IsFaulted = true;
                         Report(current, status, true);
                         return 500;
                     }
@@ -139,7 +140,7 @@ namespace MhxyTools.Monitoring {
 
         static int Discard(WindowTracker tracker, Subscription[] current, MonitoringStatus status) {
             tracker.Invalidate();
-            var rejected = status.WithError("角色或窗口变化，已忽略本帧");
+            var rejected = status.WithMessage("角色或窗口变化，已忽略本帧", false);
             rejected.RoleId = rejected.RoleName = null;
             rejected.TabLabels = null;
             Report(current, rejected, true);
@@ -217,7 +218,7 @@ namespace MhxyTools.Monitoring {
                 nextSample = now + 1200;
                 TryReset();
                 // No result was accepted for this subscriber in the current cycle.
-                var failure = latest.WithError("识别异常：" + error.Message);
+                var failure = latest.WithMessage("识别异常：" + error.Message, true);
                 failure.RoleId = failure.RoleName = null;
                 Notify(failure);
             }
@@ -227,7 +228,7 @@ namespace MhxyTools.Monitoring {
                     if (removed) return;
                     nextSample = 0;
                     var error = TryReset();
-                    if (error != null) Notify(latest.WithError("识别重置异常：" + error.Message));
+                    if (error != null) Notify(latest.WithMessage("识别重置异常：" + error.Message, true));
                 }
             }
 

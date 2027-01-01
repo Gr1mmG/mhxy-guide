@@ -17,28 +17,66 @@
       <div class="brand-mark" aria-hidden="true">
         <svg viewBox="0 0 28 28"><path d="M14 8.5C11.5 6.5 8.6 6 5 6.6V20c3.5-.6 6.3-.1 9 1.8 2.7-1.9 5.5-2.4 9-1.8V6.6c-3.6-.6-6.5-.1-9 1.9Zm0 0v13.3M8.6 11.2c1 .05 1.8.3 2.6.7m5.6 0c.8-.4 1.6-.65 2.6-.7"/></svg>
       </div>
-      <span>梦幻西游攻略</span>
+      <span class="brand-title"><span class="brand-full">梦幻西游攻略</span><span class="brand-short">梦幻攻略</span></span>
     </div>
     <div class="topbar-actions">
-      <button id="import-button" class="import-button" type="button">
+      <details id="appearance" class="appearance" name="topbar-menu" hidden>
+        <summary class="appearance-toggle">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17Z" fill="currentColor"/></svg>
+          外观
+        </summary>
+        <div class="appearance-panel">
+          <fieldset class="theme-options">
+            <legend>底色</legend>
+            <label class="theme-option"><input name="guide-theme" type="radio" value="light" checked><span class="theme-swatch light-swatch" aria-hidden="true"></span>浅色</label>
+            <label class="theme-option"><input name="guide-theme" type="radio" value="dark"><span class="theme-swatch dark-swatch" aria-hidden="true"></span>深色</label>
+          </fieldset>
+          <div class="skin-options">
+            <p class="appearance-label">图片皮肤</p>
+            <div class="skin-preview" hidden>
+              <img id="skin-preview" alt="">
+              <span id="skin-name"></span>
+            </div>
+            <div class="skin-actions">
+              <button type="button" id="upload-skin" class="skin-button">上传图片</button>
+              <button type="button" id="remove-skin" class="skin-remove" hidden>移除图片</button>
+              <input type="file" id="skin-file" accept="image/png,image/jpeg,image/webp" hidden>
+            </div>
+            <p class="skin-hint">PNG、JPG 或 WebP，最大 12 MB。</p>
+            <p id="appearance-status" class="skin-status" role="status" hidden></p>
+          </div>
+        </div>
+      </details>
+      <details id="desktop-tools" class="desktop-tools" name="topbar-menu" hidden>
+        <summary class="toolbar-button">桌面工具</summary>
+        <div class="desktop-tools-menu">
+          <button type="button" id="open-guide-watch">攻略监听</button>
+          <button type="button" data-desktop-tool="timer">灵光宝匣计时 V7</button>
+          <button type="button" data-desktop-tool="quiz">科举查题</button>
+        </div>
+      </details>
+      <button id="import-button" class="toolbar-button" type="button" aria-label="导入 JSON">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m-4 4 4-4 4 4M5 15v4a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-4"/></svg>
-        导入 JSON
+        <span>导入 JSON</span>
       </button>
       <input type="file" id="import-file" accept=".json,application/json" hidden>
     </div>
   </header>
 
   <div class="workspace">
+    <img id="guide-wallpaper" class="guide-wallpaper" alt="" hidden>
+    <button id="directory-dismiss" class="directory-dismiss" type="button" aria-label="关闭攻略目录" tabindex="-1" hidden></button>
     <aside id="directory" class="directory" aria-labelledby="directory-heading">
       <div class="directory-top">
         <div class="directory-heading">
           <h2 id="directory-heading">攻略目录</h2>
-          <span id="catalog-count"></span>
+          <span id="catalog-count" role="status"></span>
         </div>
-        <label class="search-box">
+        <div class="search-box">
           <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="5.6"/><path d="m15 15 4.8 4.8"/></svg>
-          <input id="search" type="search" aria-label="搜索攻略名" placeholder="搜索攻略名" autocomplete="off">
-        </label>
+          <input id="search" type="search" aria-label="搜索攻略名或分类" placeholder="搜索攻略名或分类" title="Ctrl+K 聚焦搜索" autocomplete="off">
+          <button id="clear-guide-search" type="button" aria-label="清空搜索" hidden>×</button>
+        </div>
       </div>
       <nav id="catalog" aria-label="攻略列表"></nav>
     </aside>
@@ -48,6 +86,18 @@
   </div>
 
   <div id="status" class="status" role="status" hidden></div>
+
+  <div id="window-motion" class="window-motion" hidden>
+    <div class="motion-cover motion-cover-left" aria-hidden="true"></div>
+    <div class="motion-cover motion-cover-right" aria-hidden="true"></div>
+    <div class="motion-brand" aria-hidden="true">
+      <span class="motion-mark">
+        <svg viewBox="0 0 28 28"><path d="M14 8.5C11.5 6.5 8.6 6 5 6.6V20c3.5-.6 6.3-.1 9 1.8 2.7-1.9 5.5-2.4 9-1.8V6.6c-3.6-.6-6.5-.1-9 1.9Zm0 0v13.3M8.6 11.2c1 .05 1.8.3 2.7.7m5.5-.7c-.9.05-1.8.3-2.7.7"/></svg>
+      </span>
+      <span>梦幻工具</span>
+    </div>
+    <button id="skip-window-motion" type="button" class="motion-skip">跳过 <kbd>Esc</kbd></button>
+  </div>
 
   <dialog id="image-dialog" class="image-dialog" aria-labelledby="image-caption">
     <div class="image-dialog-head">

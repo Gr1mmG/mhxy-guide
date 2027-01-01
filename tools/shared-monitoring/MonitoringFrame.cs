@@ -5,6 +5,7 @@ using System.Drawing;
 namespace MhxyTools.Monitoring {
     public sealed class MonitoringStatus {
         public string Message { get; internal set; }
+        public bool IsFaulted { get; internal set; }
         public string RoleId { get; internal set; }
         public string RoleName { get; internal set; }
         public IntPtr WindowHandle { get; internal set; }
@@ -21,9 +22,10 @@ namespace MhxyTools.Monitoring {
 
         internal MonitoringStatus() { Tab = -1; }
 
-        internal MonitoringStatus WithError(string message) {
+        internal MonitoringStatus WithMessage(string message, bool faulted) {
             var status = (MonitoringStatus)MemberwiseClone();
             status.Message = message;
+            status.IsFaulted = faulted;
             return status;
         }
     }

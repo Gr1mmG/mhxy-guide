@@ -1,9 +1,15 @@
+import { createStepMatcher } from './guide-progress.mjs';
+import { bindAppearance } from './appearance.mjs';
+import { bindWindowMotion } from './window-motion.mjs';
+
 const reader = document.querySelector('#reader');
 const catalog = document.querySelector('#catalog');
 const count = document.querySelector('#catalog-count');
 const search = document.querySelector('#search');
+const clearSearch = document.querySelector('#clear-guide-search');
 const directory = document.querySelector('#directory');
 const directoryToggle = document.querySelector('#toggle-directory');
+const directoryDismiss = document.querySelector('#directory-dismiss');
 const compactLayout = matchMedia('(max-width: 760px)');
 const importButton = document.querySelector('#import-button');
 const importFile = document.querySelector('#import-file');
@@ -13,13 +19,70 @@ const fullImage = document.querySelector('#full-image');
 const imageError = document.querySelector('#image-error');
 const imageCaption = document.querySelector('#image-caption');
 const originalImage = document.querySelector('#original-image');
+const watchParams = new URLSearchParams(location.search);
+const watchMode = Boolean(window.mhxyDesktop && watchParams.get('watch') === '1');
+
+if (!watchMode) {
+  bindAppearance();
+  if (window.mhxyDesktop?.motion) bindWindowMotion(window.mhxyDesktop.motion);
+}
 
 let collections = [];
 let active = null;
 let statusTimer;
+
+const desktopTools = document.querySelector('#desktop-tools');
+async function openActiveGuideWatch() {
+  if (!active) return showStatus('请先选择一篇攻略。', true);
+  try {
+    const result = await window.mhxyDesktop.openGuideWatch(active.collection.collection, active.guide.id);
+    if (result.error) showStatus(result.error, true);
+  } catch (error) {
+    showStatus('无法打开攻略监听小窗。', true);
+    console.error(error);
+  }
+}
+
+if (window.mhxyDesktop && !watchMode) {
+  const summary = desktopTools.querySelector('summary');
+  const closeToolsMenu = () => {
+    desktopTools.open = false;
+    summary.focus();
+  };
+  desktopTools.hidden = false;
+  document.querySelector('#open-guide-watch').addEventListener('click', () => {
+    closeToolsMenu();
+    void openActiveGuideWatch();
+  });
+  for (const button of desktopTools.querySelectorAll('[data-desktop-tool]')) {
+    button.addEventListener('click', async () => {
+      closeToolsMenu();
+      try {
+        const result = await window.mhxyDesktop.openTool(button.dataset.desktopTool);
+        if (result.error) {
+          showStatus(`无法打开「${button.textContent}」：${result.error}`, true);
+        } else {
+          showStatus(`已启动「${button.textContent}」。`);
+        }
+      } catch (error) {
+        console.error(error);
+        showStatus(`无法打开「${button.textContent}」：桌面工具服务无响应。`, true);
+      }
+    });
+  }
+  desktopTools.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && desktopTools.open) {
+      closeToolsMenu();
+    }
+  });
+  document.addEventListener('click', event => {
+    if (!desktopTools.contains(event.target)) desktopTools.open = false;
+  });
+}
 let directoryOpen = false;
 const expandedCollections = new Set();
 const collectionOrderKey = 'mhxy-guide.collection-order';
+const lastGuideKey = 'mhxy-guide.last-selection';
 let collectionOrder = [];
 let collectionDrag = null;
 
@@ -109,12 +172,26 @@ function findGuide(collectionName, guideId) {
 
 function activeFromUrl() {
   const params = new URLSearchParams(location.search);
-  return findGuide(params.get('collection'), params.get('guide'))
-    ?? (collections.length ? { collection: collections[0], guide: collections[0].guides[0] } : null);
+  const linked = findGuide(params.get('collection'), params.get('guide'));
+  if (linked) return linked;
+  try {
+    const saved = JSON.parse(localStorage.getItem(lastGuideKey));
+    const recent = saved && findGuide(saved.collection, saved.guide);
+    if (recent) return recent;
+  } catch {
+    // The first guide is available when browser storage is unavailable.
+  }
+  return collections.length ? { collection: collections[0], guide: collections[0].guides[0] } : null;
 }
 
 function setActive(collection, guide) {
   active = { collection, guide };
+  expandedCollections.add(collection.collection);
+  try {
+    localStorage.setItem(lastGuideKey, JSON.stringify({ collection: collection.collection, guide: guide.id }));
+  } catch {
+    // The selected URL continues to work without browser storage.
+  }
   const url = new URL(location.href);
   url.searchParams.set('collection', collection.collection);
   url.searchParams.set('guide', guide.id);
@@ -127,7 +204,10 @@ function setActive(collection, guide) {
 
 function setDirectory(open) {
   directoryOpen = open;
-  directory.hidden = compactLayout.matches && !open;
+  const overlay = compactLayout.matches && open;
+  directory.hidden = compactLayout.matches && !overlay;
+  directoryDismiss.hidden = !overlay;
+  reader.inert = overlay;
   if (directory.hidden) clearCollectionDrag();
   directoryToggle.hidden = !compactLayout.matches;
   directoryToggle.setAttribute('aria-expanded', String(!directory.hidden));
@@ -245,8 +325,11 @@ function addCollectionHandle(section, header) {
 
 function renderCatalog() {
   clearCollectionDrag();
-  const query = search.value.trim().toLocaleLowerCase();
-  count.textContent = `${collections.length} 个大项`;
+  const query = search.value.trim().normalize('NFKC').toLocaleLowerCase();
+  const terms = query.split(/\s+/u).filter(Boolean);
+  const normalized = value => value.normalize('NFKC').toLocaleLowerCase();
+  clearSearch.hidden = search.value.length === 0;
+  let matchCount = 0;
   const positions = new Map(collectionOrder.map((name, index) => [name, index]));
   const ordered = collections.toSorted((left, right) =>
     (positions.get(left.collection) ?? collectionOrder.length) -
@@ -254,8 +337,12 @@ function renderCatalog() {
   );
   const sections = [];
   for (const collection of ordered) {
-    const matches = collection.guides.filter(guide => guide.title.toLocaleLowerCase().includes(query));
+    const matches = collection.guides.filter(guide => {
+      const name = normalized(`${collection.collection} ${guide.title}`);
+      return terms.every(term => name.includes(term));
+    });
     if (!matches.length) continue;
+    matchCount += matches.length;
 
     const toggle = button('collection-toggle',
       element('span', 'collection-title', collection.collection),
@@ -287,9 +374,23 @@ function renderCatalog() {
     if (!query && collections.length > 1) addCollectionHandle(section, header);
     sections.push(section);
   }
-  catalog.replaceChildren(...(sections.length ? sections : [
-    element('p', 'directory-message', query ? '没有找到匹配的攻略。' : '暂无攻略'),
-  ]));
+  count.textContent = query ? `${matchCount} 篇匹配` : `${collections.length} 个大项`;
+  if (sections.length) {
+    catalog.replaceChildren(...sections);
+  } else if (query) {
+    const reset = button('toolbar-button', '清空搜索');
+    reset.addEventListener('click', resetGuideSearch);
+    catalog.replaceChildren(element('div', 'directory-message',
+      element('p', '', `未找到「${search.value.trim()}」`), reset));
+  } else {
+    catalog.replaceChildren(element('p', 'directory-message', '暂无攻略'));
+  }
+}
+
+function resetGuideSearch() {
+  search.value = '';
+  renderCatalog();
+  search.focus();
 }
 
 function openImage(picture) {
@@ -413,7 +514,16 @@ function planPictures(guide) {
   return { groups, before, after };
 }
 
+let updateReadingStage;
+let stageUpdateFrame = 0;
+
+function scrollToHeading(heading) {
+  heading.scrollIntoView({ block: 'start' });
+  heading.focus({ preventScroll: true });
+}
+
 function renderGuide() {
+  updateReadingStage = null;
   reader.setAttribute('aria-busy', 'false');
   if (!active) {
     reader.replaceChildren(element('p', 'reader-message', '暂无攻略。点击右上角导入 JSON。'));
@@ -429,14 +539,10 @@ function renderGuide() {
   if (date) attribution.append(element('span', '', date));
   if (sourceUrl) attribution.append(externalLink('查看原文 ↗', sourceUrl));
   const titleBlock = element('div', 'title-block', element('p', 'breadcrumb', collection.collection), heading, attribution);
-  if (guide.review_status === 'ocr-draft') {
-    titleBlock.append(element('p', 'review-notice', '文字为截图识别整理稿，坐标、数字及专有名词请以配图原文为准。'));
-  }
 
   const picturePlan = planPictures(guide);
-  const stageLinks = element('nav', 'stage-links');
-  stageLinks.setAttribute('aria-label', '阶段跳转');
   const stepGroups = [];
+  const stages = [];
   let currentStage = null;
   for (const group of picturePlan.groups) {
     const text = element('div', 'group-text');
@@ -448,13 +554,7 @@ function renderGuide() {
         currentStage = name;
         const stageHeading = element('h3', 'stage-heading', name);
         stageHeading.tabIndex = -1;
-        stageHeading.id = `stage-${stageLinks.children.length + 1}`;
-        const jump = button('stage-jump', name);
-        jump.addEventListener('click', () => {
-          stageHeading.scrollIntoView({ block: 'start' });
-          stageHeading.focus({ preventScroll: true });
-        });
-        stageLinks.append(jump);
+        stages.push({ name, heading: stageHeading, start: step.number });
         text.append(stageHeading);
         list = null;
       }
@@ -475,9 +575,22 @@ function renderGuide() {
     stepGroups.push(block);
   }
 
-  const article = element('article', 'guide',
-    element('header', 'guide-header', titleBlock),
-  );
+  const stepsHeading = element('h2', 'section-heading', '攻略步骤');
+  stepsHeading.tabIndex = -1;
+  const readSteps = button('toolbar-button', '查看步骤');
+  readSteps.addEventListener('click', () => scrollToHeading(stepsHeading));
+  const actions = element('div', 'guide-actions');
+  if (window.mhxyDesktop) {
+    const follow = button('import-button', '监听本篇');
+    follow.addEventListener('click', () => void openActiveGuideWatch());
+    actions.append(follow);
+  }
+  actions.append(readSteps);
+  const header = element('header', 'guide-header', titleBlock, actions);
+  if (guide.review_status === 'ocr-draft') {
+    header.append(element('p', 'review-notice', '文字为截图识别整理稿，坐标、数字及专有名词请以配图原文为准。'));
+  }
+  const article = element('article', 'guide', header);
   if (guide.preparation?.length || picturePlan.before.length) {
     const prep = element('section', 'preparation', element('h2', 'section-heading', '准备事项'));
     const prepBody = element('div', `preparation-body${guide.preparation?.length && picturePlan.before.length ? ' with-pictures' : ''}`);
@@ -497,9 +610,26 @@ function renderGuide() {
     );
     article.append(details);
   }
-  article.append(
-    element('section', 'guide-steps', element('h2', 'section-heading', '攻略步骤'), stageLinks, ...stepGroups),
-  );
+  const stageSelect = element('select', 'stage-select');
+  stageSelect.setAttribute('aria-label', '跳到攻略阶段');
+  for (const [index, stage] of stages.entries()) {
+    const option = element('option', '', `${stage.name} · 第 ${stage.start} 步`);
+    option.value = String(index);
+    stageSelect.append(option);
+  }
+  stageSelect.addEventListener('change', () => {
+    // Keep focus in the select so keyboard users can continue choosing another stage.
+    stages[stageSelect.selectedIndex].heading.scrollIntoView({ block: 'start' });
+  });
+  const back = button('toolbar-button reader-top', '回顶部');
+  back.addEventListener('click', () => {
+    reader.scrollTop = 0;
+    heading.focus({ preventScroll: true });
+  });
+  heading.tabIndex = -1;
+  const stageBar = element('div', 'stage-bar', element('div', 'stage-picker',
+    element('span', 'stage-picker-label', '阶段'), stageSelect), back);
+  article.append(element('section', 'guide-steps', stepsHeading, stageBar, ...stepGroups));
   if (picturePlan.after.length) {
     article.append(element('section', 'guide-summary',
       element('h2', 'section-heading', '任务小结与奖励'),
@@ -509,14 +639,219 @@ function renderGuide() {
 
   reader.replaceChildren(article);
   reader.scrollTop = 0;
+  updateReadingStage = () => {
+    const boundary = Math.max(reader.getBoundingClientRect().top, stageBar.getBoundingClientRect().bottom) + 16;
+    let current = 0;
+    for (const [index, stage] of stages.entries()) {
+      if (stage.heading.getBoundingClientRect().top > boundary) break;
+      current = index;
+    }
+    if (stageSelect.selectedIndex !== current && document.activeElement !== stageSelect)
+      stageSelect.selectedIndex = current;
+  };
   document.title = `${guide.title} · 梦幻西游攻略`;
 }
 
+function renderGuideWatch({ guide }) {
+  const matchStep = createStepMatcher(guide);
+  const { groups } = planPictures(guide);
+  let selected = guide.steps[0].number;
+  let groupOnScreen = null;
+  let pending = null;
+  let listening = false;
+
+  const range = element('p', 'watch-range');
+  const hint = element('p', 'watch-hint');
+  hint.setAttribute('role', 'status');
+  const listen = button('watch-listen', '开启监听');
+  listen.title = '开启监听（F8）';
+  listen.setAttribute('aria-pressed', 'false');
+  const previous = button('watch-nav', '上一步');
+  const next = button('watch-nav', '下一步');
+  const pin = button('watch-window-control', '置顶');
+  pin.setAttribute('aria-pressed', 'true');
+  pin.addEventListener('click', () => {
+    const pinned = pin.getAttribute('aria-pressed') !== 'true';
+    pin.setAttribute('aria-pressed', String(pinned));
+    window.mhxyDesktop.guideWatchWindow(pinned ? 'pin' : 'unpin');
+  });
+  const minimize = button('watch-window-control', '—');
+  minimize.setAttribute('aria-label', '最小化攻略浮窗');
+  minimize.addEventListener('click', () => window.mhxyDesktop.guideWatchWindow('minimize'));
+  const close = button('watch-window-control', '×');
+  close.setAttribute('aria-label', '关闭攻略浮窗');
+  close.addEventListener('click', () => window.mhxyDesktop.guideWatchWindow('close'));
+  const groupContent = element('div', 'watch-content');
+  const currentStep = element('div', 'watch-current-step');
+  const pictures = element('div', 'group-pictures');
+  groupContent.append(currentStep, pictures);
+  reader.replaceChildren(
+    element('header', 'watch-header',
+      element('div', 'watch-titlebar', element('h1', '', guide.title), listen, pin, minimize, close),
+      element('div', 'watch-toolbar', range, element('div', 'watch-actions', previous, next)),
+    ),
+    groupContent,
+    hint,
+  );
+  reader.setAttribute('aria-busy', 'false');
+  document.title = `${guide.title} · 攻略监听`;
+
+  function showStep(number) {
+    const group = groups.find(candidate => candidate.steps.some(step => step.number === number));
+    if (!group) return;
+    const hasChanged = selected !== number || !currentStep.firstElementChild;
+    selected = number;
+    if (group !== groupOnScreen) {
+      groupOnScreen = group;
+      pictures.replaceChildren(...group.pictures.map(item => inlinePicture(item.picture, item.numbers)));
+      pictures.hidden = group.pictures.length === 0;
+    }
+    if (hasChanged) {
+      const step = group.steps.find(item => item.number === selected);
+      const instruction = element('p', 'watch-instruction', step.instruction);
+      instruction.dataset.watchStep = step.number;
+      instruction.setAttribute('aria-current', 'step');
+      currentStep.replaceChildren(instruction);
+      if (step.notes?.length) currentStep.append(textList(step.notes, 'watch-notes'));
+      currentStep.scrollTop = 0;
+    }
+    const text = `第 ${selected} 步 · 图文 ${stepRange(group.steps.map(step => step.number))}`;
+    if (range.textContent !== text) range.textContent = text;
+    const index = guide.steps.findIndex(step => step.number === selected);
+    previous.disabled = index === 0;
+    next.disabled = index === guide.steps.length - 1;
+  }
+
+  function setListeningState(enabled) {
+    listening = enabled;
+    pending = null;
+    listen.textContent = enabled ? '暂停监听' : '开启监听';
+    listen.title = `${listen.textContent}（F8）`;
+    listen.setAttribute('aria-pressed', String(enabled));
+  }
+
+  function showWatchStatus(state, detail = '') {
+    const label = { paused: '监听已暂停', waiting: '等待游戏窗口', active: '监听中', error: '监听异常' }[state];
+    const message = detail ? `${label} · ${detail}` : label;
+    if (hint.textContent !== message) hint.textContent = message;
+    hint.dataset.monitorState = state;
+    hint.title = message;
+  }
+
+  async function setListening(enabled, manual = false) {
+    setListeningState(enabled);
+    showWatchStatus(enabled ? 'waiting' : 'paused', manual ? '手动切换步骤' : '');
+    listen.disabled = true;
+    previous.disabled = next.disabled = true;
+    try {
+      const result = await window.mhxyDesktop.setGuideWatching(enabled);
+      if (result.error) {
+        setListeningState(false);
+        showWatchStatus('error', result.error);
+      }
+    } catch (error) {
+      setListeningState(false);
+      showWatchStatus('error', '攻略监听服务无响应。');
+      console.error(error);
+    } finally {
+      listen.disabled = false;
+      showStep(selected);
+    }
+  }
+
+  function move(offset) {
+    const index = guide.steps.findIndex(step => step.number === selected);
+    const target = guide.steps[index + offset];
+    if (!target) return;
+    if (listening) void setListening(false, true);
+    else showWatchStatus('paused', '手动切换步骤');
+    showStep(target.number);
+  }
+
+  listen.addEventListener('click', () => void setListening(!listening));
+  previous.addEventListener('click', () => move(-1));
+  next.addEventListener('click', () => move(1));
+  document.addEventListener('keydown', event => {
+    if (event.key !== 'F8' || event.repeat || event.altKey || event.ctrlKey || event.shiftKey ||
+        event.metaKey || dialog.open || listen.disabled) return;
+    event.preventDefault();
+    void setListening(!listening);
+  });
+  window.mhxyDesktop.onGuideTracker(observation => {
+    if (!listening) return;
+    if (observation.kind === 'error') {
+      setListeningState(false);
+      showWatchStatus('error', observation.text);
+    } else if (observation.kind === 'status' || observation.kind === 'issue') {
+      pending = null;
+      showWatchStatus(observation.kind === 'issue' ? 'error' : 'waiting',
+        observation.text === '未找到游戏窗口' ? '' : observation.text);
+    } else {
+      const step = matchStep(observation.text);
+      if (step == null) {
+        pending = null;
+        showWatchStatus('active', '暂未确认步骤，保留当前图文');
+      } else if (pending?.step === step && pending.role === observation.role) {
+        if (step !== selected) showStep(step);
+        showWatchStatus('active', '已确认当前步骤');
+      } else {
+        pending = { step, role: observation.role };
+        showWatchStatus('active', `正在确认第 ${step} 步`);
+      }
+    }
+  });
+  showWatchStatus('paused');
+  showStep(selected);
+}
+
+if (watchMode) document.body.classList.add('guide-watch');
+
 search.addEventListener('input', renderCatalog);
-directoryToggle.addEventListener('click', () => {
-  setDirectory(!directoryOpen);
-  if (directoryOpen) search.focus();
+clearSearch.addEventListener('click', resetGuideSearch);
+search.addEventListener('keydown', event => {
+  if (event.isComposing || event.keyCode === 229) return;
+  if (event.key === 'Enter' && search.value.trim()) {
+    const match = catalog.querySelector('.guide-item');
+    if (match) { event.preventDefault(); match.click(); }
+  } else if (event.key === 'Escape' && search.value) {
+    event.preventDefault();
+    event.stopPropagation();
+    resetGuideSearch();
+  }
 });
+
+function closeDirectory() {
+  setDirectory(false);
+  if (compactLayout.matches) directoryToggle.focus();
+}
+
+directoryToggle.addEventListener('click', () => {
+  if (directoryOpen) closeDirectory();
+  else {
+    setDirectory(true);
+    search.focus();
+  }
+});
+directoryDismiss.addEventListener('click', closeDirectory);
+document.addEventListener('keydown', event => {
+  if (watchMode || event.isComposing || event.defaultPrevented || dialog.open) return;
+  if (event.key === 'Escape' && directoryOpen && compactLayout.matches) {
+    event.preventDefault();
+    closeDirectory();
+  } else if ((event.ctrlKey || event.metaKey) && !event.altKey && event.key.toLowerCase() === 'k') {
+    event.preventDefault();
+    if (compactLayout.matches) setDirectory(true);
+    search.focus();
+    search.select();
+  }
+});
+reader.addEventListener('scroll', () => {
+  if (!updateReadingStage || stageUpdateFrame) return;
+  stageUpdateFrame = requestAnimationFrame(() => {
+    stageUpdateFrame = 0;
+    updateReadingStage?.();
+  });
+}, { passive: true });
 compactLayout.addEventListener('change', () => setDirectory(false));
 setDirectory(false);
 
@@ -557,9 +892,16 @@ importFile.addEventListener('change', async () => {
 try {
   const result = await requestJson('/api/catalog');
   collections = result.collections;
-  active = activeFromUrl();
-  renderCatalog();
-  renderGuide();
+  if (watchMode) {
+    const selectedGuide = findGuide(watchParams.get('collection'), watchParams.get('guide'));
+    if (!selectedGuide) throw new Error('找不到选中的攻略。');
+    renderGuideWatch(selectedGuide);
+  } else {
+    active = activeFromUrl();
+    if (active) expandedCollections.add(active.collection.collection);
+    renderCatalog();
+    renderGuide();
+  }
 } catch (error) {
   reader.setAttribute('aria-busy', 'false');
   reader.replaceChildren(element('p', 'reader-message', `读取攻略失败：${error.message}`));

@@ -106,7 +106,7 @@ namespace MhxyTools.Timer {
                     using (var form = new TimerForm(core, engine, templates, true)) {
                         ShowOffscreen(form);
                         var toggle = (Button)form.Controls.Find("monitoringToggle", true).Single();
-                        if (toggle.Text != "关闭监听")
+                        if (toggle.Text != "暂停监听")
                             throw new InvalidOperationException("Old preferences should open with monitoring enabled");
                         WaitFor(() => core.State.Roles.Any(role => role.Id == "game:测试区:1" && role.ReadyAt.HasValue),
                             "The first window should start the timer from shared capture");
@@ -127,7 +127,7 @@ namespace MhxyTools.Timer {
                         var toggle = (Button)form.Controls.Find("monitoringToggle", true).Single();
                         var status = form.Controls.Find("monitoringStatus", true).Single();
                         AssertIdle(source);
-                        if (status.Text != "监听已关闭" || toggle.Text != "开启监听"
+                        if (status.Text != "监听已暂停" || toggle.Text != "开启监听"
                             || reopened.State.Roles.Single().ReadyAt != deadline)
                             throw new InvalidOperationException("The reopened window should stay paused and preserve the running timer");
 
@@ -147,7 +147,7 @@ namespace MhxyTools.Timer {
                             allowCapture.Set();
                             WaitFor(() => reopened.State.Roles.Any(role => role.Id == "game:测试区:2" && role.ReadyAt.HasValue),
                                 "The second matching sample should start the timer");
-                            if (toggle.Text != "关闭监听" || !new TimerCore(stateFile).State.MonitoringEnabled
+                            if (toggle.Text != "暂停监听" || !new TimerCore(stateFile).State.MonitoringEnabled
                                 || reopened.State.Roles.Single(role => role.Id == "game:测试区:1").ReadyAt != deadline)
                                 throw new InvalidOperationException("Re-enabling should persist and preserve the first timer");
                         } finally { allowCapture.Set(); }
